@@ -47,8 +47,8 @@ def main():
     with tempfile.TemporaryDirectory(prefix='forge-assets-') as temp:
         t = Path(temp)
         common = ['-std=gnu11', '-g', '-O1', '-Wall', '-Werror', '-DASSETS_HOST_TEST', '-I/opt/homebrew/include',
-                  str(root / 'tests/assets-test.c'), str(root / 'source/assets.c'),
-                  '-L/opt/homebrew/lib', '-ljansson', '-lz', '-lpthread']
+                  '-I/usr/local/include', str(root / 'tests/assets-test.c'), str(root / 'source/assets.c'),
+                  '-L/opt/homebrew/lib', '-L/usr/local/lib', '-ljansson', '-lz', '-lpthread']
         builds = {'asan': ['-fsanitize=address,undefined'], 'tsan': ['-fsanitize=thread']}
         for name, flags in builds.items():
             subprocess.run(['clang', *flags, *common, '-o', str(t / name)], check=True)

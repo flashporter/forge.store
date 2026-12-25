@@ -37,7 +37,8 @@ jobs:
           done < <(find src/js tools -type f \( -name '*.js' -o -name '*.mjs' \) -print0)
   native-filesystem:
     # The production pack reader uses the BSD funopen API provided by newlib and macOS.
-    runs-on: macos-15
+    # Use macos-15-intel to avoid GitHub's macOS arm64 runner capacity timeouts.
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
