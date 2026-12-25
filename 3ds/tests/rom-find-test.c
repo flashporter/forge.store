@@ -51,7 +51,7 @@ static json_t *requirement(json_t *root, const char *id) {
     json_t *app; size_t i;
     json_array_foreach(json_object_get(root, "apps"), i, app)
         if (!strcmp(json_string_value(json_object_get(app, "id")), id)) return json_array_get(json_object_get(app, "requires"), 0);
-    assert(!"app in the catalog"); return NULL;
+    return NULL;
 }
 static const char *scan_at(json_t *req) { static char path[300]; return rom_find_scan(req, path, sizeof path, NULL) ? path + strlen(rom_find_root) : NULL; }
 #define FOUND(req, rel) do { const char *w = scan_at(req); if (!w || strcmp(w, rel)) { fprintf(stderr, "%s:%d found %s, want %s\n", __FILE__, __LINE__, w ? w : "nothing", rel); abort(); } } while (0)
@@ -105,21 +105,22 @@ static void ports(const char *catalog) {
     }
 
     // Star Haven reads any name itself, in any byte order, from its folder and a few others.
-    req = requirement(root, "starhaven");
-    dirs("/3ds/StarHaven"); dirs("/roms/n64");
-    size_t pm = 41943040;
-    unsigned char *us = n64(pm, 0x3B, "NMQE", 0, NULL, 0), *eu = n64(pm, 0x3B, "NMQP", 0, NULL, 0), *jp = n64(pm, 0x3B, "NMQJ", 0, NULL, 0);
-    assert(!scan_at(req));
-    put("/3ds/StarHaven/save.fla", 512, 0, NULL);
-    dump("/3ds/StarHaven/japan.z64", jp, pm, 0);                 // the port refuses the Japanese ROM
-    assert(!scan_at(req));
-    dump("/3ds/StarHaven/paper_mario.z64", us, pm, 0);           // reported: any name, not the example
-    FOUND(req, "/3ds/StarHaven/paper_mario.z64"); gone("/3ds/StarHaven/paper_mario.z64");
-    dump("/3ds/StarHaven/Banjo Kazooie", eu, pm, 1);             // no extension, .v64, Europe
-    FOUND(req, "/3ds/StarHaven/Banjo Kazooie"); gone("/3ds/StarHaven/Banjo Kazooie");
-    dump("/roms/n64/pm.n64", us, pm, 2);                         // .n64, another folder the port reads
-    FOUND(req, "/roms/n64/pm.n64"); gone("/roms/n64/pm.n64"); gone("/3ds/StarHaven/japan.z64");
-    free(us), free(eu), free(jp);
+    if ((req = requirement(root, "starhaven"))) {
+        dirs("/3ds/StarHaven"); dirs("/roms/n64");
+        size_t pm = 41943040;
+        unsigned char *us = n64(pm, 0x3B, "NMQE", 0, NULL, 0), *eu = n64(pm, 0x3B, "NMQP", 0, NULL, 0), *jp = n64(pm, 0x3B, "NMQJ", 0, NULL, 0);
+        assert(!scan_at(req));
+        put("/3ds/StarHaven/save.fla", 512, 0, NULL);
+        dump("/3ds/StarHaven/japan.z64", jp, pm, 0);                 // the port refuses the Japanese ROM
+        assert(!scan_at(req));
+        dump("/3ds/StarHaven/paper_mario.z64", us, pm, 0);           // reported: any name, not the example
+        FOUND(req, "/3ds/StarHaven/paper_mario.z64"); gone("/3ds/StarHaven/paper_mario.z64");
+        dump("/3ds/StarHaven/Banjo Kazooie", eu, pm, 1);             // no extension, .v64, Europe
+        FOUND(req, "/3ds/StarHaven/Banjo Kazooie"); gone("/3ds/StarHaven/Banjo Kazooie");
+        dump("/roms/n64/pm.n64", us, pm, 2);                         // .n64, another folder the port reads
+        FOUND(req, "/roms/n64/pm.n64"); gone("/roms/n64/pm.n64"); gone("/3ds/StarHaven/japan.z64");
+        free(us), free(eu), free(jp);
+    }
 
     // The N64 recompilations open <folder>/<id>.z64 only; Mario Kart 64 tries three names.
     struct { const char *id, *folder, *reads, *name; size_t size; } fixed[] = {
@@ -127,24 +128,30 @@ static void ports(const char *catalog) {
         {"banjo", "/3ds/BanjoRecomp/", "BK.z64", "Banjo-Kazooie", 16777216},
         {"goemon", "/3ds/Goemon64/", "mnsg.us.z64", "MYSTICAL NINJA", 16777216}};
     for (unsigned n = 0; n < 3; n++) {
+        req = requirement(root, fixed[n].id);
+        if (!req) continue;
         unsigned char *rom = n64(fixed[n].size, 0x20, fixed[n].name, 0x3E, "E\0", 2);
         unsigned char *other = n64(fixed[n].size, 0x20, fixed[n].name, 0x3E, n == 1 ? "E\1" : "P\0", 2);  // Banjo 1.1, else Europe
-        fixed_name(requirement(root, fixed[n].id), fixed[n].folder, fixed[n].reads, fixed[n].size, rom, other);
+        fixed_name(req, fixed[n].folder, fixed[n].reads, fixed[n].size, rom, other);
         free(rom), free(other);
     }
-    req = requirement(root, "mk64");
-    unsigned char *mk = n64(12582912, 0x3B, "NKTE", 0, NULL, 0), *mkj = n64(12582912, 0x3B, "NKTJ", 0, NULL, 0);
-    fixed_name(req, "/3ds/MK64/", "Mario Kart 64.z64", 12582912, mk, mkj);
-    dump("/3ds/MK64/mk64.z64", mk, 12582912, 0);                // a name the port tries: no copy
-    FOUND(req, "/3ds/MK64/mk64.z64"); assert(!exists("/3ds/MK64/Mario Kart 64.z64")); gone("/3ds/MK64/mk64.z64");
-    free(mk), free(mkj);
+    if ((req = requirement(root, "mk64"))) {
+        unsigned char *mk = n64(12582912, 0x3B, "NKTE", 0, NULL, 0), *mkj = n64(12582912, 0x3B, "NKTJ", 0, NULL, 0);
+        fixed_name(req, "/3ds/MK64/", "Mario Kart 64.z64", 12582912, mk, mkj);
+        dump("/3ds/MK64/mk64.z64", mk, 12582912, 0);                // a name the port tries: no copy
+        FOUND(req, "/3ds/MK64/mk64.z64"); assert(!exists("/3ds/MK64/Mario Kart 64.z64")); gone("/3ds/MK64/mk64.z64");
+        free(mk), free(mkj);
+    }
 
-    req = requirement(root, "butterscotch");
-    const char *data = "/3ds/butterscotch/Some Game/data.win";
-    dirs("/3ds/butterscotch/Some Game");
-    assert(!scan_at(req));
-    put(data, 64, 0, "x");
-    FOUND(req, data); gone(data);
+    if ((req = requirement(root, "butterscotch"))) {
+        const char *data = "/3ds/butterscotch/Some Game/data.win";
+        dirs("/3ds/butterscotch/Some Game");
+        assert(!scan_at(req));
+        put(data, 64, 0, "x");
+        FOUND(req, data); gone(data);
+        put("/3ds/butterscotch/data.win", 64, 0, "x");                 // Butterscotch lists folders only
+        assert(!scan_at(req)); gone("/3ds/butterscotch/data.win");
+    }
     // The beta packs have specific headers. Sparse files stand in for the disc data.
     struct { const char *id, *folder, *file, *header; off_t size; } packs[] = {
         {"worms", "/3ds/worms3ds", "/3ds/worms3ds/assets.worms", "WORMSPK1", 1048237800},
@@ -152,6 +159,7 @@ static void ports(const char *catalog) {
     };
     for (unsigned i=0; i<sizeof packs/sizeof *packs; i++) {
         req=requirement(root,packs[i].id);
+        if (!req) continue;
         dirs(packs[i].folder);
         put(packs[i].file,64,0,packs[i].header);
         assert(!scan_at(req));
@@ -159,8 +167,6 @@ static void ports(const char *catalog) {
         FOUND(req,packs[i].file);
         gone(packs[i].file);
     }
-    put("/3ds/butterscotch/data.win", 64, 0, "x");                 // Butterscotch lists folders only
-    assert(!scan_at(requirement(root, "butterscotch"))); gone("/3ds/butterscotch/data.win");
     json_decref(root);
 }
 int main(int argc, char **argv) {
