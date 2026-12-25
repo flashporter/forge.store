@@ -28,7 +28,7 @@ for name in ['forge-store.cia','forge-store.3dsx']:
     data=(dest/name).read_bytes()
     manifest['files'][name]={'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
 for p in watched:manifest['source_sha256'][p.relative_to(ROOT).as_posix()]=hashlib.sha256(p.read_bytes()).hexdigest()
-(dest/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
-(dest/'update.json').write_text(json.dumps({k:manifest[k] for k in ('store_build','version','files')},indent=2)+'\n')
-(dest/'SHA256SUMS').write_text(''.join(f"{v['sha256']}  {k}\n" for k,v in manifest['files'].items()))
+(dest/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8',newline='\n')
+(dest/'update.json').write_text(json.dumps({k:manifest[k] for k in ('store_build','version','files')},indent=2)+'\n',encoding='utf-8',newline='\n')
+(dest/'SHA256SUMS').write_text(''.join(f"{v['sha256']}  {k}\n" for k,v in manifest['files'].items()),encoding='utf-8',newline='\n')
 print('Packaged public CIA and 3DSX with source/media fingerprints')

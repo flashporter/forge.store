@@ -54,7 +54,7 @@ def main():
         raise SystemExit('gh CLI is required to build FlashPorter offline reader data')
 
     org = BRAND['organization']
-    repos = sorted({a['repo'] for a in CATALOG['apps'] if a.get('repo')})
+    repos = sorted({a['repo'] for a in CATALOG['apps'] if a.get('repo')} | {BRAND['repository']})
     targets = [
         (f'https://api.github.com/users/{org}', JSON_ACCEPT),
         (f'https://api.github.com/users/{org}/repos?sort=pushed&per_page=40', JSON_ACCEPT),
@@ -121,17 +121,17 @@ def main():
                 art_removed += 1
     urls_json = ROOT / 'assets/reader-art/urls.json'
     if urls_json.exists():
-        urls_json.write_text('{}\n', encoding='utf-8')
+        urls_json.write_text('{}\n', encoding='utf-8', newline='\n')
 
     manifest = ROOT / 'assets/reader-data/manifest.json'
     manifest.parent.mkdir(parents=True, exist_ok=True)
     manifest.write_text(
         json.dumps({'format': 'FGH2', 'captured_at': captured_iso, 'responses': report}, ensure_ascii=False, indent=2) + '\n',
-        encoding='utf-8',
+        encoding='utf-8', newline='\n',
     )
     (manifest.parent / 'pages.json').write_text(
         json.dumps({'captured_at': captured_iso, 'pages': pages}, ensure_ascii=False, separators=(',', ':')) + '\n',
-        encoding='utf-8',
+        encoding='utf-8', newline='\n',
     )
     total_kb = sum(r['bytes'] for r in report) // 1024
     print(f'reader-data: {len(report)} FlashPorter responses ({total_kb} KB), removed {removed} stale FGH2 + {art_removed} stale reader-art files')

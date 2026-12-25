@@ -35,8 +35,8 @@ def generate():
     if set(manifest) != set(reviewed):
         raise ValueError('Catalog and reviewed resources disagree')
     content = json.dumps(manifest, indent=2) + '\n'
-    (MEDIA / 'manifest.json').write_text(content)
-    (ROOT / '3ds/romfs/media.json').write_text(content)
+    (MEDIA / 'manifest.json').write_text(content, encoding='utf-8', newline='\n')
+    (ROOT / '3ds/romfs/media.json').write_text(content, encoding='utf-8', newline='\n')
     return manifest
 
 if __name__ == '__main__':

@@ -33,6 +33,7 @@ GENERIC = {
     'de': ['Den vollständigen Changelog gibt es auf GitHub.'],
     'ru': ['Полный список изменений — на GitHub.'],
     'ja': ['変更履歴の全文は GitHub をご覧ください。'],
+    'tr': ['Değişiklik geçmişinin tamamını GitHub üzerinden inceleyin.'],
 }
 
 
