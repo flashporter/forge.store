@@ -1,4 +1,4 @@
-// Welcome intro, recreated from the Esteban's Forge site: the emblem (now a 3D
+// Welcome intro, recreated from the FlashPorter site: the emblem (now a 3D
 // coin) rises, "WELCOME / esteban's forge." arrives with 05-terminal.mp3, and
 // pressing A plays forge-entry.mp3 while both screens slide up into the store as
 // one sheet. The first time, A opens a light/dark picker with two 3D coins first.
@@ -33,7 +33,7 @@ export class IntroScene extends Scene {
     const face = h('div.emblem-face', h('img', { src: 'assets/brand/forge-icon.png', alt: '' }));
     this.emblem = h('div.intro-emblem', this.halo, coin({ face, size: 76, depth: 12, edge: ['#ffffff', '#b9c4ca'] }));
     this.eyebrow = h('p.intro-eyebrow', 'WELCOME');
-    this.title = h('h1.intro-title', 'esteban’s ', h('b', 'forge.'));
+    this.title = h('h1.intro-title', h('b', 'flashporter'), '.');
     this.welcomeTop = h('div.layer.intro-top', h('div.intro-panel', this.emblem, this.eyebrow, this.title));
     this.top.append(h('div.bg-forge'), this.welcomeTop);
 

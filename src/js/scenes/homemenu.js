@@ -8,7 +8,7 @@ import { icon } from '../core/icons.js';
 import { appIcon, Scroller } from '../ui/components.js';
 import { coin } from '../ui/coin.js';
 
-const STORE = { id: 'store', title: 'forge.store', icon: 'assets/brand/forge-icon.png', pixelIcon: true };
+const STORE = { id: 'store', title: 'flashporter.store', icon: 'assets/brand/forge-icon.png', pixelIcon: true };
 const HBL = { id: 'hbl', title: 'Homebrew Launcher', icon: { glyph: 'box', bg: ['#5b6370', '#2a2f37'], fg: '#ffffff' } };
 
 export class HomeMenuScene extends Scene {
@@ -26,7 +26,7 @@ export class HomeMenuScene extends Scene {
     const face = h('div.emblem-face', h('img', { src: 'assets/brand/forge-icon.png', alt: '' }));
     this.top.append(
       h('div.bg-forge'),
-      h('div.hm-top', coin({ face, size: 70, depth: 11, edge: ['#ffffff', '#b9c4ca'] }), h('div.wordmark', 'esteban’s ', h('b', 'forge.')), (this.chip = h('span.chip.forge'))),
+      h('div.hm-top', coin({ face, size: 70, depth: 11, edge: ['#ffffff', '#b9c4ca'] }), h('div.wordmark', h('b', 'flashporter'), '.'), (this.chip = h('span.chip.forge'))),
     );
     this.grid = h('div.hm-grid.scroll-content');
     this.gridView = h('div.hm-view.scroller', this.grid);

@@ -47,7 +47,7 @@ static bool valid_download(json_t *step, const char *package) {
     } else if (!json_is_true(json_object_get(step,"personal")) || (strncmp(out,"/3ds/",5) && strncmp(out,"/vb/",4))) return false;
     if (json_object_get(step,"unpackTo")) {
         const char *dir=json_string_value(json_object_get(step,"unpackTo"));
-        if (package || !member || strncmp(out,"/3ds/forge-store/tmp/",21) ||
+        if (package || !member || strncmp(out,"/3ds/flashporter/tmp/",22) ||
             (!strcmp(dir ? dir : "","/vb/") && !json_object_size(json_object_get(step,"members"))) ||
             !dir || (strncmp(dir,"/3ds/",5) ? strcmp(dir,"/vb/")!=0 : strlen(dir)<=5) || strlen(dir)>240 ||
             dir[strlen(dir)-1]!='/' || strstr(dir,"..")) return false;
@@ -64,7 +64,7 @@ static bool prepare_build(const char *id,json_t *build) {
         !json_is_boolean(json_object_get(build,"o3ds"))) return false;
     for (unsigned i=8;i<16;i++) if (forge_hex_digit(title[i])<0) return false;
     char path[128];
-    snprintf(path,sizeof path,"/3ds/forge-store/tmp/forge-%s.cia",id);
+    snprintf(path,sizeof path,"/3ds/flashporter/tmp/forge-%s.cia",id);
     json_t *download=json_object_get(build,"download");
     if (!valid_download(download,path)) return false;
     json_t *steps=json_pack("[O,{s:s,s:s},{s:s,s:s}]",download,"type","installCia","file",path,

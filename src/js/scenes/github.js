@@ -99,7 +99,7 @@ export class GitHubScene extends Scene {
   }
 
   async loadUser() {
-    if (this.user === 'EstebanPdN') this.data.nativeProfile = await nativeProfile;
+    if (this.user === 'flashporter') this.data.nativeProfile = await nativeProfile;
     try {
       const user = await github.user(this.user);
       if (!user) return this.renderError(t('gh.notFound'));
@@ -120,18 +120,15 @@ export class GitHubScene extends Scene {
   // --- rendering ----------------------------------------------------------------
   nativeProfileView() {
     const p = this.data.nativeProfile, u = this.data.user;
-    const value = (name) => p.rows.find((r) => r.label === name)?.value || '';
-    const row = (label, name) => h('div.profile-row', h('b', label), h('span', value(name)));
+    const row = (label, value) => h('div.profile-row', h('b', label), h('span', value));
     const stars = (this.data.repos || []).reduce((sum, r) => sum + r.stargazers_count, 0);
     return h('div.native-profile',
       h('div.profile-terminal.glass',
         h('img.profile-portrait', {src:'assets/reader-data/portrait.png',alt:''}),
-        h('div.profile-system', h('b.profile-prompt',p.login),...['OS','Hardware','IDE'].map((k) => row(k,k)))),
-      h('div.gh-support-row',p.links.map((l) => h('a.gh-support-link',{href:l.url,target:'_blank',rel:'noopener'},l.label))),
-      h('div.profile-details.glass',row('Code','Languages.Programming'),row('Web','Languages.Computer'),row('Languages','Languages.Real'),row('Software','Hobbies.Software'),row('Hardware','Hobbies.Hardware')),
+        h('div.profile-system', h('b.profile-prompt',p.login), ...(p.rows || []).map((r) => row(r.label, r.value)))),
+      h('div.gh-support-row',(p.links || []).map((l) => h('a.gh-support-link',{href:l.url,target:'_blank',rel:'noopener'},l.label))),
       h('div.profile-stats',[[u.public_repos,t('gh.repos')],[stars,t('gh.totalStars')],[u.followers,t('gh.followers')]].map(([n,label]) => h('div.glass',h('b',String(n)),h('span',label)))),
-      h('div.profile-contact',h('b.profile-prompt','Contact'),h('p',value('Email')),h('p',value('Discord'))),
-      h('div.profile-development',h('b.profile-prompt','Development'),h('p',p.development),h('a',{href:p.developmentUrl,target:'_blank',rel:'noopener'},'Learn about the development process')));
+      h('div.profile-development',h('b.profile-prompt','Development'),h('p',p.development),h('a',{href:p.developmentUrl,target:'_blank',rel:'noopener'},'Read the FlashPorter porting guide')));
   }
 
   userHeader() {

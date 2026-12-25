@@ -529,7 +529,7 @@
 .native-profile { font-size:10px; line-height:15px; }
 .profile-terminal { display:flex; gap:12px; height:160px; padding:9px 10px; border-radius:12px; box-sizing:border-box; }
 .profile-portrait { width:108px; height:142px; opacity:.88; }
-:root[data-theme='light'] .profile-portrait { filter:brightness(.2); }
+:root[data-theme='light'] .profile-portrait { filter:none; }
 .profile-system { flex:1; min-width:0; padding-top:3px; }
 .profile-prompt { color:var(--forge); font:700 11px/15px monospace; }
 .profile-system > .profile-prompt { display:block; border-bottom:1px solid var(--line); padding-bottom:8px; margin-bottom:7px; white-space:nowrap; }

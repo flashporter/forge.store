@@ -1722,7 +1722,7 @@ static float chip_big(float x, float y, const char *label, float a) {
     return w;
 }
 static const char *release_channel_label(json_t *release, bool experimental) {
-    if (json_object_get(release,"forgeTitleId")) return "Forge Mode";
+    if (json_object_get(release,"forgeTitleId")) return "FlashPorter Mode";
     return T(experimental ? "channel.experimental" : "channel.stable");
 }
 static void detail_top_overlay(float sa) {
@@ -3204,8 +3204,8 @@ static void settings_top(float sa) {
     rrect(12, cy + 1, 376, 64, 12, C(0x000000, .08f * sa));
     glass(12, cy, 376, 64, 12, sa);
     coin_draw(&COIN_ABOUT, 40, cy + 32, wobble_pose(NOW, 5.2f), 1, sa);
-    float bw = text_ex_w("forge.", 15, 750, 1, -.5f);
-    text_ex("forge.", 71, cy + 8, 15, 750, 1, -.5f, C(TH.ink, sa), AL_LEFT);
+    float bw = text_ex_w("flashporter.", 15, 750, 1, -.5f);
+    text_ex("flashporter.", 71, cy + 8, 15, 750, 1, -.5f, C(TH.ink, sa), AL_LEFT);
     text_ex("store", 71 + bw - .5f, cy + 8, 15, 400, 1, -.5f, C(TH.ink, sa), AL_LEFT);
     json_t *store = json_object_get(CATALOG, "store");
     char rev[8], n[8], date[32], about[96];
@@ -3221,7 +3221,7 @@ static void settings_top(float sa) {
     }
     text_fit(about,71,cy+28,10,309,C(TH.ink_soft,sa));
     float chx=71,chy=cy+45;
-    chx += chip(chx, chy, "Esteban's Forge", "check", C(TH.mint, 1), C(TH.mint, .16f), sa) + 3;
+    chx += chip(chx, chy, "FlashPorter", "check", C(TH.mint, 1), C(TH.mint, .16f), sa) + 3;
     chip(chx, chy, "Universal-DB", S.universal ? "check" : "globe", C(S.universal ? TH.mint : TH.ink_soft, 1), C(TH.surface2, 1), sa);
 }
 
@@ -3759,7 +3759,7 @@ void scenes_test_view(const char *name) {
     if(!strcmp(name,"settings")||!strcmp(name,"languages")){open_settings();scene=SC_SETTINGS;trans_phase=0;lang_open=!strcmp(name,"languages");for(int i=0;i<8;i++)if(lang_order[i]==S.lang)lang_focus=i;lang_t=NOW-1;return;}
     if(!strncmp(name,"github-",7)){
         bool user=!strcmp(name,"github-profile")||!strcmp(name,"github-repos")||!strcmp(name,"github-about");
-        const char *target=user?"EstebanPdN":"EstebanPdN/zelda-alttp-3ds";
+        const char *target=user?"flashporter":"flashporter/forge.store";
         if(scene!=SC_GITHUB||gh_user!=user||strcmp(gh_name,target))open_github(target,user);
         scene=SC_GITHUB;trans_phase=0;gh_scroll=0;gh_link=-1;gh_dirty=true;
         gh_tab=!strcmp(name,"github-info")||!strcmp(name,"github-about")?2:!strcmp(name,"github-releases")||!strcmp(name,"github-repos")?1:0;return;

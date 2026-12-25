@@ -53,7 +53,7 @@ locales(cat,'')
 # Every curated public repository must have offline reader data. Universal-DB is separate.
 reader=json.loads((ROOT/'assets/reader-data/manifest.json').read_text())
 readers={(r['url'],r['accept']) for r in reader['responses']}
-for repo in {a['repo'] for a in cat['apps'] if a.get('repo')}|{'EstebanPdN/forge.store'}:
+for repo in {a['repo'] for a in cat['apps'] if a.get('repo')}|{'flashporter/forge.store'}:
     for suffix in ('','/readme','/releases?per_page=12','/commits?per_page=10'):
         accept='application/vnd.github.raw+json' if suffix=='/readme' else 'application/vnd.github+json'
         check(('https://api.github.com/repos/'+repo+suffix,accept) in readers,'Missing offline reader data: '+repo+suffix)
@@ -70,7 +70,7 @@ check(set(manifest)==expected,'Catalog media entries differ')
 for key,item in manifest.items():
     p=media/(key.replace('/','-')+'.fvid')
     check(p.exists() and p.stat().st_size==item['bytes'] and digest(p)==item['sha256'],f'Media checksum: {key}')
-    check(item['url'].startswith('https://raw.githubusercontent.com/EstebanPdN/forge.store/'),'Unexpected media URL')
+    check(item['url'].startswith('https://raw.githubusercontent.com/flashporter/forge.store/'),'Unexpected media URL')
     check('/releases/' not in item['url'],'Media release URL is forbidden')
 build=ROOT/'builds/3ds/manifest.json'
 if build.exists():

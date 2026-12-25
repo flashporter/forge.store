@@ -17,7 +17,7 @@
 #ifdef FT_RUN  // forge.test bench builds never touch the real store's state
 #define DATA_DIR "sdmc:/3ds/forge.test/store"
 #else
-#define DATA_DIR "sdmc:/3ds/forge-store"
+#define DATA_DIR "sdmc:/3ds/flashporter"
 #endif
 #define MAX_APPS 512
 

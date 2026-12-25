@@ -85,7 +85,7 @@ export class SDScene extends Scene {
       const tags = [];
       if (owner) tags.push(h('span.chip.forge', t('sd.createdBy', { app: owner.title })));
       else if (node.kind === 'user') tags.push(h('span.chip.mint', icon('check'), t('sd.userFile')));
-      else if (node.by === 'store' || node.kind === 'store') tags.push(h('span.chip.amber', 'forge.store'));
+      else if (node.by === 'store' || node.kind === 'store') tags.push(h('span.chip.amber', 'flashporter.store'));
       else if (node.kind === 'system') tags.push(h('span.chip', icon('lock'), t('sd.system')));
       tags.push(h('span.chip', fmtSize(this.app.sd.size(node))));
       if (node.date) tags.push(h('span.chip', fmtDate(node.date)));

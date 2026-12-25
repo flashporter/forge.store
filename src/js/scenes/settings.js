@@ -174,9 +174,9 @@ export class SettingsScene extends Scene {
       coin({ face, size: 40, depth: 6, edge: ['#ffffff', '#b9c4ca'], cls: 'about-coin' }),
       h(
         'div',
-        h('div.brand', h('b', 'forge.'), 'store'),
+        h('div.brand', h('b', 'flashporter.'), 'store'),
         h('small', t('settings.about', { rev: data.store.revision, n: this.catalog.apps.length, date: fmtDate(data.store.updated) })),
-        h('div.sources', h('span.chip.mint', icon('check'), "Esteban's Forge"), h('span.chip' + (udb ? '.mint' : ''), icon(udb ? 'check' : 'globe'), 'Universal-DB')),
+        h('div.sources', h('span.chip.mint', icon('check'), "FlashPorter"), h('span.chip' + (udb ? '.mint' : ''), icon(udb ? 'check' : 'globe'), 'Universal-DB')),
       ),
     );
   }

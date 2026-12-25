@@ -194,16 +194,10 @@ static void search_top(float a) {
     if(secret_mode){
         glass(24,43,352,176,16,a);
         ForgeModeState st=forge_mode_state();
-        update_icon_set(&secret_icon,st==FORGE_ENABLED?UI_CHECK:st==FORGE_CHECKING?UI_FORGING:UI_FORGE,NOW);
-        UpdateIconFrame frame;uint8_t pixels[UPDATE_ICON_SIZE][UPDATE_ICON_SIZE];
-        update_icon_frame(&secret_icon,NOW,&frame);update_icon_raster(&frame,pixels);
-        u32 tint=((u32)lerpf(255,79,frame.green)<<16)|((u32)lerpf(138,158,frame.green)<<8)|(u32)lerpf(31,134,frame.green);
-        text_style("FORGE MODE",200,55,9,800,1,C(FORGE,a),AL_CENTER);
+        u32 tint=FORGE;
+        text_style("FLASHPORTER MODE",200,55,9,800,1,C(FORGE,a),AL_CENTER);
         rrect(168,75,64,52,13,C(tint,.08f*a));
-        for(int y=0;y<UPDATE_ICON_SIZE;y++)for(int x=0;x<UPDATE_ICON_SIZE;){
-            if(!pixels[y][x]){x++;continue;}int first=x;while(x<UPDATE_ICON_SIZE&&pixels[y][x])x++;
-            rect(180+first,81+y,x-first,1,C(tint,a));
-        }
+        draw_img(ui_img("emblem"),180,81,40.f/76.f,40.f/76.f,a);
         text_style(T(st==FORGE_ENABLED?"forge.ready":"forge.title"),200,137,17,800,0,C(TH.ink,a),AL_CENTER);
         const char *key=st==FORGE_CHECKING?"forge.checking":st==FORGE_ENABLED?"forge.enabled":st==FORGE_INVALID?"forge.invalid":st==FORGE_STORAGE_ERROR?"forge.storage":"forge.enter";
         float size=11;while(size>9&&text_style_w(T(key),size,500,0)>312)size--;

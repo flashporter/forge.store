@@ -1,5 +1,5 @@
 #pragma once
 // Increase for each distributable update; never use a wall clock at runtime.
-#define STORE_BUILD 2026121702LL
-#define STORE_VERSION "1.7"
-#define STORE_TITLE_ID 0x000400000F0F5E00ULL
+#define STORE_BUILD 2026122501LL
+#define STORE_VERSION "1.8"
+#define STORE_TITLE_ID 0x000400000F0F5F00ULL

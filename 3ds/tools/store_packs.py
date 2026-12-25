@@ -29,7 +29,7 @@ BRANCH = 'store-packs'
 BASE_URL = f'https://raw.githubusercontent.com/{REPO}/{BRANCH}/'
 TARGET = 1024 * 1024  # bytes per pack before starting the next one of the same kind
 # RomFS folders that move entirely into packs (banner/ is split: my ports stay inside).
-MOVED = ('gfx/universal', 'gfx/shots', 'gfx/install', 'video', 'reader-art', 'reader-data')
+MOVED = ('gfx/universal', 'gfx/install', 'video', 'reader-art')
 
 
 def catalog_apps():
@@ -38,7 +38,7 @@ def catalog_apps():
 
 def my_ports():
     """My ports keep their banners in the CIA: the ones with an assets/ports folder."""
-    return {p.name for p in (ROOT / 'assets/ports').iterdir() if p.is_dir()}
+    return {app['id'] for app in catalog_apps()}
 
 
 def core_banner_files():
@@ -75,8 +75,7 @@ def plan():
     packs += _chunks('banners', [p for p in banners if p.exists()])
     for i in order:
         app = apps[i]['id']
-        files = sorted((ROMFS / 'gfx/shots').glob(f'{app}-*.ftx'))
-        files += [p for p in (ROMFS / 'video' / f'{app}-posters.ftx', ROMFS / 'video' / f'{app}-bottom-posters.ftx',
+        files = [p for p in (ROMFS / 'video' / f'{app}-posters.ftx', ROMFS / 'video' / f'{app}-bottom-posters.ftx',
                               ROMFS / 'gfx/install' / f'{app}.ftx') if p.exists()]
         if files:
             packs.append((f'app-{app}', files))
@@ -91,7 +90,6 @@ def plan():
             seen.add(p)
     udb += [p for p in sorted((ROMFS / 'gfx/universal').glob('*.ftx')) if p not in seen]
     packs += _chunks('udb-banners', udb)
-    packs += _chunks('github-pages', sorted((ROMFS / 'reader-data').iterdir()))
     packs += _chunks('github-images', sorted((ROMFS / 'reader-art').glob('*.rimg')))
     # Nothing may be lost between the CIA and the packs.
     packed = [p for _, files in packs for p in files]

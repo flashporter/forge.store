@@ -1,12 +1,12 @@
 BasicInfo:
-  Title                   : forge.store
-  ProductCode             : CTR-H-FRGS
+  Title                   : flashporter.store
+  ProductCode             : CTR-H-FLPT
   Logo                    : Homebrew
 RomFs:
   RootPath                : "build/romfs"
 TitleInfo:
   Category                : Application
-  UniqueId                : 0xF0F5E
+  UniqueId                : 0xF0F5F
 Option:
   UseOnSD                 : true
   FreeProductCode         : true

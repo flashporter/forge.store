@@ -1,82 +1,34 @@
 {
-  "source": "https://github.com/EstebanPdN/EstebanPdN",
-  "login": "estebanpdn@github",
+  "source": "https://github.com/flashporter",
+  "login": "flashporter@github",
   "rows": [
     {
-      "label": "OS",
-      "value": "macOS, iOS, Linux"
+      "label": "Organization",
+      "value": "FlashPorter"
     },
     {
-      "label": "Uptime",
-      "value": "24 years, 6 months"
+      "label": "Projects",
+      "value": "Flash games translated to C"
     },
     {
-      "label": "Hardware",
-      "value": "MacBook Pro M5 Pro"
+      "label": "Runs on",
+      "value": "Nintendo 3DS"
     },
     {
-      "label": "IDE",
-      "value": "VS Code, Codex"
+      "label": "Engine",
+      "value": "as2c"
     },
     {
-      "label": "Languages.Programming",
-      "value": "Java, Python, JavaScript, C++"
-    },
-    {
-      "label": "Languages.Computer",
-      "value": "HTML, CSS, JSON"
-    },
-    {
-      "label": "Languages.Real",
-      "value": "English, Spanish, Portuguese"
-    },
-    {
-      "label": "Hobbies.Software",
-      "value": "Videogames, Modding"
-    },
-    {
-      "label": "Hobbies.Hardware",
-      "value": "Music, Retro consoles"
-    },
-    {
-      "label": "Email",
-      "value": "estebanpdn@gmail.com"
-    },
-    {
-      "label": "Discord",
-      "value": "thahylian"
-    },
-    {
-      "label": "Website",
-      "value": "estebanpdn.github.io"
-    },
-    {
-      "label": "Repos",
-      "value": "1,903"
-    },
-    {
-      "label": "Commits",
-      "value": "234"
-    },
-    {
-      "label": "Lines changed",
-      "value": "+6,864,487"
+      "label": "Repository",
+      "value": "flashporter/flashporter"
     }
   ],
   "links": [
     {
-      "label": "Website",
-      "url": "https://estebanpdn.github.io/"
-    },
-    {
-      "label": "Discord",
-      "url": "https://discord.com/servers/esteban-s-forge-1533248895663210506"
-    },
-    {
-      "label": "Patreon",
-      "url": "https://www.patreon.com/c/EstebanPdN"
+      "label": "GitHub",
+      "url": "https://github.com/flashporter"
     }
   ],
-  "development": "Most of my projects were developed with the help of OpenAI Codex and Claude Code.",
-  "developmentUrl": "https://github.com/EstebanPdN/EstebanPdN/blob/main/AI_DEVELOPMENT.md"
+  "development": "FlashPorter translates each game's own ActionScript to C and runs it on the Nintendo 3DS.",
+  "developmentUrl": "https://github.com/flashporter/flashporter"
 }

@@ -11,11 +11,11 @@
 // every listed repository and my website's Progress page. The store reads that file from raw.githubusercontent.com
 // (no API rate limit) on launch and every 30 minutes, and adopts newer releases, install
 // plans and detection data for the apps it already ships. Art and text stay bundled.
-#define URL "https://raw.githubusercontent.com/EstebanPdN/forge.store/main/catalog/forge-store.json"
+#define URL "https://raw.githubusercontent.com/flashporter/forge.store/main/catalog/forge-store.json"
 #define CACHE DATA_DIR "/catalog-" STORE_VERSION ".cache"
 #define LIMIT (2u * 1024u * 1024u)
 #define PERIOD 1800.f
-#define SITE "https://estebanpdn.github.io/"
+#define SITE "https://github.com/flashporter"
 static Thread worker;
 static bool stop, ready, from_cache_done;
 static json_t *result;

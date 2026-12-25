@@ -193,7 +193,7 @@ static void statusbar_draw(void) {
     bool dl=scenes_downloading();
 
     // Left pill.
-    float forge_w=ceilf(text_style_w("forge.",15,750,FONT_BRAND));
+    float forge_w=ceilf(text_style_w("flashporter.",15,750,FONT_BRAND));
     float brand=forge_w+ceilf(text_style_w("store",15,400,FONT_BRAND));
     float secw=ceilf(text_style_w(sec,15,400,FONT_BRAND));
     float bx=37, divx=bx+brand+4, sx=divx+5;
@@ -201,7 +201,7 @@ static void statusbar_draw(void) {
     rrect(8,y,lw,SB_H,SB_H/2,rgb(TH.glass,0.9f*a));
     draw_img(ui_img("sb-emblem"),13,y+3,1,1,a);
     float ty=cy-line_h(15)/2, base=ty+text_base(15,750,FONT_BRAND);
-    text_style("forge.",bx,ty,15,750,FONT_BRAND,ink,AL_LEFT);
+    text_style("flashporter.",bx,ty,15,750,FONT_BRAND,ink,AL_LEFT);
     text_style("store",bx+forge_w,ty,15,400,FONT_BRAND,ink,AL_LEFT);
     rect(divx,cy-6,1,12,rgb(TH.ink,.22f*a));
     scissor(TOP_W,sx,y,8+lw-sx-8,SB_H);

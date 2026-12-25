@@ -9,8 +9,8 @@
 #include <dirent.h>
 #include <unistd.h>
 
-#define UPDATE_API "https://api.github.com/repos/EstebanPdN/forge.store/releases/latest"
-#define UPDATE_RELEASE "https://github.com/EstebanPdN/forge.store/releases/"
+#define UPDATE_API "https://api.github.com/repos/flashporter/forge.store/releases/latest"
+#define UPDATE_RELEASE "https://github.com/flashporter/forge.store/releases/"
 static Thread worker;
 static int state = UPDATE_CHECKING;
 static bool cancelled, homebrew;

@@ -53,7 +53,7 @@ export class StatusBar {
     this.battery = h('span.sb-battery', h('span.sb-cell', this.batteryFill), h('span.sb-nub'));
     this.el = h(
       'div.statusbar.hidden',
-      h('div.sb-pill', h('img.pixel', { src: 'assets/brand/forge-icon.png', alt: '' }), h('span.sb-brand', h('b', 'forge.'), 'store'), this.section),
+      h('div.sb-pill', h('img.pixel', { src: 'assets/brand/forge-icon.png', alt: '' }), h('span.sb-brand', h('b', 'flashporter.'), 'store'), this.section),
       h('div.sb-pill.right', this.dl, this.wifi, this.clock, h('span.sb-power', this.battery, this.batteryPct)),
     );
     screen.append(this.el);

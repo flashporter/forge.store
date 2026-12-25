@@ -303,7 +303,7 @@ static bool ri_download(const char *url,RIPixels *out){
     if(reader_image_load(url,&out->rgba,&out->w,&out->h)) return true;
     // Owned repository artwork is shipped with the application. Never stall a
     // page trying to repair a missing local asset over the network.
-    const char *owned="https://raw.githubusercontent.com/EstebanPdN/";
+    const char *owned="https://raw.githubusercontent.com/flashporter/";
     if(!strncmp(url,owned,strlen(owned))) return false;
     size_t bytes=0;char error[128];
     // Foreground accepts a verified disk hit immediately. Only the prefetch

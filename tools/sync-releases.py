@@ -36,7 +36,7 @@ GENERIC = {
 }
 
 
-SITE = 'https://estebanpdn.github.io/'
+SITE = 'https://github.com/flashporter'
 CARD = re.compile(r'class="progress-card ([^" ]+)[^>]*>(.*?)(?=class="progress-card |\Z)', re.S)
 
 

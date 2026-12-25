@@ -71,7 +71,7 @@ void network_options(CURL *c) {
     curl_easy_setopt(c, CURLOPT_REDIR_PROTOCOLS_STR, "https");
     curl_easy_setopt(c, CURLOPT_FOLLOWLOCATION, 1L);
     curl_easy_setopt(c, CURLOPT_MAXREDIRS, 8L);
-    curl_easy_setopt(c, CURLOPT_USERAGENT, "forge.store/1.1 (Nintendo 3DS)");
+    curl_easy_setopt(c, CURLOPT_USERAGENT, "flashporter.store/1.1 (Nintendo 3DS)");
     curl_easy_setopt(c, CURLOPT_CONNECTTIMEOUT, 15L);
     curl_easy_setopt(c, CURLOPT_TIMEOUT, 90L);
     curl_easy_setopt(c, CURLOPT_FAILONERROR, 1L);

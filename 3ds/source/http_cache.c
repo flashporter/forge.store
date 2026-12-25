@@ -210,7 +210,7 @@ char *http_cache_get(const char *url, const char *accept, size_t limit, bool ref
         return NULL;
     // My README snapshot changes with the store, never with an older SD cache
     // or a background request. Its image URLs must match the bundled artwork.
-    const char *owned="https://api.github.com/repos/EstebanPdN/";
+    const char *owned="https://api.github.com/repos/flashporter/";
     size_t url_len=strlen(url);
     if(!strncmp(url,owned,strlen(owned)) && url_len>=7 && !strcmp(url+url_len-7,"/readme")) {
         char bundled[256];bundled_path(url,accept,bundled,sizeof bundled);

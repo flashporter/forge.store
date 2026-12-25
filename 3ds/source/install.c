@@ -159,7 +159,7 @@ static bool safe_path(const char *p) {
 }
 
 static bool sd_path(char *out, size_t n, const char *p) {
-    const char *vars[][2] = {{"%3DSX%", "/3ds"}, {"%TMP%", "/3ds/forge-store/tmp"},
+    const char *vars[][2] = {{"%3DSX%", "/3ds"}, {"%TMP%", "/3ds/flashporter/tmp"},
                             {"%NDS%", "/nds"}, {"%FIRM%", "/luma/payloads"}};
     if (!p || !*p) return false;
     char tmp[PATH_CAP];
@@ -561,7 +561,7 @@ static CURLcode fetch_once(const char *url, Dl *d, char *err, size_t errn) {
     curl_easy_setopt(c, CURLOPT_PROTOCOLS_STR, "https");
     curl_easy_setopt(c, CURLOPT_REDIR_PROTOCOLS_STR, "https");
     curl_easy_setopt(c, CURLOPT_FOLLOWLOCATION, 1L);
-    curl_easy_setopt(c, CURLOPT_USERAGENT, "forge.store/1.0 (Nintendo 3DS)");
+    curl_easy_setopt(c, CURLOPT_USERAGENT, "flashporter.store/1.0 (Nintendo 3DS)");
     curl_easy_setopt(c, CURLOPT_CAINFO, "romfs:/cacert.pem");
     curl_easy_setopt(c, CURLOPT_FAILONERROR, 1L);
     curl_easy_setopt(c, CURLOPT_CONNECTTIMEOUT, 25L);
@@ -826,7 +826,7 @@ static bool piece_start(Piece *p, const char *url, u64 start, u64 end) {
     curl_easy_setopt(c, CURLOPT_PROTOCOLS_STR, "https");
     curl_easy_setopt(c, CURLOPT_REDIR_PROTOCOLS_STR, "https");
     curl_easy_setopt(c, CURLOPT_FOLLOWLOCATION, 1L);
-    curl_easy_setopt(c, CURLOPT_USERAGENT, "forge.store/1.0 (Nintendo 3DS)");
+    curl_easy_setopt(c, CURLOPT_USERAGENT, "flashporter.store/1.0 (Nintendo 3DS)");
     curl_easy_setopt(c, CURLOPT_CAINFO, "romfs:/cacert.pem");
     curl_easy_setopt(c, CURLOPT_FAILONERROR, 1L);
     curl_easy_setopt(c, CURLOPT_CONNECTTIMEOUT, 25L);

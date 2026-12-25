@@ -69,7 +69,7 @@ export class SearchScene extends Scene {
     this.syncFocus();
     if (this.secret) {
       this.top.classList.add('secret-code');
-      this.top.querySelector('.pn-top').append(h('small.secret-eyebrow', 'FORGE MODE'), h('i.secret-progress'));
+      this.top.querySelector('.pn-top').append(h('small.secret-eyebrow', 'FLASHPORTER MODE'), h('i.secret-progress'));
       this.bottom.querySelectorAll('.kb-hint > :not(:first-child)').forEach((el) => el.hidden = true);
       this.listen(forgeMode, 'change', (state) => {
         this.render();

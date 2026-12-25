@@ -79,15 +79,15 @@ static void readme(const char *repo, const char *branch) {
     free(data);
 }
 static void run(void *unused) {
-    char *data = fetch("https://api.github.com/users/EstebanPdN", "application/vnd.github+json", 1024 * 1024);
+    char *data = fetch("https://api.github.com/users/flashporter", "application/vnd.github+json", 1024 * 1024);
     json_t *profile = data ? json_loads(data, 0, NULL) : NULL;
     free(data);
     image(json_string_value(json_object_get(profile, "avatar_url")));
     json_decref(profile);
-    data = fetch("https://api.github.com/users/EstebanPdN/repos?sort=pushed&per_page=40",
+    data = fetch("https://api.github.com/users/flashporter/repos?sort=pushed&per_page=40",
                  "application/vnd.github+json", 1024 * 1024);
     free(data);
-    readme("EstebanPdN/EstebanPdN", "main");
+    readme("flashporter/flashporter", "main");
     // Rotate six repositories per launch; releases have their own catalog queue.
     // This stays within the anonymous API budget alongside release checks.
     unsigned cursor=0;size_t cursor_length=0;
@@ -125,7 +125,7 @@ static void run(void *unused) {
 void github_prefetch_start(void) {
     if (worker)
         return;
-    snprintf(repos[repo_count++],sizeof repos[0],"EstebanPdN/forge.store");
+    snprintf(repos[repo_count++],sizeof repos[0],"flashporter/forge.store");
     for (int i = 0; i < BUILTIN_APPS && repo_count < 128; i++)
         if (APPS[i].repo && *APPS[i].repo) {
             bool duplicate = false;

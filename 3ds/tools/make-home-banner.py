@@ -49,8 +49,8 @@ def main():
             r=math.hypot((x-127.5)/126,(y-63.5)/ry);v=max(0,min(1,(1-r)/.65));l=242 if not (x%7==3 and y%7==3) else 204;px[x,y]=(l,l,l,round(255*v*v*(3-2*v)))
     paper.save(out/'paper.png')
     title=Image.new('RGBA',(512,128));d=ImageDraw.Draw(title)
-    bold=ImageFont.truetype(str(out/'brand.ttf'),88);bold.set_variation_by_axes([800]);regular=ImageFont.truetype(str(out/'brand.ttf'),88);regular.set_variation_by_axes([400]);ui=ImageFont.truetype(str(out/'ui.ttf'),28);ui.set_variation_by_axes([800])
-    d.text((0,66),'forge.',font=bold,fill='#dd741b',anchor='ls');d.text((round(d.textlength('forge.',font=bold)),66),'store',font=regular,fill='#2c3e45',anchor='ls');d.text((4,119),'Ports for Nintendo 3DS',font=ui,fill='#465960',anchor='ls');
+    bold=ImageFont.truetype(str(out/'brand.ttf'),56);bold.set_variation_by_axes([800]);regular=ImageFont.truetype(str(out/'brand.ttf'),56);regular.set_variation_by_axes([400]);ui=ImageFont.truetype(str(out/'ui.ttf'),24);ui.set_variation_by_axes([800])
+    d.text((0,66),'flashporter.',font=bold,fill='#dd741b',anchor='ls');d.text((4,119),'Flash games for Nintendo 3DS',font=ui,fill='#465960',anchor='ls');
     if a.minish_turn:
         centered=Image.new('RGBA',title.size)
         for top,bottom in ((0,86),(86,128)):

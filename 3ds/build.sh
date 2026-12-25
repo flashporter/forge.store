@@ -63,11 +63,11 @@ for o in $OBJS; do [[ -f "$o" ]] || { echo "missing $o"; exit 1; }; done
 "$B-gcc" -specs=3dsx.specs $ARCH -g -Wl,--gc-sections $OBJS -L "$DEVKITPRO/libctru/lib" -L "$DEVKITPRO/portlibs/3ds/lib" \
   -Wl,--wrap=mbedtls_x509_time_is_past,--wrap=mbedtls_x509_time_is_future -lcurl -lmbedtls -lmbedx509 -lmbedcrypto -larchive -ljansson -lbz2 -llzma -llz4 -lzstd -lz \
   -ltheoradec -lvorbisidec -logg -lcitro2d -lcitro3d -lctru -lfreetype -lpng -ljpeg -lgif "$OUT/webp/libwebpdecoder.a" -lbz2 -lz -lm -Wl,-Map,"$OUT/forge-store.map" -o "$OUT/forge-store.elf"
-"$T/smdhtool" --create "forge.store" "Ports for Nintendo 3DS" "Esteban's Forge" meta/icon.png "$OUT/forge-store.smdh"
+"$T/smdhtool" --create "flashporter.store" "Flash games for Nintendo 3DS" "FlashPorter" meta/icon.png "$OUT/forge-store.smdh"
 "$T/3dsxtool" "$OUT/forge-store.elf" "$OUT/forge-store.3dsx" --smdh="$OUT/forge-store.smdh" --romfs="$OUT/romfs"
 # CIA for the HOME Menu (banner sound: the intro's welcome chime)
 "$T/bannertool" makebanner -ci meta/banner.cgfx -a meta/banner.wav -o "$OUT/banner.bnr" >/dev/null
-"$T/bannertool" makesmdh -s "forge.store" -l "forge.store · ports for Nintendo 3DS" -p "Esteban's Forge" \
+"$T/bannertool" makesmdh -s "flashporter.store" -l "flashporter.store - Flash games for Nintendo 3DS" -p "FlashPorter" \
   -f visible,allow3d,recordusage,extendedbanner -i meta/icon.png -o "$OUT/icon.icn" >/dev/null
 # Title version from STORE_VERSION ("1.2" -> major<<10 | minor<<4 | micro): the self-update
 # checks that AM holds the downloaded version before it reports the update as done.

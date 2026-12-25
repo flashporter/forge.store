@@ -1,0 +1,34 @@
+{
+  "source": "https://github.com/flashporter",
+  "login": "flashporter@github",
+  "rows": [
+    {
+      "label": "Organization",
+      "value": "FlashPorter"
+    },
+    {
+      "label": "Projects",
+      "value": "Flash games translated to C"
+    },
+    {
+      "label": "Runs on",
+      "value": "Nintendo 3DS"
+    },
+    {
+      "label": "Engine",
+      "value": "as2c"
+    },
+    {
+      "label": "Repository",
+      "value": "flashporter/flashporter"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/flashporter"
+    }
+  ],
+  "development": "FlashPorter translates each game's own ActionScript to C and runs it on the Nintendo 3DS.",
+  "developmentUrl": "https://github.com/flashporter/flashporter"
+}
