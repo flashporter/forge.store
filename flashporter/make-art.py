@@ -188,29 +188,69 @@ def make_engine_banner(emblem, color):
     w, h = 800, 530
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     nx, ny = xx / w, yy / h
-    base = np.array([17.0, 18.0, 24.0], dtype=np.float32)
-    r1 = np.sqrt(((nx - 0.72) / 0.62) ** 2 + ((ny - 0.36) / 0.72) ** 2)
-    a1 = (0.45 * np.clip(1.0 - r1, 0, 1) ** 1.5)[..., None]
+    base = np.array([24.0, 25.0, 34.0], dtype=np.float32)
+    r1 = np.sqrt(((nx - 0.70) / 0.65) ** 2 + ((ny - 0.40) / 0.76) ** 2)
+    a1 = (0.68 * np.clip(1.0 - r1, 0, 1) ** 1.35)[..., None]
     c1 = np.array(color, dtype=np.float32)
-    r2 = np.sqrt(((nx - 0.16) / 0.58) ** 2 + ((ny - 0.85) / 0.65) ** 2)
-    a2 = (0.18 * np.clip(1.0 - r2, 0, 1) ** 1.5)[..., None]
-    c2 = np.array([62.0, 84.0, 138.0], dtype=np.float32)
+    r2 = np.sqrt(((nx - 0.14) / 0.60) ** 2 + ((ny - 0.85) / 0.68) ** 2)
+    a2 = (0.28 * np.clip(1.0 - r2, 0, 1) ** 1.4)[..., None]
+    c2 = np.array([78.0, 108.0, 172.0], dtype=np.float32)
     rgb = base * (1 - a1) + c1 * a1
     rgb = rgb * (1 - a2) + c2 * a2
-    # Crisp architectural dot grid
     dx, dy = (xx % 20.0) - 10.0, (yy % 20.0) - 10.0
-    dot = (0.12 * np.clip((2.2 - np.sqrt(dx * dx + dy * dy)) / 1.0, 0, 1))[..., None]
-    rgb = rgb * (1 - dot) + np.array([235.0, 238.0, 245.0]) * dot
+    dot = (0.16 * np.clip((2.4 - np.sqrt(dx * dx + dy * dy)) / 1.0, 0, 1))[..., None]
+    rgb = rgb * (1 - dot) + np.array([240.0, 244.0, 252.0]) * dot
     arr = np.zeros((h, w, 4), dtype=np.uint8)
     arr[..., :3] = np.clip(rgb, 0, 255).astype(np.uint8)
     arr[..., 3] = 255
     img = Image.fromarray(arr, mode='RGBA')
     overlay = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     od = ImageDraw.Draw(overlay)
-    for rad in (140, 220, 310, 410):
-        od.ellipse((580 - rad, 200 - rad, 580 + rad, 200 + rad), outline=(*color, 28), width=2)
+    for rad in (120, 195, 280, 380):
+        od.ellipse((570 - rad, 220 - rad, 570 + rad, 220 + rad), outline=(255, 255, 255, 36), width=2)
     img.alpha_composite(overlay)
+    # Soft emblem watermark on the right side
+    mark = circular_badge(emblem, 260, crimson_ring=True)
+    mark_arr = np.asarray(mark).copy()
+    mark_arr[..., 3] = (mark_arr[..., 3].astype(np.float32) * 0.42).astype(np.uint8)
+    img.alpha_composite(Image.fromarray(mark_arr, mode='RGBA'), (440, 90))
     return img
+
+
+def padded_banner_art(raw_banner_bytes, color):
+    """Frames a 256x128 art banner into 800x530 with edge-extended top/bottom glow (zero cropping)."""
+    src = Image.open(io.BytesIO(raw_banner_bytes)).convert('RGB')
+    w, h = 800, 530
+    scaled_h = round(src.height * w / src.width)
+    scaled = src.resize((w, scaled_h), Image.Resampling.LANCZOS)
+    canvas = Image.new('RGB', (w, h))
+    y0 = max(0, (h - scaled_h) // 2)
+    # Fill top & bottom margins by smoothly stretching edge rows + color glow
+    arr_s = np.asarray(scaled)
+    canvas_arr = np.zeros((h, w, 3), dtype=np.uint8)
+    if y0 > 0:
+        canvas_arr[:y0] = arr_s[0:1]
+    paste_h = min(scaled_h, h - y0)
+    canvas_arr[y0:y0 + paste_h] = arr_s[:paste_h]
+    if y0 + paste_h < h:
+        canvas_arr[y0 + paste_h:] = arr_s[-1:]
+    canvas = Image.fromarray(canvas_arr, mode='RGB')
+    canvas = ImageEnhance.Color(canvas).enhance(1.16)
+    canvas = ImageEnhance.Brightness(canvas).enhance(1.08)
+    arr = np.asarray(canvas, dtype=np.float32)
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    nx, ny = xx / w, yy / h
+    # Gentle accent radiance so even dark retro demos look luminous & vivid
+    glow_r = np.sqrt(((nx - 0.50) / 0.72) ** 2 + ((ny - 0.45) / 0.75) ** 2)
+    glow_a = (0.20 * np.clip(1.0 - glow_r, 0.0, 1.0) ** 1.4)[..., None]
+    arr = arr * (1.0 - glow_a) + np.array(color, dtype=np.float32) * glow_a
+    bot_scrim = (0.36 * np.clip((ny - 0.62) / 0.38, 0.0, 1.0) ** 1.4)[..., None]
+    tint = np.array(color, dtype=np.float32) * 0.25 + np.array([12.0, 14.0, 20.0], dtype=np.float32) * 0.75
+    arr = arr * (1.0 - bot_scrim) + tint * bot_scrim
+    out = np.zeros((h, w, 4), dtype=np.uint8)
+    out[..., :3] = np.clip(np.rint(arr), 0, 255).astype(np.uint8)
+    out[..., 3] = 255
+    return Image.fromarray(out, mode='RGBA')
 
 
 def trim_pillarboxes(im, crop_top=0.0):
@@ -234,17 +274,21 @@ def cinematic_banner(raw_img, color, crop_top=0.0):
     trimmed = trim_pillarboxes(raw_img, crop_top=crop_top)
     w, h = 800, 530
     fitted = ImageOps.fit(trimmed.convert('RGB'), (w, h), Image.Resampling.LANCZOS)
-    fitted = ImageEnhance.Color(fitted).enhance(1.18)
+    src_mean = float(np.asarray(fitted, dtype=np.float32).mean())
+    fitted = ImageEnhance.Color(fitted).enhance(1.22)
     fitted = ImageEnhance.Contrast(fitted).enhance(1.06)
-    fitted = fitted.filter(ImageFilter.GaussianBlur(radius=1.8))
+    if src_mean < 65.0:
+        fitted = ImageEnhance.Brightness(fitted).enhance(1.22)
+    fitted = fitted.filter(ImageFilter.GaussianBlur(radius=1.5))
 
-    # Rich left + bottom directional scrim tinted subtly toward the game's palette
+    # Rich left + bottom directional scrim (lighter on naturally dark scenes so detail stays vivid)
     arr = np.asarray(fitted, dtype=np.float32)
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     nx, ny = xx / w, yy / h
-    left_scrim = (0.34 * np.clip(1.0 - nx / 0.62, 0.0, 1.0) ** 1.3)[..., None]
-    bot_scrim = (0.58 * np.clip((ny - 0.48) / 0.52, 0.0, 1.0) ** 1.4)[..., None]
-    tint = np.array(color, dtype=np.float32) * 0.24 + np.array([10.0, 12.0, 18.0], dtype=np.float32) * 0.76
+    scrim_scale = 0.55 if src_mean < 65.0 else 1.0
+    left_scrim = (0.30 * scrim_scale * np.clip(1.0 - nx / 0.60, 0.0, 1.0) ** 1.3)[..., None]
+    bot_scrim = (0.48 * scrim_scale * np.clip((ny - 0.50) / 0.50, 0.0, 1.0) ** 1.4)[..., None]
+    tint = np.array(color, dtype=np.float32) * 0.28 + np.array([12.0, 14.0, 20.0], dtype=np.float32) * 0.72
     arr = arr * (1.0 - left_scrim) + tint * left_scrim
     arr = arr * (1.0 - bot_scrim) + tint * bot_scrim
     out = np.zeros((h, w, 4), dtype=np.uint8)
@@ -330,13 +374,24 @@ def main():
                 save_webp(bottom, ROOT / shot_meta['bottom'])
             total_shots += 1
 
-        # Hero banner: cinematic gameplay scenery (no cropped text, no duplicate logos!)
+        # Hero banner: cinematic gameplay scenery; for sparse black-screen demos fall back
+        # to their colorful home/3ds/banner.png padded cleanly without side-cropping!
         if name == BRAND['app']['engineRepo']:
             bg = make_engine_banner(emblem, color)
         elif top_captures:
             cfg = banner_shots_cfg.get(name) or {}
             pick_idx = min(cfg.get('index', 0), len(top_captures) - 1)
-            bg = cinematic_banner(top_captures[pick_idx], color, crop_top=float(cfg.get('cropTop', 0.0)))
+            raw_shot = top_captures[pick_idx]
+            shot_mean = float(np.asarray(trim_pillarboxes(raw_shot, float(cfg.get('cropTop', 0.0))), dtype=np.float32).mean())
+            if app.get('category') == 'demos' and shot_mean < 45.0:
+                banner_body = None
+                for candidate in ('home/3ds/banner.png', 'home/banner.png', 'banner.png'):
+                    banner_body = local_or_download(name, repo, candidate, f"{name}-{candidate.replace('/', '-')}")
+                    if banner_body:
+                        break
+                bg = padded_banner_art(banner_body, color) if banner_body else cinematic_banner(raw_shot, color)
+            else:
+                bg = cinematic_banner(raw_shot, color, crop_top=float(cfg.get('cropTop', 0.0)))
         else:
             bg = make_engine_banner(emblem, color)
         save_webp(bg, folder / 'background.webp')

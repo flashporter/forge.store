@@ -328,7 +328,7 @@ export function initStorefront({ data, state, onModeChange }) {
                 </div>
                 <div class="fp-card-body">
                   <div class="fp-card-top">
-                    <img class="fp-card-icon${app.pixelIcon ? ' pixel' : ''}" src="${esc(app.icon)}" alt="" loading="lazy" />
+                    <img class="fp-card-icon${app.pixelIcon ? ' pixel' : ''}" src="${esc(app.icon)}" alt="" />
                     <div class="fp-card-title-wrap">
                       <h3 class="fp-card-title">${esc(app.title)}</h3>
                       <div class="fp-card-sub">${esc(sub)}</div>
