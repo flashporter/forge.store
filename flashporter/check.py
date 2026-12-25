@@ -10,7 +10,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-LANGS = {'es', 'en', 'pt', 'it', 'fr', 'de', 'ru', 'ja'}
+LANGS = {'es', 'en', 'pt', 'it', 'fr', 'de', 'ru', 'ja', 'tr'}
 BRAND = json.loads((HERE / 'brand.json').read_text(encoding='utf-8'))
 errors = []
 checks = 0
@@ -149,10 +149,19 @@ strings = json.loads((ROOT / '3ds/romfs/strings.json').read_text(encoding='utf-8
 for lang, subtitle in BRAND['subtitle'].items():
     check(strings.get(lang, {}).get('intro.tagline') == subtitle,
           f'strings.json/{lang}: intro.tagline is not the FlashPorter subtitle')
+check(set(strings.get('tr') or {}) >= set(strings.get('en') or {}), 'strings.json/tr is missing UI keys')
 for lang, values in strings.items():
     for key, value in values.items():
         check('Forge Mode' not in str(value) and 'Forge unlocked' not in str(value),
               f'strings.json/{lang}/{key}: still uses the upstream Forge Mode name')
+
+# Turkish glyphs must be present in fonts.bin
+fonts_raw = (ROOT / '3ds/romfs/gfx/fonts.bin').read_bytes()
+_, nstyles_f, npages_f, nglyphs_f = struct.unpack_from('<4sHHI', fonts_raw, 0)
+f_off = 12 + nstyles_f * 28
+f_cps = {struct.unpack_from('<I', fonts_raw, f_off + i * 16)[0] for i in range(nglyphs_f)}
+for ch in 'ğĞşŞıİçÇöÖüÜ':
+    check(ord(ch) in f_cps, f'fonts.bin missing Turkish glyph {ch!r}')
 
 if errors:
     for error in errors:

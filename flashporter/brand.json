@@ -20,7 +20,8 @@
     "fr": "Boutique de jeux Flash pour Nintendo 3DS",
     "de": "Flash-Spiele-Shop für Nintendo 3DS",
     "ru": "Магазин Flash-игр для Nintendo 3DS",
-    "ja": "Nintendo 3DS向けFlashゲームストア"
+    "ja": "Nintendo 3DS向けFlashゲームストア",
+    "tr": "Nintendo 3DS Flash oyun mağazası"
   },
   "categories": [
     {
@@ -33,7 +34,8 @@
         "fr": "Tout",
         "de": "Alle",
         "ru": "Все",
-        "ja": "すべて"
+        "ja": "すべて",
+        "tr": "Tümü"
       },
       "icon": "grid"
     },
@@ -47,7 +49,8 @@
         "fr": "Jeux",
         "de": "Spiele",
         "ru": "Игры",
-        "ja": "ゲーム"
+        "ja": "ゲーム",
+        "tr": "Oyunlar"
       },
       "icon": "gamepad"
     },
@@ -61,7 +64,8 @@
         "fr": "Démos",
         "de": "Demos",
         "ru": "Демо",
-        "ja": "デモ"
+        "ja": "デモ",
+        "tr": "Demolar"
       },
       "icon": "layers"
     },
@@ -75,7 +79,8 @@
         "fr": "Outils",
         "de": "Tools",
         "ru": "Утилиты",
-        "ja": "ツール"
+        "ja": "ツール",
+        "tr": "Araçlar"
       },
       "icon": "wrench"
     }
@@ -248,7 +253,8 @@
         "fr": "Aventure d'action surréaliste 16 bits, traduite en C pour Nintendo 3DS.",
         "de": "Surreales 16-Bit-Action-Adventure, nach C für Nintendo 3DS übersetzt.",
         "ru": "Сюрреалистичное 16-битное приключение, переведённое на C для Nintendo 3DS.",
-        "ja": "幻想的な16ビット風アクションアドベンチャーをC言語へ変換し3DSに移植。"
+        "ja": "幻想的な16ビット風アクションアドベンチャーをC言語へ変換し3DSに移植。",
+        "tr": "ActionScript'ten C'ye çevrilen sürreal 16-bit aksiyon-macera, Nintendo 3DS'te."
       },
       "kingdom": {
         "es": "Construye y defiende tu reino en desplazamiento lateral, nativo en 3DS.",
@@ -258,7 +264,8 @@
         "fr": "Bâtissez et défendez votre royaume en défilement latéral sur Nintendo 3DS.",
         "de": "Baue und verteidige dein Königreich im Side-Scroller nativ auf dem 3DS.",
         "ru": "Постройте и защитите своё королевство с видом сбоку на Nintendo 3DS.",
-        "ja": "横スクロールの王国建設・防衛ゲームをNintendo 3DSでネイティブ動作。"
+        "ja": "横スクロールの王国建設・防衛ゲームをNintendo 3DSでネイティブ動作。",
+        "tr": "Yandan görünümlü krallığını kur ve savun; Nintendo 3DS'te yerel olarak çalışır."
       },
       "snailiad": {
         "es": "Metroidvania clásico de acción y exploración protagonizado por un caracol.",
@@ -268,7 +275,8 @@
         "fr": "Metroidvania classique d'action et d'exploration mettant en scène un escargot.",
         "de": "Klassisches Action-Metroidvania rund um eine mutige kleine Schnecke.",
         "ru": "Классическая метроидвания про отважную улитку на Nintendo 3DS.",
-        "ja": "勇敢なカタツムリが冒険する王道探索アクション・メトロイドヴァニア。"
+        "ja": "勇敢なカタツムリが冒険する王道探索アクション・メトロイドヴァニア。",
+        "tr": "Cesur bir salyangozun başrolde olduğu klasik aksiyon-keşif Metroidvania oyunu."
       },
       "nayasquest": {
         "es": "Rompecabezas de perspectiva isométrica de Terry Cavanagh en Nintendo 3DS.",
@@ -278,7 +286,8 @@
         "fr": "Jeu de réflexion isométrique à illusions d'optique de Terry Cavanagh sur 3DS.",
         "de": "Isometrisches Perspektiv-Rätsel von Terry Cavanagh auf dem Nintendo 3DS.",
         "ru": "Изометрическая головоломка с оптическими иллюзиями от Терри Каваны.",
-        "ja": "テリー・カヴァナー作の錯視アイソメトリック・パズルアドベンチャー。"
+        "ja": "テリー・カヴァナー作の錯視アイソメトリック・パズルアドベンチャー。",
+        "tr": "Terry Cavanagh imzalı izometrik optik illüzyon bulmaca macerası 3DS'te."
       },
       "canabalt": {
         "es": "Corre y salta entre azoteas en el clásico endless runner de Adam Atomic.",
@@ -288,7 +297,8 @@
         "fr": "Courez et sautez sur les toits dans le célèbre endless runner d'Adam Atomic.",
         "de": "Renne und springe über Dächer in Adam Atomics ikonischem Endless-Runner.",
         "ru": "Бегите и прыгайте по крышам в культовом раннере от Адама Атомика.",
-        "ja": "ビルの屋上を疾走するアダム・アトミックの名作エンドレスランナー。"
+        "ja": "ビルの屋上を疾走するアダム・アトミックの名作エンドレスランナー。",
+        "tr": "Adam Atomic'in efsane sonsuz koşu oyununda çatılar arasında koş ve zıpla."
       },
       "robotwantskitty": {
         "es": "Plataformas metroidvania de mejoras para rescatar al gatito.",
@@ -298,7 +308,8 @@
         "fr": "Plateformer metroidvania bourré d'améliorations pour retrouver le chaton.",
         "de": "Mini-Metroidvania voller Upgrades auf der Suche nach dem Kätzchen.",
         "ru": "Мини-метроидвания с улучшениями о роботе, ищущем котёнка.",
-        "ja": "子猫を探してパワーアップを集めるミニ・メトロイドヴァニア。"
+        "ja": "子猫を探してパワーアップを集めるミニ・メトロイドヴァニア。",
+        "tr": "Kediciği bulmak için güçlendirmeler topladığın mini Metroidvania platform oyunu."
       },
       "growcube": {
         "es": "El clásico rompecabezas interactivo de eyezmaze, jugable con la pantalla táctil.",
@@ -308,7 +319,8 @@
         "fr": "Le célèbre casse-tête interactif d'eyezmaze, jouable à l'écran tactile.",
         "de": "eyezmazes interaktiver Puzzle-Klassiker, spielbar per 3DS-Touchscreen.",
         "ru": "Культовая интерактивная головоломка eyezmaze с управлением стилусом.",
-        "ja": "タッチスクリーンで遊べるeyezmazeの名作インタラクティブパズル。"
+        "ja": "タッチスクリーンで遊べるeyezmazeの名作インタラクティブパズル。",
+        "tr": "eyezmaze'in klasik etkileşimli bulmaca oyunu, 3DS dokunmatik ekranıyla oynanabilir."
       },
       "microputt": {
         "es": "Minigolf de precisión con controles táctiles para Nintendo 3DS.",
@@ -318,7 +330,8 @@
         "fr": "Minigolf de précision avec commandes tactiles sur Nintendo 3DS.",
         "de": "Präzisions-Minigolf mit direkter Touchscreen-Steuerung auf dem 3DS.",
         "ru": "Мини-гольф с точным сенсорным управлением на Nintendo 3DS.",
-        "ja": "タッチ操作で遊べる本格ミニチュアゴルフゲーム。"
+        "ja": "タッチ操作で遊べる本格ミニチュアゴルフゲーム。",
+        "tr": "Nintendo 3DS'te hassas dokunmatik kontrollü mini golf oyunu."
       },
       "blockscometh": {
         "es": "Escala bloques que caen sin parar antes de quedar aplastado.",
@@ -328,7 +341,8 @@
         "fr": "Escaladez des blocs qui tombent sans fin avant d'être écrasé.",
         "de": "Klettere über endlos fallende Blöcke, bevor sie dich zerquetschen.",
         "ru": "Карабкайтесь по падающим блокам, спасаясь от завала.",
-        "ja": "降り注ぐブロックを登り続けるハイスピードアクション。"
+        "ja": "降り注ぐブロックを登り続けるハイスピードアクション。",
+        "tr": "Yukarıdan yağmur gibi düşen blokların altında kalmadan durmadan tırman."
       },
       "fearless": {
         "es": "Acción arcade de combate contra el miedo con pantalla táctil y botones.",
@@ -338,7 +352,8 @@
         "fr": "Action arcade rythmée avec commandes tactiles et boutons.",
         "de": "Schnelle Arcade-Action mit Tasten- und Touchscreen-Steuerung.",
         "ru": "Динамичная аркада с кнопочным и сенсорным управлением.",
-        "ja": "ボタンとタッチ操作で挑むスピード感あるアーケードアクション。"
+        "ja": "ボタンとタッチ操作で挑むスピード感あるアーケードアクション。",
+        "tr": "Dokunmatik ekran ve tuşlarla içsel korkularla savaşan hızlı arcade aksiyon."
       },
       "levelup": {
         "es": "Sube de nivel explorando y desbloqueando habilidades en un mundo pixelado.",
@@ -348,7 +363,8 @@
         "fr": "Explorez, gagnez de l'XP et débloquez des compétences en pixel art.",
         "de": "Erkunde, sammle EP und schalte Fähigkeiten in diesem Pixel-Platformer frei.",
         "ru": "Исследуйте мир, копите опыт и открывайте новые умения.",
-        "ja": "経験値を稼いで能力を解放していくドット絵RPGプラットフォーム。"
+        "ja": "経験値を稼いで能力を解放していくドット絵RPGプラットフォーム。",
+        "tr": "Piksel dünyada keşfe çık, deneyim kazan ve yeni yeteneklerin kilidini aç."
       },
       "mode": {
         "es": "Shooter retro de plataformas y ejemplo insignia del motor Flixel.",
@@ -358,7 +374,8 @@
         "fr": "Jeu de tir et plateformes rétro, vitrine emblématique du moteur Flixel.",
         "de": "Retro-Platform-Shooter und Vorzeigespiel der Flixel-Engine.",
         "ru": "Ретро-платформер со стрельбой, визитная карточка движка Flixel.",
-        "ja": "Flixelエンジンの代表作であるレトロ・ラン＆ガンアクション。"
+        "ja": "Flixelエンジンの代表作であるレトロ・ラン＆ガンアクション。",
+        "tr": "Flixel motorunun vitrin oyunu olan retro koş-ve-vur aksiyon platformu."
       },
       "flashporter": {
         "es": "Compilador as2c que traduce ActionScript 3 a C nativo para Nintendo 3DS.",
@@ -368,7 +385,8 @@
         "fr": "Compilateur as2c traduisant ActionScript 3 en C natif pour Nintendo 3DS.",
         "de": "as2c-Compiler und Laufzeit, die ActionScript 3 in natives C für 3DS übersetzen.",
         "ru": "Компилятор as2c и среда, переводящие ActionScript 3 в нативный C для 3DS.",
-        "ja": "ActionScript 3をNintendo 3DS向けのネイティブCに変換するas2cコンパイラ。"
+        "ja": "ActionScript 3をNintendo 3DS向けのネイティブCに変換するas2cコンパイラ。",
+        "tr": "ActionScript 3 oyunlarını Nintendo 3DS için yerel C koduna çeviren as2c derleyicisi."
       }
     }
   },
@@ -385,7 +403,8 @@
         "fr": "Firmware DSP (dspfirm.cdc)",
         "de": "DSP-Firmware (dspfirm.cdc)",
         "ru": "Прошивка DSP (dspfirm.cdc)",
-        "ja": "DSPファームウェア（dspfirm.cdc）"
+        "ja": "DSPファームウェア（dspfirm.cdc）",
+        "tr": "DSP yazılımı (dspfirm.cdc)"
       },
       "help": {
         "es": "Sin él los juegos no tienen sonido. Si falta, la tienda lo vuelca desde tu consola automáticamente (como DSP1).",
@@ -395,7 +414,8 @@
         "fr": "Sans lui, les jeux n'ont pas de son. S'il manque, la boutique le récupère automatiquement depuis votre console (comme DSP1).",
         "de": "Ohne sie haben Spiele keinen Ton. Fehlt sie, dumpt der Shop sie automatisch von deiner Konsole (wie DSP1).",
         "ru": "Без нее в играх нет звука. Если ее нет, магазин сам сделает дамп с вашей консоли (как DSP1).",
-        "ja": "これがないとゲームの音が出ません。見つからない場合は、ストアが本体から自動でダンプします（DSP1と同様）。"
+        "ja": "これがないとゲームの音が出ません。見つからない場合は、ストアが本体から自動でダンプします（DSP1と同様）。",
+        "tr": "Olmadan oyunlarda ses çıkmaz. Eksikse mağaza konsolundan otomatik olarak çıkarır (DSP1 gibi)."
       }
     }
   ]

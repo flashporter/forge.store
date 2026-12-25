@@ -57,8 +57,9 @@ typedef struct {
     float volume;
 } Settings;
 extern Settings S;
-extern const char *LANGS[8];
-extern const char *LANG_NAMES[8];
+#define NLANGS 9
+extern const char *LANGS[NLANGS];
+extern const char *LANG_NAMES[NLANGS];
 void settings_load(void);
 void settings_save(void);
 /** Waits for settings/installed files still being written (call before exiting). */

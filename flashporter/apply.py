@@ -222,6 +222,8 @@ RULES = [
      r"    packs \+= _chunks\('github-pages', sorted\(\(ROMFS / 'reader-data'\)\.iterdir\(\)\)\)\r?\n",
      "", True),
     ('3ds/tools/media-manifest.py', r"REPO = 'EstebanPdN/forge\.store'", f"REPO = '{REPO}'", True),
+    ('tools/check-repository.py', r"LANGS=\{'es','en','pt','it','fr','de','ru','ja'\}",
+     "LANGS={'es','en','pt','it','fr','de','ru','ja','tr'}", True),
     ('tools/check-repository.py', r"'EstebanPdN/forge\.store'", f"'{REPO}'", True),
     ('tools/check-repository.py', r'raw\.githubusercontent\.com/EstebanPdN/forge\.store',
      f'raw.githubusercontent.com/{REPO}', True),
@@ -338,10 +340,28 @@ def clear_stale_romfs(check):
     return [f'stale upstream asset: {p}' for p in stale] if check else []
 
 
+def write_turkish_strings(check):
+    """Merges flashporter/tr-strings.json into 3ds/romfs/strings.json."""
+    source = HERE / 'tr-strings.json'
+    target = ROOT / '3ds/romfs/strings.json'
+    if not source.exists() or not target.exists():
+        return ['missing tr-strings.json or 3ds/romfs/strings.json']
+    tr = json.loads(source.read_text(encoding='utf-8'))
+    data = json.loads(target.read_text(encoding='utf-8'))
+    if data.get('tr') == tr:
+        return []
+    if check:
+        return ['3ds/romfs/strings.json missing or outdated Turkish (tr) locale']
+    data['tr'] = tr
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return []
+
+
 def main():
     check = '--check' in sys.argv
     applied, skipped, warnings = apply_rules(check)
     warnings += write_catalog(check)
+    warnings += write_turkish_strings(check)
     warnings += clear_media(check)
     warnings += clear_stale_romfs(check)
     warnings += write_readme(check)

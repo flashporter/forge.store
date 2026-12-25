@@ -40,7 +40,7 @@ def paths(value):
         for v in value:paths(v)
 paths(cat)
 # Store text is localized in all eight interface languages (Universal-DB text is not ours).
-LANGS={'es','en','pt','it','fr','de','ru','ja'}
+LANGS={'es','en','pt','it','fr','de','ru','ja','tr'}
 def locales(value,where):
     if isinstance(value,dict):
         if value and set(value)<=LANGS and 'en' in value:

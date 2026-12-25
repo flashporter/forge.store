@@ -18,7 +18,9 @@ source of truth; the overlay holds the data and a script that applies it.
 | `make-theme-bg.py` | Generates FlashPorter's porcelain/crimson Light and obsidian/crimson Dark dot-grid backgrounds. |
 | `make-brand-coins.py` | Redraws the 6 metallic coin atlases (proper RGBA alpha compositing) and crimson-ringed circular `profile.ftx`. |
 | `make-reader-data.py` | Packs FlashPorter's own public GitHub offline reader data (`FGH2`) and removes upstream `reader-art`. |
-| `check.py` | Validates the catalog, CIA detection, screenshots, assets and applied state. |
+| `patch-turkish-fonts.py` | Adds missing Turkish glyphs (`ğĞşŞıİ`) to `3ds/romfs/gfx/fonts.bin` on `glyphs-5.ftx`. |
+| `tr-strings.json` | Complete Turkish (`tr`) native UI strings merged into `3ds/romfs/strings.json` by `apply.py`. |
+| `check.py` | Validates the catalog (9 languages), Turkish glyphs, CIA detection, screenshots, assets and applied state. |
 | `store-README.md` | The repository README of the fork. |
 | `cache/` | GitHub responses, downloaded art and local Windows build helpers; ignored by git. |
 
@@ -33,6 +35,7 @@ python flashporter/make-theme-bg.py           # regenerate Light and Dark store 
 python flashporter/make-ui-brand.py           # rebrand the native UI atlas (ui.ftx)
 python flashporter/make-brand-coins.py        # redraw the coin atlases and circular profile portrait
 python flashporter/make-reader-data.py        # pack FlashPorter offline GitHub reader data
+python flashporter/patch-turkish-fonts.py     # ensure Turkish glyphs (ğĞşŞıİ) are in fonts.bin
 python flashporter/check.py                   # validate everything
 ```
 

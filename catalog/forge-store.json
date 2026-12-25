@@ -13,7 +13,8 @@
       "fr": "Boutique de jeux Flash pour Nintendo 3DS",
       "de": "Flash-Spiele-Shop für Nintendo 3DS",
       "ru": "Магазин Flash-игр для Nintendo 3DS",
-      "ja": "Nintendo 3DS向けFlashゲームストア"
+      "ja": "Nintendo 3DS向けFlashゲームストア",
+      "tr": "Nintendo 3DS Flash oyun mağazası"
     },
     "revision": 2,
     "updated": "2026-12-25",
@@ -55,7 +56,8 @@
         "fr": "Firmware DSP (dspfirm.cdc)",
         "de": "DSP-Firmware (dspfirm.cdc)",
         "ru": "Прошивка DSP (dspfirm.cdc)",
-        "ja": "DSPファームウェア（dspfirm.cdc）"
+        "ja": "DSPファームウェア（dspfirm.cdc）",
+        "tr": "DSP yazılımı (dspfirm.cdc)"
       },
       "help": {
         "es": "Sin él los juegos no tienen sonido. Si falta, la tienda lo vuelca desde tu consola automáticamente (como DSP1).",
@@ -65,7 +67,8 @@
         "fr": "Sans lui, les jeux n'ont pas de son. S'il manque, la boutique le récupère automatiquement depuis votre console (comme DSP1).",
         "de": "Ohne sie haben Spiele keinen Ton. Fehlt sie, dumpt der Shop sie automatisch von deiner Konsole (wie DSP1).",
         "ru": "Без нее в играх нет звука. Если ее нет, магазин сам сделает дамп с вашей консоли (как DSP1).",
-        "ja": "これがないとゲームの音が出ません。見つからない場合は、ストアが本体から自動でダンプします（DSP1と同様）。"
+        "ja": "これがないとゲームの音が出ません。見つからない場合は、ストアが本体から自動でダンプします（DSP1と同様）。",
+        "tr": "Olmadan oyunlarda ses çıkmaz. Eksikse mağaza konsolundan otomatik olarak çıkarır (DSP1 gibi)."
       }
     }
   ],
@@ -80,7 +83,8 @@
         "fr": "Tout",
         "de": "Alle",
         "ru": "Все",
-        "ja": "すべて"
+        "ja": "すべて",
+        "tr": "Tümü"
       },
       "icon": "grid"
     },
@@ -94,7 +98,8 @@
         "fr": "Jeux",
         "de": "Spiele",
         "ru": "Игры",
-        "ja": "ゲーム"
+        "ja": "ゲーム",
+        "tr": "Oyunlar"
       },
       "icon": "gamepad"
     },
@@ -108,7 +113,8 @@
         "fr": "Démos",
         "de": "Demos",
         "ru": "Демо",
-        "ja": "デモ"
+        "ja": "デモ",
+        "tr": "Demolar"
       },
       "icon": "layers"
     },
@@ -122,7 +128,8 @@
         "fr": "Outils",
         "de": "Tools",
         "ru": "Утилиты",
-        "ja": "ツール"
+        "ja": "ツール",
+        "tr": "Araçlar"
       },
       "icon": "wrench"
     }
@@ -168,7 +175,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -182,7 +190,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -194,7 +203,8 @@
         "fr": "Aventure d'action surréaliste 16 bits, traduite en C pour Nintendo 3DS.",
         "de": "Surreales 16-Bit-Action-Adventure, nach C für Nintendo 3DS übersetzt.",
         "ru": "Сюрреалистичное 16-битное приключение, переведённое на C для Nintendo 3DS.",
-        "ja": "幻想的な16ビット風アクションアドベンチャーをC言語へ変換し3DSに移植。"
+        "ja": "幻想的な16ビット風アクションアドベンチャーをC言語へ変換し3DSに移植。",
+        "tr": "ActionScript'ten C'ye çevrilen sürreal 16-bit aksiyon-macera, Nintendo 3DS'te."
       },
       "description": {
         "es": "Aventura de acción surrealista de 16 bits, traducida a C para Nintendo 3DS.",
@@ -204,56 +214,63 @@
         "fr": "Aventure d'action surréaliste 16 bits, traduite en C pour Nintendo 3DS.",
         "de": "Surreales 16-Bit-Action-Adventure, nach C für Nintendo 3DS übersetzt.",
         "ru": "Сюрреалистичное 16-битное приключение, переведённое на C для Nintendo 3DS.",
-        "ja": "幻想的な16ビット風アクションアドベンチャーをC言語へ変換し3DSに移植。"
+        "ja": "幻想的な16ビット風アクションアドベンチャーをC言語へ変換し3DSに移植。",
+        "tr": "ActionScript'ten C'ye çevrilen sürreal 16-bit aksiyon-macera, Nintendo 3DS'te."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -313,6 +330,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:24Z",
@@ -406,7 +427,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -420,7 +442,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -434,7 +457,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         },
         {
@@ -448,7 +472,8 @@
             "fr": "Écran 4",
             "de": "Bildschirm 4",
             "ru": "Экран 4",
-            "ja": "画面 4"
+            "ja": "画面 4",
+            "tr": "Ekran 4"
           }
         }
       ],
@@ -460,7 +485,8 @@
         "fr": "Bâtissez et défendez votre royaume en défilement latéral sur Nintendo 3DS.",
         "de": "Baue und verteidige dein Königreich im Side-Scroller nativ auf dem 3DS.",
         "ru": "Постройте и защитите своё королевство с видом сбоку на Nintendo 3DS.",
-        "ja": "横スクロールの王国建設・防衛ゲームをNintendo 3DSでネイティブ動作。"
+        "ja": "横スクロールの王国建設・防衛ゲームをNintendo 3DSでネイティブ動作。",
+        "tr": "Yandan görünümlü krallığını kur ve savun; Nintendo 3DS'te yerel olarak çalışır."
       },
       "description": {
         "es": "Construye y defiende tu reino en desplazamiento lateral, nativo en 3DS.",
@@ -470,56 +496,63 @@
         "fr": "Bâtissez et défendez votre royaume en défilement latéral sur Nintendo 3DS.",
         "de": "Baue und verteidige dein Königreich im Side-Scroller nativ auf dem 3DS.",
         "ru": "Постройте и защитите своё королевство с видом сбоку на Nintendo 3DS.",
-        "ja": "横スクロールの王国建設・防衛ゲームをNintendo 3DSでネイティブ動作。"
+        "ja": "横スクロールの王国建設・防衛ゲームをNintendo 3DSでネイティブ動作。",
+        "tr": "Yandan görünümlü krallığını kur ve savun; Nintendo 3DS'te yerel olarak çalışır."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, X · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, X · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, X · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, X · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, X · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, X · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, X · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, X · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, X · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -579,6 +612,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:39:19Z",
@@ -672,7 +709,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -686,7 +724,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -700,7 +739,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         },
         {
@@ -714,7 +754,8 @@
             "fr": "Écran 4",
             "de": "Bildschirm 4",
             "ru": "Экран 4",
-            "ja": "画面 4"
+            "ja": "画面 4",
+            "tr": "Ekran 4"
           }
         }
       ],
@@ -726,7 +767,8 @@
         "fr": "Metroidvania classique d'action et d'exploration mettant en scène un escargot.",
         "de": "Klassisches Action-Metroidvania rund um eine mutige kleine Schnecke.",
         "ru": "Классическая метроидвания про отважную улитку на Nintendo 3DS.",
-        "ja": "勇敢なカタツムリが冒険する王道探索アクション・メトロイドヴァニア。"
+        "ja": "勇敢なカタツムリが冒険する王道探索アクション・メトロイドヴァニア。",
+        "tr": "Cesur bir salyangozun başrolde olduğu klasik aksiyon-keşif Metroidvania oyunu."
       },
       "description": {
         "es": "Metroidvania clásico de acción y exploración protagonizado por un caracol.",
@@ -736,56 +778,63 @@
         "fr": "Metroidvania classique d'action et d'exploration mettant en scène un escargot.",
         "de": "Klassisches Action-Metroidvania rund um eine mutige kleine Schnecke.",
         "ru": "Классическая метроидвания про отважную улитку на Nintendo 3DS.",
-        "ja": "勇敢なカタツムリが冒険する王道探索アクション・メトロイドヴァニア。"
+        "ja": "勇敢なカタツムリが冒険する王道探索アクション・メトロイドヴァニア。",
+        "tr": "Cesur bir salyangozun başrolde olduğu klasik aksiyon-keşif Metroidvania oyunu."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, Y, L, R, START",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, Y, L, R, START",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, Y, L, R, START",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -845,6 +894,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:41:22Z",
@@ -938,7 +991,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -952,7 +1006,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -966,7 +1021,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         },
         {
@@ -980,7 +1036,8 @@
             "fr": "Écran 4",
             "de": "Bildschirm 4",
             "ru": "Экран 4",
-            "ja": "画面 4"
+            "ja": "画面 4",
+            "tr": "Ekran 4"
           }
         }
       ],
@@ -992,7 +1049,8 @@
         "fr": "Jeu de réflexion isométrique à illusions d'optique de Terry Cavanagh sur 3DS.",
         "de": "Isometrisches Perspektiv-Rätsel von Terry Cavanagh auf dem Nintendo 3DS.",
         "ru": "Изометрическая головоломка с оптическими иллюзиями от Терри Каваны.",
-        "ja": "テリー・カヴァナー作の錯視アイソメトリック・パズルアドベンチャー。"
+        "ja": "テリー・カヴァナー作の錯視アイソメトリック・パズルアドベンチャー。",
+        "tr": "Terry Cavanagh imzalı izometrik optik illüzyon bulmaca macerası 3DS'te."
       },
       "description": {
         "es": "Rompecabezas de perspectiva isométrica de Terry Cavanagh en Nintendo 3DS.",
@@ -1002,56 +1060,63 @@
         "fr": "Jeu de réflexion isométrique à illusions d'optique de Terry Cavanagh sur 3DS.",
         "de": "Isometrisches Perspektiv-Rätsel von Terry Cavanagh auf dem Nintendo 3DS.",
         "ru": "Изометрическая головоломка с оптическими иллюзиями от Терри Каваны.",
-        "ja": "テリー・カヴァナー作の錯視アイソメトリック・パズルアドベンチャー。"
+        "ja": "テリー・カヴァナー作の錯視アイソメトリック・パズルアドベンチャー。",
+        "tr": "Terry Cavanagh imzalı izometrik optik illüzyon bulmaca macerası 3DS'te."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, Y, L, START, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, Y, L, START, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, Y, L, START, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -1111,6 +1176,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:40:36Z",
@@ -1204,7 +1273,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -1218,7 +1288,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -1232,7 +1303,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -1244,7 +1316,8 @@
         "fr": "Courez et sautez sur les toits dans le célèbre endless runner d'Adam Atomic.",
         "de": "Renne und springe über Dächer in Adam Atomics ikonischem Endless-Runner.",
         "ru": "Бегите и прыгайте по крышам в культовом раннере от Адама Атомика.",
-        "ja": "ビルの屋上を疾走するアダム・アトミックの名作エンドレスランナー。"
+        "ja": "ビルの屋上を疾走するアダム・アトミックの名作エンドレスランナー。",
+        "tr": "Adam Atomic'in efsane sonsuz koşu oyununda çatılar arasında koş ve zıpla."
       },
       "description": {
         "es": "Corre y salta entre azoteas en el clásico endless runner de Adam Atomic.",
@@ -1254,56 +1327,63 @@
         "fr": "Courez et sautez sur les toits dans le célèbre endless runner d'Adam Atomic.",
         "de": "Renne und springe über Dächer in Adam Atomics ikonischem Endless-Runner.",
         "ru": "Бегите и прыгайте по крышам в культовом раннере от Адама Атомика.",
-        "ja": "ビルの屋上を疾走するアダム・アトミックの名作エンドレスランナー。"
+        "ja": "ビルの屋上を疾走するアダム・アトミックの名作エンドレスランナー。",
+        "tr": "Adam Atomic'in efsane sonsuz koşu oyununda çatılar arasında koş ve zıpla."
       },
       "features": {
         "es": [
+          "Controles: A, B · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -1363,6 +1443,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:42:23Z",
@@ -1456,7 +1540,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -1470,7 +1555,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -1484,7 +1570,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -1496,7 +1583,8 @@
         "fr": "Plateformer metroidvania bourré d'améliorations pour retrouver le chaton.",
         "de": "Mini-Metroidvania voller Upgrades auf der Suche nach dem Kätzchen.",
         "ru": "Мини-метроидвания с улучшениями о роботе, ищущем котёнка.",
-        "ja": "子猫を探してパワーアップを集めるミニ・メトロイドヴァニア。"
+        "ja": "子猫を探してパワーアップを集めるミニ・メトロイドヴァニア。",
+        "tr": "Kediciği bulmak için güçlendirmeler topladığın mini Metroidvania platform oyunu."
       },
       "description": {
         "es": "Plataformas metroidvania de mejoras para rescatar al gatito.",
@@ -1506,56 +1594,63 @@
         "fr": "Plateformer metroidvania bourré d'améliorations pour retrouver le chaton.",
         "de": "Mini-Metroidvania voller Upgrades auf der Suche nach dem Kätzchen.",
         "ru": "Мини-метроидвания с улучшениями о роботе, ищущем котёнка.",
-        "ja": "子猫を探してパワーアップを集めるミニ・メトロイドヴァニア。"
+        "ja": "子猫を探してパワーアップを集めるミニ・メトロイドヴァニア。",
+        "tr": "Kediciği bulmak için güçlendirmeler topladığın mini Metroidvania platform oyunu."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, Y, R, START",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, Y, R, START",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, Y, R, START",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, Y, R, START",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, Y, R, START",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, Y, R, START",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, Y, R, START",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, Y, R, START",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, Y, R, START",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -1615,6 +1710,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:15Z",
@@ -1708,7 +1807,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -1722,7 +1822,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -1736,7 +1837,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -1748,7 +1850,8 @@
         "fr": "Le célèbre casse-tête interactif d'eyezmaze, jouable à l'écran tactile.",
         "de": "eyezmazes interaktiver Puzzle-Klassiker, spielbar per 3DS-Touchscreen.",
         "ru": "Культовая интерактивная головоломка eyezmaze с управлением стилусом.",
-        "ja": "タッチスクリーンで遊べるeyezmazeの名作インタラクティブパズル。"
+        "ja": "タッチスクリーンで遊べるeyezmazeの名作インタラクティブパズル。",
+        "tr": "eyezmaze'in klasik etkileşimli bulmaca oyunu, 3DS dokunmatik ekranıyla oynanabilir."
       },
       "description": {
         "es": "El clásico rompecabezas interactivo de eyezmaze, jugable con la pantalla táctil.",
@@ -1758,56 +1861,63 @@
         "fr": "Le célèbre casse-tête interactif d'eyezmaze, jouable à l'écran tactile.",
         "de": "eyezmazes interaktiver Puzzle-Klassiker, spielbar per 3DS-Touchscreen.",
         "ru": "Культовая интерактивная головоломка eyezmaze с управлением стилусом.",
-        "ja": "タッチスクリーンで遊べるeyezmazeの名作インタラクティブパズル。"
+        "ja": "タッチスクリーンで遊べるeyezmazeの名作インタラクティブパズル。",
+        "tr": "eyezmaze'in klasik etkileşimli bulmaca oyunu, 3DS dokunmatik ekranıyla oynanabilir."
       },
       "features": {
         "es": [
+          "Controles: Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Compatible con la pantalla táctil de Nintendo 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Nintendo 3DS touch screen controls",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles na tela de toque do Nintendo 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi sul touch screen di Nintendo 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes sur l'écran tactile Nintendo 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "Touchscreen-Steuerung auf dem Nintendo 3DS",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление через сенсорный экран Nintendo 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "Nintendo 3DSタッチスクリーン操作に対応",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -1867,6 +1977,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-19T11:14:57Z",
@@ -1960,7 +2074,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -1974,7 +2089,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -1988,7 +2104,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -2000,7 +2117,8 @@
         "fr": "Minigolf de précision avec commandes tactiles sur Nintendo 3DS.",
         "de": "Präzisions-Minigolf mit direkter Touchscreen-Steuerung auf dem 3DS.",
         "ru": "Мини-гольф с точным сенсорным управлением на Nintendo 3DS.",
-        "ja": "タッチ操作で遊べる本格ミニチュアゴルフゲーム。"
+        "ja": "タッチ操作で遊べる本格ミニチュアゴルフゲーム。",
+        "tr": "Nintendo 3DS'te hassas dokunmatik kontrollü mini golf oyunu."
       },
       "description": {
         "es": "Minigolf de precisión con controles táctiles para Nintendo 3DS.",
@@ -2010,56 +2128,63 @@
         "fr": "Minigolf de précision avec commandes tactiles sur Nintendo 3DS.",
         "de": "Präzisions-Minigolf mit direkter Touchscreen-Steuerung auf dem 3DS.",
         "ru": "Мини-гольф с точным сенсорным управлением на Nintendo 3DS.",
-        "ja": "タッチ操作で遊べる本格ミニチュアゴルフゲーム。"
+        "ja": "タッチ操作で遊べる本格ミニチュアゴルフゲーム。",
+        "tr": "Nintendo 3DS'te hassas dokunmatik kontrollü mini golf oyunu."
       },
       "features": {
         "es": [
+          "Controles: Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Compatible con la pantalla táctil de Nintendo 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Nintendo 3DS touch screen controls",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles na tela de toque do Nintendo 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi sul touch screen di Nintendo 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes sur l'écran tactile Nintendo 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "Touchscreen-Steuerung auf dem Nintendo 3DS",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление через сенсорный экран Nintendo 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "Nintendo 3DSタッチスクリーン操作に対応",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -2119,6 +2244,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-19T11:12:13Z",
@@ -2212,7 +2341,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -2226,7 +2356,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -2240,7 +2371,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -2252,7 +2384,8 @@
         "fr": "Escaladez des blocs qui tombent sans fin avant d'être écrasé.",
         "de": "Klettere über endlos fallende Blöcke, bevor sie dich zerquetschen.",
         "ru": "Карабкайтесь по падающим блокам, спасаясь от завала.",
-        "ja": "降り注ぐブロックを登り続けるハイスピードアクション。"
+        "ja": "降り注ぐブロックを登り続けるハイスピードアクション。",
+        "tr": "Yukarıdan yağmur gibi düşen blokların altında kalmadan durmadan tırman."
       },
       "description": {
         "es": "Escala bloques que caen sin parar antes de quedar aplastado.",
@@ -2262,56 +2395,63 @@
         "fr": "Escaladez des blocs qui tombent sans fin avant d'être écrasé.",
         "de": "Klettere über endlos fallende Blöcke, bevor sie dich zerquetschen.",
         "ru": "Карабкайтесь по падающим блокам, спасаясь от завала.",
-        "ja": "降り注ぐブロックを登り続けるハイスピードアクション。"
+        "ja": "降り注ぐブロックを登り続けるハイスピードアクション。",
+        "tr": "Yukarıdan yağmur gibi düşen blokların altında kalmadan durmadan tırman."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -2371,6 +2511,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:53Z",
@@ -2464,7 +2608,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -2478,7 +2623,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -2492,7 +2638,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -2504,7 +2651,8 @@
         "fr": "Action arcade rythmée avec commandes tactiles et boutons.",
         "de": "Schnelle Arcade-Action mit Tasten- und Touchscreen-Steuerung.",
         "ru": "Динамичная аркада с кнопочным и сенсорным управлением.",
-        "ja": "ボタンとタッチ操作で挑むスピード感あるアーケードアクション。"
+        "ja": "ボタンとタッチ操作で挑むスピード感あるアーケードアクション。",
+        "tr": "Dokunmatik ekran ve tuşlarla içsel korkularla savaşan hızlı arcade aksiyon."
       },
       "description": {
         "es": "Acción arcade de combate contra el miedo con pantalla táctil y botones.",
@@ -2514,64 +2662,63 @@
         "fr": "Action arcade rythmée avec commandes tactiles et boutons.",
         "de": "Schnelle Arcade-Action mit Tasten- und Touchscreen-Steuerung.",
         "ru": "Динамичная аркада с кнопочным и сенсорным управлением.",
-        "ja": "ボタンとタッチ操作で挑むスピード感あるアーケードアクション。"
+        "ja": "ボタンとタッチ操作で挑むスピード感あるアーケードアクション。",
+        "tr": "Dokunmatik ekran ve tuşlarla içsel korkularla savaşan hızlı arcade aksiyon."
       },
       "features": {
         "es": [
+          "Controles: A, B · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Compatible con la pantalla táctil de Nintendo 3DS",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Nintendo 3DS touch screen controls",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles na tela de toque do Nintendo 3DS",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi sul touch screen di Nintendo 3DS",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes sur l'écran tactile Nintendo 3DS",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "Touchscreen-Steuerung auf dem Nintendo 3DS",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление через сенсорный экран Nintendo 3DS",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "Nintendo 3DSタッチスクリーン操作に対応",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -2631,6 +2778,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:38:32Z",
@@ -2724,7 +2875,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -2738,7 +2890,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -2752,7 +2905,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         },
         {
@@ -2766,7 +2920,8 @@
             "fr": "Écran 4",
             "de": "Bildschirm 4",
             "ru": "Экран 4",
-            "ja": "画面 4"
+            "ja": "画面 4",
+            "tr": "Ekran 4"
           }
         }
       ],
@@ -2778,7 +2933,8 @@
         "fr": "Explorez, gagnez de l'XP et débloquez des compétences en pixel art.",
         "de": "Erkunde, sammle EP und schalte Fähigkeiten in diesem Pixel-Platformer frei.",
         "ru": "Исследуйте мир, копите опыт и открывайте новые умения.",
-        "ja": "経験値を稼いで能力を解放していくドット絵RPGプラットフォーム。"
+        "ja": "経験値を稼いで能力を解放していくドット絵RPGプラットフォーム。",
+        "tr": "Piksel dünyada keşfe çık, deneyim kazan ve yeni yeteneklerin kilidini aç."
       },
       "description": {
         "es": "Sube de nivel explorando y desbloqueando habilidades en un mundo pixelado.",
@@ -2788,56 +2944,63 @@
         "fr": "Explorez, gagnez de l'XP et débloquez des compétences en pixel art.",
         "de": "Erkunde, sammle EP und schalte Fähigkeiten in diesem Pixel-Platformer frei.",
         "ru": "Исследуйте мир, копите опыт и открывайте новые умения.",
-        "ja": "経験値を稼いで能力を解放していくドット絵RPGプラットフォーム。"
+        "ja": "経験値を稼いで能力を解放していくドット絵RPGプラットフォーム。",
+        "tr": "Piksel dünyada keşfe çık, deneyim kazan ve yeni yeteneklerin kilidini aç."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, START",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, START",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, START",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, START",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, START",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, START",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, START",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, START",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, START",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -2897,6 +3060,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:43:29Z",
@@ -2990,7 +3157,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -3004,7 +3172,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -3016,7 +3185,8 @@
         "fr": "Jeu de tir et plateformes rétro, vitrine emblématique du moteur Flixel.",
         "de": "Retro-Platform-Shooter und Vorzeigespiel der Flixel-Engine.",
         "ru": "Ретро-платформер со стрельбой, визитная карточка движка Flixel.",
-        "ja": "Flixelエンジンの代表作であるレトロ・ラン＆ガンアクション。"
+        "ja": "Flixelエンジンの代表作であるレトロ・ラン＆ガンアクション。",
+        "tr": "Flixel motorunun vitrin oyunu olan retro koş-ve-vur aksiyon platformu."
       },
       "description": {
         "es": "Shooter retro de plataformas y ejemplo insignia del motor Flixel.",
@@ -3026,56 +3196,63 @@
         "fr": "Jeu de tir et plateformes rétro, vitrine emblématique du moteur Flixel.",
         "de": "Retro-Platform-Shooter und Vorzeigespiel der Flixel-Engine.",
         "ru": "Ретро-платформер со стрельбой, визитная карточка движка Flixel.",
-        "ja": "Flixelエンジンの代表作であるレトロ・ラン＆ガンアクション。"
+        "ja": "Flixelエンジンの代表作であるレトロ・ラン＆ガンアクション。",
+        "tr": "Flixel motorunun vitrin oyunu olan retro koş-ve-vur aksiyon platformu."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, Y, R",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, Y, R",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, Y, R",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, Y, R",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, Y, R",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, Y, R",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, Y, R",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, Y, R",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, Y, R",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -3135,6 +3312,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:42:59Z",
@@ -3227,7 +3408,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -3239,7 +3421,8 @@
         "fr": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -3249,56 +3432,63 @@
         "fr": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxInvaders by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad (Left/Right) · A, B, L, R",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad (Left/Right) · A, B, L, R",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad (Left/Right) · A, B, L, R",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -3358,6 +3548,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:40:25Z",
@@ -3450,7 +3644,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -3462,7 +3657,8 @@
         "fr": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -3472,56 +3668,63 @@
         "fr": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxTeroids by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, L, R · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, L, R · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, L, R · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, L, R · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, L, R · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, L, R · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, L, R · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, L, R · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, L, R · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -3581,6 +3784,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:40:23Z",
@@ -3673,7 +3880,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -3685,7 +3893,8 @@
         "fr": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -3695,56 +3904,63 @@
         "fr": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "EZPlatformer by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -3804,6 +4020,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:43Z",
@@ -3896,7 +4116,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -3910,7 +4131,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -3922,7 +4144,8 @@
         "fr": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -3932,56 +4155,63 @@
         "fr": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxBloom by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: A, B, X, Y · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B, X, Y · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B, X, Y · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B, X, Y · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B, X, Y · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B, X, Y · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B, X, Y · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B, X, Y · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B, X, Y · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -4041,6 +4271,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:42:17Z",
@@ -4133,7 +4367,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -4147,7 +4382,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -4159,7 +4395,8 @@
         "fr": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -4169,56 +4406,63 @@
         "fr": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxBlur by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: A, B, X, Y · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B, X, Y · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B, X, Y · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B, X, Y · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B, X, Y · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B, X, Y · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B, X, Y · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B, X, Y · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B, X, Y · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -4278,6 +4522,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:19Z",
@@ -4370,7 +4618,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -4384,7 +4633,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         },
         {
@@ -4398,7 +4648,8 @@
             "fr": "Écran 3",
             "de": "Bildschirm 3",
             "ru": "Экран 3",
-            "ja": "画面 3"
+            "ja": "画面 3",
+            "tr": "Ekran 3"
           }
         }
       ],
@@ -4410,7 +4661,8 @@
         "fr": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -4420,56 +4672,63 @@
         "fr": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "FlxCollisions by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -4529,6 +4788,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:45:48Z",
@@ -4621,7 +4884,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -4635,7 +4899,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -4647,7 +4912,8 @@
         "fr": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -4657,56 +4923,63 @@
         "fr": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Collisions Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: A, X, Y, L, R, SELECT · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, X, Y, L, R, SELECT · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, X, Y, L, R, SELECT · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, X, Y, L, R, SELECT · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, X, Y, L, R, SELECT · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, X, Y, L, R, SELECT · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, X, Y, L, R, SELECT · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, X, Y, L, R, SELECT · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, X, Y, L, R, SELECT · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -4766,6 +5039,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:32Z",
@@ -4858,7 +5135,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -4872,7 +5150,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -4884,7 +5163,8 @@
         "fr": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -4894,56 +5174,63 @@
         "fr": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Particles Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: A, B, SELECT · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B, SELECT · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B, SELECT · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B, SELECT · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B, SELECT · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B, SELECT · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B, SELECT · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B, SELECT · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B, SELECT · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -5003,6 +5290,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:43:29Z",
@@ -5095,7 +5386,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -5107,7 +5399,8 @@
         "fr": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -5117,56 +5410,63 @@
         "fr": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Path Finding Demo by mightiesthero on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: A, B, Y, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B, Y, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B, Y, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B, Y, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B, Y, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B, Y, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B, Y, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B, Y, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B, Y, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -5226,6 +5526,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:45:23Z",
@@ -5318,7 +5622,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -5330,7 +5635,8 @@
         "fr": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -5340,56 +5646,63 @@
         "fr": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Replay Demo by deadkidsong on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, Y, L, R",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, Y, L, R",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, Y, L, R",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, Y, L, R",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, Y, L, R",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, Y, L, R",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, Y, L, R",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, Y, L, R",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, Y, L, R",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -5449,6 +5762,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:43:58Z",
@@ -5541,7 +5858,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -5555,7 +5873,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -5567,7 +5886,8 @@
         "fr": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -5577,56 +5897,63 @@
         "fr": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Save Demo by TestSubject06 on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: A, B, X, Y, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: A, B, X, Y, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: A, B, X, Y, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: A, B, X, Y, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: A, B, X, Y, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: A, B, X, Y, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: A, B, X, Y, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: A, B, X, Y, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: A, B, X, Y, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -5686,6 +6013,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:41:42Z",
@@ -5778,7 +6109,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -5790,7 +6122,8 @@
         "fr": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -5800,56 +6133,63 @@
         "fr": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Split Screen Demo by phmongeau on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, Y, L, R, SELECT · Pantalla táctil",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, Y, L, R, SELECT · Touch screen",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, Y, L, R, SELECT · Tela de toque",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, Y, L, R, SELECT · Touch screen",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, Y, L, R, SELECT · Écran tactile",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, Y, L, R, SELECT · Touchscreen",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, Y, L, R, SELECT · Сенсорный экран",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, Y, L, R, SELECT · タッチスクリーン",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, Y, L, R, SELECT · Dokunmatik ekran",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -5909,6 +6249,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:11Z",
@@ -6001,7 +6345,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         },
         {
@@ -6015,7 +6360,8 @@
             "fr": "Écran 2",
             "de": "Bildschirm 2",
             "ru": "Экран 2",
-            "ja": "画面 2"
+            "ja": "画面 2",
+            "tr": "Ekran 2"
           }
         }
       ],
@@ -6027,7 +6373,8 @@
         "fr": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -6037,56 +6384,63 @@
         "fr": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Tilemap Demo by LordTim on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
+          "Controles: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript traducido a C nativo con FlashPorter (as2c)",
-          "Controles adaptados a cruceta y botones de 3DS",
           "Funciona en Old 3DS, 2DS y New 3DS",
           "Disponible en formato CIA y 3DSX con audio DSP"
         ],
         "en": [
+          "Controls: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript translated to native C with FlashPorter (as2c)",
-          "Mapped to Nintendo 3DS D-Pad and face buttons",
           "Runs on Old 3DS, 2DS and New 3DS",
           "Ships as CIA and 3DSX with DSP sound support"
         ],
         "pt": [
+          "Controles: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript traduzido para C nativo com FlashPorter (as2c)",
-          "Controles mapeados para direcional e botões do 3DS",
           "Funciona no Old 3DS, 2DS e New 3DS",
           "Disponível em CIA e 3DSX com áudio DSP"
         ],
         "it": [
+          "Comandi: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript tradotto in C nativo con FlashPorter (as2c)",
-          "Comandi mappati su D-Pad e pulsanti del 3DS",
           "Funziona su Old 3DS, 2DS e New 3DS",
           "Disponibile in formato CIA e 3DSX con audio DSP"
         ],
         "fr": [
+          "Commandes: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript traduit en C natif avec FlashPorter (as2c)",
-          "Commandes adaptées à la croix et aux boutons 3DS",
           "Fonctionne sur Old 3DS, 2DS et New 3DS",
           "Disponible en CIA et 3DSX avec audio DSP"
         ],
         "de": [
+          "Steuerung: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript mit FlashPorter (as2c) in natives C übersetzt",
-          "An Steuerkreuz und Tasten des Nintendo 3DS angepasst",
           "Läuft auf Old 3DS, 2DS und New 3DS",
           "Als CIA und 3DSX mit DSP-Sound-Unterstützung"
         ],
         "ru": [
+          "Управление: D-Pad · A, B, X, L, R, SELECT",
           "ActionScript переведён в нативный C через FlashPorter (as2c)",
-          "Управление адаптировано под крестовину и кнопки 3DS",
           "Работает на Old 3DS, 2DS и New 3DS",
           "Доступно в форматах CIA и 3DSX со звуком DSP"
         ],
         "ja": [
+          "操作: D-Pad · A, B, X, L, R, SELECT",
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
-          "3DSの十字ボタンと各種ボタンに操作を最適化",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "Kontroller: D-Pad · A, B, X, L, R, SELECT",
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -6146,6 +6500,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:44:59Z",
@@ -6238,7 +6596,8 @@
             "fr": "Écran 1",
             "de": "Bildschirm 1",
             "ru": "Экран 1",
-            "ja": "画面 1"
+            "ja": "画面 1",
+            "tr": "Ekran 1"
           }
         }
       ],
@@ -6250,7 +6609,8 @@
         "fr": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "description": {
         "es": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
@@ -6260,7 +6620,8 @@
         "fr": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "de": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
         "ru": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
-        "ja": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
+        "ja": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter.",
+        "tr": "Hello World by Adam Atomic on the Nintendo 3DS. The game's own ActionScript, translated to C with FlashPorter."
       },
       "features": {
         "es": [
@@ -6302,6 +6663,11 @@
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
           "Old 3DS・2DS・New 3DSすべてで動作",
           "DSP音声対応のCIA・3DSX両形式で配信"
+        ],
+        "tr": [
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu",
+          "DSP ses destekli CIA ve 3DSX sürümleri hazır"
         ]
       },
       "compat": {
@@ -6361,6 +6727,10 @@
             "ja": [
               "Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。",
               "変更履歴の全文は GitHub をご覧ください。"
+            ],
+            "tr": [
+              "Nintendo 3DS yerel sürümü (CIA ve 3DSX).",
+              "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
           "assetUpdated": "2026-12-25T14:43:51Z",
@@ -6450,7 +6820,8 @@
         "fr": "Compilateur as2c traduisant ActionScript 3 en C natif pour Nintendo 3DS.",
         "de": "as2c-Compiler und Laufzeit, die ActionScript 3 in natives C für 3DS übersetzen.",
         "ru": "Компилятор as2c и среда, переводящие ActionScript 3 в нативный C для 3DS.",
-        "ja": "ActionScript 3をNintendo 3DS向けのネイティブCに変換するas2cコンパイラ。"
+        "ja": "ActionScript 3をNintendo 3DS向けのネイティブCに変換するas2cコンパイラ。",
+        "tr": "ActionScript 3 oyunlarını Nintendo 3DS için yerel C koduna çeviren as2c derleyicisi."
       },
       "description": {
         "es": "Compilador as2c que traduce ActionScript 3 a C nativo para Nintendo 3DS.",
@@ -6460,7 +6831,8 @@
         "fr": "Compilateur as2c traduisant ActionScript 3 en C natif pour Nintendo 3DS.",
         "de": "as2c-Compiler und Laufzeit, die ActionScript 3 in natives C für 3DS übersetzen.",
         "ru": "Компилятор as2c и среда, переводящие ActionScript 3 в нативный C для 3DS.",
-        "ja": "ActionScript 3をNintendo 3DS向けのネイティブCに変換するas2cコンパイラ。"
+        "ja": "ActionScript 3をNintendo 3DS向けのネイティブCに変換するas2cコンパイラ。",
+        "tr": "ActionScript 3 oyunlarını Nintendo 3DS için yerel C koduna çeviren as2c derleyicisi."
       },
       "features": {
         "es": [
@@ -6494,6 +6866,10 @@
         "ja": [
           "FlashPorter (as2c) でActionScriptをネイティブCに変換",
           "Old 3DS・2DS・New 3DSすべてで動作"
+        ],
+        "tr": [
+          "ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi",
+          "Old 3DS, 2DS ve New 3DS ile tam uyumlu"
         ]
       },
       "compat": {

@@ -196,7 +196,7 @@ static void button_round(float x,float y,float w,float h,const char *label,const
 enum { CONFIRM_CANCEL_W=92, CONFIRM_INSTALL_X=114, CONFIRM_INSTALL_W=190,
        INSTALL_BROWSE_W=211, INSTALL_CANCEL_X=221, INSTALL_CANCEL_W=94,
        DETAIL_OPEN_W=140, DETAIL_UPDATE_X=149, INSTALL_RETRY_X=110,
-       LANG_SHEET_Y=50 /* language sheet: title, 4 rows, 14 px below the last */ };
+       LANG_SHEET_Y=38 /* language sheet: title, 5 rows for 9 languages */ };
 
 static bool hit(float x, float y, float w, float h) {
     return IN.touch_up && !IN.dragged && IN.start_x >= x && IN.start_x < x + w && IN.start_y >= y && IN.start_y < y + h &&
@@ -2798,7 +2798,7 @@ static float sscroll, sscroll_target, svelocity;
 static bool lang_open;
 static bool volume_drag;
 static int lang_focus;
-static const int lang_order[8] = {1, 0, 2, 3, 4, 5, 6, 7};
+static const int lang_order[NLANGS] = {8, 1, 0, 2, 3, 4, 5, 6, 7};
 static float lang_t;
 static const char *SET_KEYS[NSET] = {"settings.console", "settings.theme",   "settings.lang",   "settings.music",
                                      "settings.sfx",     "settings.volume",  "settings.format", "settings.channel",
@@ -2806,8 +2806,8 @@ static const char *SET_KEYS[NSET] = {"settings.console", "settings.theme",   "se
                                      "settings.updates"};
 static const char *SET_ICONS[NSET] = {"cpu", "moon",   "language", "music",  "sparkle", "volume",
                                       "cia", "shield", "globe",    "volume", "trash", "refresh", "download"};
-static const u32 SET_COLORS[NSET] = {0x59606a, 0xf2a100, 0x2f8fe0, 0x7c6fd6, 0x9b6fd6, 0xff8a1f,
-                                     0x4f9e86, 0x7c6fd6, 0x2f8fe0, 0x2f8fe0, 0x59606a, 0xe5484d, 0xff8a1f};
+static const u32 SET_COLORS[NSET] = {0x59606a, 0xf2a100, 0x2f8fe0, 0x7c6fd6, 0x9b6fd6, 0xe62429,
+                                     0x4f9e86, 0x7c6fd6, 0x2f8fe0, 0x2f8fe0, 0x59606a, 0xe5484d, 0xe62429};
 
 // Top screen while moving through the options: what is shown leaves quickly, then the
 // newly focused option arrives. set_shown is the option currently drawn up there.
@@ -2867,7 +2867,8 @@ static void set_change(int dir) {
         break;
     case SET_LANG:
         lang_open = true;
-        lang_focus = S.lang < 2 ? 1 - S.lang : S.lang;
+        lang_focus = 0;
+        for (int i = 0; i < NLANGS; i++) if (lang_order[i] == S.lang) lang_focus = i;
         lang_t = NOW;
         sfx("open");
         return;
@@ -2927,12 +2928,12 @@ static void settings_update(void) {
         }
         if (IN.repeat & (KEY_UP | KEY_DOWN | KEY_LEFT | KEY_RIGHT)) {
             int d = IN.repeat & KEY_DOWN ? 2 : IN.repeat & KEY_UP ? -2 : IN.repeat & KEY_RIGHT ? 1 : -1;
-            lang_focus = (int)clampf(lang_focus + d, 0, 7);
+            lang_focus = (int)clampf(lang_focus + d, 0, NLANGS - 1);
             sfx("move");
         }
         bool pick = IN.down & KEY_A;
-        for (int i = 0; i < 8; i++)
-            if (hit(i%2?165.6f:16,LANG_SHEET_Y+36+(i/2)*36,i%2?138.4f:145.6f,32))
+        for (int i = 0; i < NLANGS; i++)
+            if (hit(i%2?165.6f:16,LANG_SHEET_Y+34+(i/2)*32,i%2?138.4f:145.6f,28))
                 lang_focus = i, pick = true;
         if (pick) {
             S.lang = lang_order[lang_focus];
@@ -3163,12 +3164,15 @@ static void fmt_date(char *out, size_t n, const char *iso) {
         {"janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."},
         {"Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."},
     };
+    static const char *MON_TR[12] = {"Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"};
     if (S.lang == 1)
         snprintf(out, n, "%s %d, %d", MON[1][m - 1], d, y);
     else if (S.lang == 7)
         snprintf(out, n, "%d年%d月%d日", y, m, d);
     else if (S.lang == 6)
         snprintf(out, n, "%02d.%02d.%d", d, m, y);
+    else if (S.lang == 8)
+        snprintf(out, n, "%d %s %d", d, MON_TR[m - 1], y);
     else
         snprintf(out, n, S.lang == 5 ? "%d. %s %d" : "%d %s %d", d, MON[S.lang][m - 1], y);
 }
@@ -3329,22 +3333,22 @@ static void settings_bottom(float sa) {
         // A sheet risen from the bottom edge: its lower corners stay below the screen.
         rrect(6, y, 308, 240 - LANG_SHEET_Y + 20, 14, C(TH.surface, sa));
         rrect(147, y + 5, 26, 3, 1.5f, C(TH.line, .2f * sa));
-        text_style(T("settings.lang"),16,y+15,12,900,0,C(TH.ink,sa),AL_LEFT);
-        const char *en[] = {"Spanish", "English", "Portuguese", "Italian", "French", "German", "Russian", "Japanese"};
-        for (int i = 0; i < 8; i++) {
+        text_style(T("settings.lang"),16,y+13,12,900,0,C(TH.ink,sa),AL_LEFT);
+        const char *en[] = {"Spanish", "English", "Portuguese", "Italian", "French", "German", "Russian", "Japanese", "Turkish"};
+        for (int i = 0; i < NLANGS; i++) {
             int lang = lang_order[i];
-            float ly=y+36+(i/2)*36,lx=i%2?165.6f:16,lw=i%2?138.4f:145.6f;
-            rrect(lx,ly,lw,32,10,C(TH.surface2,sa));
-            rrect_outline(lx,ly,lw,32,10,i==lang_focus?1.5f:1,
+            float ly=y+34+(i/2)*32,lx=i%2?165.6f:16,lw=i%2?138.4f:145.6f;
+            rrect(lx,ly,lw,28,9,C(TH.surface2,sa));
+            rrect_outline(lx,ly,lw,28,9,i==lang_focus?1.5f:1,
                           C(i == lang_focus ? FORGE : TH.line, (i == lang_focus ? 1 : TH.line_a) * sa));
             char name[96],hint[96];
             fit_label_style(name,sizeof name,LANG_NAMES[lang],10,900,lw-61);
             float hint_width=fmaxf(0,lw-41-text_style_w(name,10,900,0));
             fit_label_style(hint,sizeof hint,en[lang],9,800,hint_width);
-            text_style(name,lx+9,ly+8.5f,10,900,0,C(TH.ink,sa),AL_LEFT);
-            text_style(hint,lx+lw-26,ly+10,9,800,0,C(TH.ink_faint,sa),AL_RIGHT);
-            circle(lx+lw-14.5f,ly+16,5.5f,C(lang==S.lang?FORGE:TH.line,(lang==S.lang?1:.32f)*sa));
-            circle(lx+lw-14.5f,ly+16,lang==S.lang?2:4,C(TH.surface2,sa));
+            text_style(name,lx+9,ly+6.5f,10,900,0,C(TH.ink,sa),AL_LEFT);
+            text_style(hint,lx+lw-26,ly+8,9,800,0,C(TH.ink_faint,sa),AL_RIGHT);
+            circle(lx+lw-14.5f,ly+14,5.5f,C(lang==S.lang?FORGE:TH.line,(lang==S.lang?1:.32f)*sa));
+            circle(lx+lw-14.5f,ly+14,lang==S.lang?2:4,C(TH.surface2,sa));
         }
     }
 }
@@ -3711,7 +3715,7 @@ void scenes_test_view(const char *name) {
     if(!strncmp(name,"seek-",5)){if(video_active()){if(!video_paused())video_pause();video_seek(strtof(name+5,NULL));video_ui_show(true);video_ui_until=NOW+100;}return;}
     if(!strcmp(name,"launch-fade")){launch_begin();return;}  // the fade and exit of a launch, without a title
     if(!strcmp(name,"light")||!strcmp(name,"dark")){S.dark=!strcmp(name,"dark");theme_apply();return;}
-    if(!strncmp(name,"lang-",5)){for(int i=0;i<8;i++)if(!strcmp(name+5,LANGS[i]))S.lang=i;text_reset();return;}
+    if(!strncmp(name,"lang-",5)){for(int i=0;i<NLANGS;i++)if(!strcmp(name+5,LANGS[i]))S.lang=i;text_reset();return;}
     video_stop();video_wanted=false;
     trans_phase=0;sheet_on=false;uninstall_on=false;lang_open=false;
     if(!strcmp(name,"home")||!strcmp(name,"home-universal")){scene=SC_HOME;searching=false;for(int i=0;i<NCATS;i++)if(!strcmp(CATS[i].id,!strcmp(name,"home-universal")?"universal":"forge"))cat=i;sel=0;home_enter(false);return;}
@@ -3756,7 +3760,7 @@ void scenes_test_view(const char *name) {
     if(!strncmp(name,"github:",7)){open_github(name+7,false);scene=SC_GITHUB;trans_phase=0;return;}
     if(!strcmp(name,"sd")){open_sd();scene=SC_SD;trans_phase=0;return;}
     if(!strcmp(name,"sd-fixture")){snprintf(sd_dir,sizeof sd_dir,"sdmc:/parity-fixture/");sd_focus=0;sd_restore[0]=0;sd_confirm=sd_delete_job=false;sd_scan();scene=SC_SD;trans_phase=0;return;}
-    if(!strcmp(name,"settings")||!strcmp(name,"languages")){open_settings();scene=SC_SETTINGS;trans_phase=0;lang_open=!strcmp(name,"languages");for(int i=0;i<8;i++)if(lang_order[i]==S.lang)lang_focus=i;lang_t=NOW-1;return;}
+    if(!strcmp(name,"settings")||!strcmp(name,"languages")){open_settings();scene=SC_SETTINGS;trans_phase=0;lang_open=!strcmp(name,"languages");for(int i=0;i<NLANGS;i++)if(lang_order[i]==S.lang)lang_focus=i;lang_t=NOW-1;return;}
     if(!strncmp(name,"github-",7)){
         bool user=!strcmp(name,"github-profile")||!strcmp(name,"github-repos")||!strcmp(name,"github-about");
         const char *target=user?"flashporter":"flashporter/forge.store";

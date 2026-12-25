@@ -35,8 +35,8 @@ static void release_update_date(json_t *app, char out[11]);
 static json_t *load_saved_object(const char *path);
 
 Settings S = {.dark = false, .music = true, .sfx = true, .cia = true, .volume = 0.8f, .lang = 1};
-const char *LANGS[8] = {"es", "en", "pt", "it", "fr", "de", "ru", "ja"};
-const char *LANG_NAMES[8] = {"Español", "English", "Português", "Italiano", "Français", "Deutsch", "Русский", "日本語"};
+const char *LANGS[NLANGS] = {"es", "en", "pt", "it", "fr", "de", "ru", "ja", "tr"};
+const char *LANG_NAMES[NLANGS] = {"Español", "English", "Português", "Italiano", "Français", "Deutsch", "Русский", "日本語", "Türkçe"};
 
 // ---- strings ------------------------------------------------------------------------
 void strings_load(void) {
@@ -45,7 +45,7 @@ void strings_load(void) {
 }
 
 const char *T(const char *key) {
-    const char *s = json_string_value(json_object_get(json_object_get(STRINGS, LANGS[S.lang >= 0 && S.lang < 8 ? S.lang : 1]), key));
+    const char *s = json_string_value(json_object_get(json_object_get(STRINGS, LANGS[S.lang >= 0 && S.lang < NLANGS ? S.lang : 1]), key));
     if (!s)
         s = json_string_value(json_object_get(json_object_get(STRINGS, "en"), key));
     if (!s)
@@ -58,7 +58,7 @@ const char *LJ(json_t *v) {
         return "";
     if (json_is_string(v))
         return json_string_value(v);
-    const char *s = json_string_value(json_object_get(v, LANGS[S.lang >= 0 && S.lang < 8 ? S.lang : 1]));
+    const char *s = json_string_value(json_object_get(v, LANGS[S.lang >= 0 && S.lang < NLANGS ? S.lang : 1]));
     if (!s)
         s = json_string_value(json_object_get(v, "en"));
     if (!s)
@@ -108,7 +108,7 @@ void settings_load(void) {
         S.volume = clampf(json_number_value(v), 0, 1);
     v = json_object_get(j, "lang");
     if (json_is_integer(v))
-        S.lang = (int)clampf(json_integer_value(v), 0, 7);
+        S.lang = (int)clampf(json_integer_value(v), 0, NLANGS - 1);
     json_decref(j);
 }
 

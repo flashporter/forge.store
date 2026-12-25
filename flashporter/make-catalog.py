@@ -27,7 +27,7 @@ ROOT = HERE.parent
 LOCAL_REPOS = ROOT.parent  # sibling clones (e.g. C:\Users\...\GitHub\<repo>)
 BRAND = json.loads((HERE / 'brand.json').read_text(encoding='utf-8'))
 CACHE = HERE / 'cache'
-LANGS = ['es', 'en', 'pt', 'it', 'fr', 'de', 'ru', 'ja']
+LANGS = ['es', 'en', 'pt', 'it', 'fr', 'de', 'ru', 'ja', 'tr']
 UA = {'User-Agent': 'flashporter-store-catalog', 'Accept': 'application/vnd.github+json'}
 HAS_GH = shutil.which('gh') is not None
 SIGNATURE = {0x10000: 0x23C, 0x10001: 0x13C, 0x10002: 0x7C, 0x10003: 0x23C, 0x10004: 0x13C, 0x10005: 0x7C}
@@ -41,6 +41,7 @@ RELEASE_NOTES = {
     'de': ['Nativer Nintendo-3DS-Build (CIA und 3DSX).', 'Den vollständigen Changelog gibt es auf GitHub.'],
     'ru': ['Нативная сборка для Nintendo 3DS (CIA и 3DSX).', 'Полный список изменений — на GitHub.'],
     'ja': ['Nintendo 3DS向けネイティブビルド（CIA / 3DSX）。', '変更履歴の全文は GitHub をご覧ください。'],
+    'tr': ['Nintendo 3DS yerel sürümü (CIA ve 3DSX).', "Tüm değişiklik geçmişi için GitHub'a göz at."],
 }
 
 SCREEN_LABEL = {
@@ -52,6 +53,31 @@ SCREEN_LABEL = {
     'de': 'Bildschirm {n}',
     'ru': 'Экран {n}',
     'ja': '画面 {n}',
+    'tr': 'Ekran {n}',
+}
+
+CONTROLS_PREFIX = {
+    'es': 'Controles',
+    'en': 'Controls',
+    'pt': 'Controles',
+    'it': 'Comandi',
+    'fr': 'Commandes',
+    'de': 'Steuerung',
+    'ru': 'Управление',
+    'ja': '操作',
+    'tr': 'Kontroller',
+}
+
+TOUCH_WORD = {
+    'es': 'Pantalla táctil',
+    'en': 'Touch screen',
+    'pt': 'Tela de toque',
+    'it': 'Touch screen',
+    'fr': 'Écran tactile',
+    'de': 'Touchscreen',
+    'ru': 'Сенсорный экран',
+    'ja': 'タッチスクリーン',
+    'tr': 'Dokunmatik ekran',
 }
 
 FEATURES_COMMON = {
@@ -64,6 +90,7 @@ FEATURES_COMMON = {
         'de': 'ActionScript mit FlashPorter (as2c) in natives C übersetzt',
         'ru': 'ActionScript переведён в нативный C через FlashPorter (as2c)',
         'ja': 'FlashPorter (as2c) でActionScriptをネイティブCに変換',
+        'tr': 'ActionScript, FlashPorter (as2c) ile yerel C koduna çevrildi',
     },
     'touch': {
         'es': 'Compatible con la pantalla táctil de Nintendo 3DS',
@@ -74,6 +101,7 @@ FEATURES_COMMON = {
         'de': 'Touchscreen-Steuerung auf dem Nintendo 3DS',
         'ru': 'Управление через сенсорный экран Nintendo 3DS',
         'ja': 'Nintendo 3DSタッチスクリーン操作に対応',
+        'tr': 'Nintendo 3DS dokunmatik ekran kontrol desteği',
     },
     'buttons': {
         'es': 'Controles adaptados a cruceta y botones de 3DS',
@@ -84,6 +112,7 @@ FEATURES_COMMON = {
         'de': 'An Steuerkreuz und Tasten des Nintendo 3DS angepasst',
         'ru': 'Управление адаптировано под крестовину и кнопки 3DS',
         'ja': '3DSの十字ボタンと各種ボタンに操作を最適化',
+        'tr': '3DS D-Pad ve aksiyon tuşlarına uyarlandı',
     },
     'both_models': {
         'es': 'Funciona en Old 3DS, 2DS y New 3DS',
@@ -94,6 +123,7 @@ FEATURES_COMMON = {
         'de': 'Läuft auf Old 3DS, 2DS und New 3DS',
         'ru': 'Работает на Old 3DS, 2DS и New 3DS',
         'ja': 'Old 3DS・2DS・New 3DSすべてで動作',
+        'tr': 'Old 3DS, 2DS ve New 3DS ile tam uyumlu',
     },
     'formats': {
         'es': 'Disponible en formato CIA y 3DSX con audio DSP',
@@ -104,6 +134,7 @@ FEATURES_COMMON = {
         'de': 'Als CIA und 3DSX mit DSP-Sound-Unterstützung',
         'ru': 'Доступно в форматах CIA и 3DSX со звуком DSP',
         'ja': 'DSP音声対応のCIA・3DSX両形式で配信',
+        'tr': 'DSP ses destekli CIA ve 3DSX sürümleri hazır',
     },
 }
 
@@ -275,19 +306,49 @@ def localized(text):
     return {lang: text for lang in LANGS}
 
 
+def controls_summary(port_json):
+    """Builds a localized per-game 3DS controls highlight directly from port.json."""
+    c3 = port_json.get('3ds') or {}
+    raw_keys = []
+    for entry in (c3.get('keys') or []):
+        if isinstance(entry, (list, tuple)) and entry and isinstance(entry[0], str):
+            k = entry[0].upper()
+            if k not in raw_keys:
+                raw_keys.append(k)
+    has_touch = bool(c3.get('touch')) or ('TOUCH' in raw_keys)
+    dirs = [k for k in ('LEFT', 'RIGHT', 'UP', 'DOWN') if k in raw_keys]
+    ordered_btns = [k for k in ('A', 'B', 'X', 'Y', 'L', 'R', 'START', 'SELECT') if k in raw_keys]
+    if not dirs and not ordered_btns and not has_touch:
+        return None
+    out = {}
+    for lang in LANGS:
+        parts = []
+        if len(dirs) >= 3:
+            parts.append('D-Pad')
+        elif dirs:
+            parts.append('D-Pad (' + '/'.join(d.title() for d in dirs) + ')')
+        if ordered_btns:
+            parts.append(', '.join(ordered_btns))
+        if has_touch:
+            parts.append(TOUCH_WORD[lang])
+        out[lang] = f"{CONTROLS_PREFIX[lang]}: {' · '.join(parts)}"
+    return out
+
+
 def build_features(port_json, is_engine):
     if is_engine:
         return {lang: [FEATURES_COMMON['as2c'][lang], FEATURES_COMMON['both_models'][lang]] for lang in LANGS}
-    c3 = port_json.get('3ds') or {}
-    has_touch = bool(c3.get('touch'))
-    has_keys = bool(c3.get('keys'))
-    keys = ['as2c']
-    if has_touch:
-        keys.append('touch')
-    if has_keys:
-        keys.append('buttons')
-    keys.extend(['both_models', 'formats'])
-    return {lang: [FEATURES_COMMON[k][lang] for k in keys] for lang in LANGS}
+    ctrl = controls_summary(port_json)
+    out = {}
+    for lang in LANGS:
+        items = []
+        if ctrl:
+            items.append(ctrl[lang])
+        items.append(FEATURES_COMMON['as2c'][lang])
+        items.append(FEATURES_COMMON['both_models'][lang])
+        items.append(FEATURES_COMMON['formats'][lang])
+        out[lang] = items
+    return out
 
 
 def release_assets(release):
