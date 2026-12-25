@@ -91,10 +91,16 @@ an upstream line shows up as a `WARN` instead of a silent loss. Fix that rule in
 - The catalog schema, install plan types and optional Universal-DB resource packs.
 - Upstream documentation other than the root README.
 
+## Automation workflows (`.github/workflows/`)
+
+- `sync-flashporter.yml` — runs every 6 hours (and via `workflow_dispatch`) to refresh the catalog, artwork, native RomFS assets, and offline reader data, validate with `flashporter/check.py`, and commit updates.
+- `build-and-release.yml` — runs in `devkitpro/devkitarm:latest` on `v*` tags (or manual dispatch with `publish_release=true`) to compile `.cia`/`.3dsx` with the HOME/LCD guard, package `update.json`/`manifest.json`/`SHA256SUMS`, and publish a GitHub Release compatible with 3DS self-updates.
+- `deploy-pages.yml` — deploys the static FlashPorter web storefront (`index.html`, `src/`, `catalog/`, `assets/`, `builds/`, `3ds/meta/`) to GitHub Pages on pushes to `main`.
+
 ## Native build status
 
 Rebased onto upstream `forge.store` v1.7.1 / v1.8 (`cde1203`) and built locally on 2026-12-25
-with devkitARM 16.1.0: `forge-store.elf`, `.3dsx` and `.cia` (version `1.8`, build `2026122501`),
+with devkitARM 16.1.0: `forge-store.elf`, `.3dsx` and `.cia` (version `1.8`, build `2026122504`),
 with the HOME banner package validated (`home_banner_validate.py --require-static`), and verified
 in Azahar:
 

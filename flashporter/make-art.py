@@ -360,11 +360,15 @@ def main():
                 old.unlink()
         local_shots_dir = LOCAL_REPOS / name / 'screenshots'
         raw_shots = sorted(local_shots_dir.glob('*.png'))[:len(app.get('shots') or [])] if local_shots_dir.is_dir() else []
+        cached_list_file = HERE / 'cache' / f'shots-list-{name}.json'
+        remote_shot_names = json.loads(cached_list_file.read_text(encoding='utf-8')) if cached_list_file.is_file() else []
         top_captures = []
         for idx, shot_meta in enumerate(app.get('shots') or []):
-            raw_bytes = raw_shots[idx].read_bytes() if idx < len(raw_shots) else local_or_download(
-                name, repo, f'screenshots/{idx + 1}.png', f'{name}-shot-{idx + 1}.png'
-            )
+            if idx < len(raw_shots):
+                raw_bytes = raw_shots[idx].read_bytes()
+            else:
+                fname = remote_shot_names[idx] if idx < len(remote_shot_names) else f'{idx + 1}.png'
+                raw_bytes = local_or_download(name, repo, f'screenshots/{fname}', f'{name}-shot-{fname}')
             if not raw_bytes:
                 continue
             top, bottom = split_3ds_screenshot(raw_bytes)
