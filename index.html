@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="es" data-theme="light" data-ui="v2">
+<html lang="tr" data-theme="dark" data-ui="v2">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>flashporter.store — V2 · interfaz 3DS</title>
+    <title>flashporter.store — Nintendo 3DS Flash Game Store</title>
     <link rel="icon" href="assets/brand/forge-icon.png" />
     <link rel="stylesheet" href="src/css/tokens.css" />
     <link rel="stylesheet" href="src/css/page.css" />
@@ -16,24 +16,27 @@
     <link rel="stylesheet" href="src/css/panels.css" />
     <link rel="stylesheet" href="src/css/github.css" />
     <link rel="stylesheet" href="src/css/native-ui.css" />
+    <link rel="stylesheet" href="src/css/storefront.css" />
     <script type="module" src="src/js/main.js"></script>
   </head>
-  <body>
+  <body data-mode="store">
+    <div id="storefront"></div>
+
     <header class="devbar">
       <div class="brand">
         <img src="assets/brand/forge-icon.png" alt="" />
         <span><b>flashporter</b>.store</span>
-        <small>store · V2 para 3DS</small>
+        <small>3DS Live Preview</small>
       </div>
+      <button class="action fp-back-store" id="fp-back-store">← Mağazaya Dön</button>
       <div class="group" data-group="view">
-        <span>Vista</span>
-        <button class="seg" data-value="console">Consola</button>
-        <button class="seg" data-value="screens">Pantallas</button>
-        <button class="seg" data-value="side">Lado a lado</button>
+        <span>View</span>
+        <button class="seg" data-value="console">Console</button>
+        <button class="seg" data-value="screens">Screens</button>
+        <button class="seg" data-value="side">Side by side</button>
       </div>
-      <a class="action version-link" href="versions/v1/" target="_blank" rel="noopener">V1 original ↗</a>
-      <button class="action native-button" id="native-resolution" title="Ver las pantallas a 400×240 y 320×240, sin escala fraccionaria">Resolución 3DS</button>
-      <button class="action" id="inspect-pixels" title="Renderizar la pantalla actual en un búfer de píxeles nativos">Lupa de píxeles</button>
+      <button class="action native-button" id="native-resolution" title="400×240 & 320×240 native 3DS scale">1:1 3DS</button>
+      <button class="action" id="inspect-pixels" title="Inspect native pixel buffer">Pixel Loupe</button>
       <div class="group" data-group="zoom">
         <span>Zoom</span>
         <button class="seg" data-value="auto">Auto</button>
@@ -42,32 +45,32 @@
         <button class="seg" data-value="3">3×</button>
       </div>
       <div class="group" data-group="theme">
-        <button class="seg" data-value="light" title="Tema claro">Claro</button>
-        <button class="seg" data-value="dark" title="Tema oscuro">Oscuro</button>
+        <button class="seg" data-value="light" title="Light theme">Light</button>
+        <button class="seg" data-value="dark" title="Dark theme">Dark</button>
       </div>
       <div class="group" data-group="console">
-        <span>Consola</span>
+        <span>3DS</span>
         <button class="seg" data-value="n3ds">New</button>
         <button class="seg" data-value="o3ds">Old</button>
       </div>
-      <label class="group select"><span>Idioma</span><select id="dev-lang"></select></label>
+      <label class="group select"><span>Lang</span><select id="dev-lang"></select></label>
       <div class="group" data-group="shell">
-        <span>Carcasa</span>
-        <button class="swatch" data-value="graphite" style="--sw: #2a2d33" title="Grafito"></button>
-        <button class="swatch" data-value="white" style="--sw: #e7eaee" title="Blanco"></button>
-        <button class="swatch" data-value="forge" style="--sw: #f47c22" title="Forge"></button>
-        <button class="swatch" data-value="mint" style="--sw: #86c7af" title="Menta"></button>
-        <button class="swatch" data-value="blue" style="--sw: #2c5aa0" title="Azul"></button>
+        <span>Shell</span>
+        <button class="swatch" data-value="graphite" style="--sw: #2a2d33" title="Obsidian"></button>
+        <button class="swatch" data-value="forge" style="--sw: #d91c24" title="Flash Crimson"></button>
+        <button class="swatch" data-value="white" style="--sw: #e7eaee" title="Porcelain"></button>
+        <button class="swatch" data-value="mint" style="--sw: #86c7af" title="Mint"></button>
+        <button class="swatch" data-value="blue" style="--sw: #2c5aa0" title="Cobalt"></button>
       </div>
-      <button class="action" id="toggle-guides" title="Rejilla de 10 px sobre las pantallas">Guías</button>
-      <button class="action" id="toggle-sound" title="Música y efectos"></button>
-      <button class="action" id="replay-intro" title="Cerrar la tienda y repetir la intro">↺ Intro</button>
-      <button class="action" id="first-run" title="Repetir la primera apertura: intro y elección de tema">1ª vez</button>
-      <button class="action" id="reset-sd" title="Borrar todo lo instalado en la SD simulada">Vaciar SD</button>
+      <button class="action" id="toggle-guides" title="10 px grid overlay">Grid</button>
+      <button class="action" id="toggle-sound" title="Music and SFX"></button>
+      <button class="action" id="replay-intro" title="Replay store intro">↺ Intro</button>
+      <button class="action" id="first-run" title="Replay first-run theme picker">First Run</button>
+      <button class="action" id="reset-sd" title="Reset simulated SD card">Reset SD</button>
     </header>
 
     <main class="stage">
-      <div class="device off" id="device" data-view="console" data-shell="graphite">
+      <div class="device off" id="device" data-view="console" data-shell="forge">
         <div class="shell top-shell">
           <div class="speaker left"></div>
           <div class="bezel top-bezel">
@@ -75,7 +78,7 @@
             <div class="screen top" id="screen-top"></div>
           </div>
           <div class="speaker right"></div>
-          <div class="slider3d" id="slider3d" title="Regulador 3D: separa las capas del banner">
+          <div class="slider3d" id="slider3d" title="3D Depth Slider">
             <div class="track"><div class="knob"></div></div>
             <div class="led"></div>
             <div class="label">3D</div>
@@ -87,10 +90,10 @@
           <button class="btn shoulder" data-btn="R">R</button>
           <div class="circle-pad"></div>
           <div class="dpad">
-            <button class="btn" data-btn="UP" aria-label="Arriba"></button>
-            <button class="btn" data-btn="LEFT" aria-label="Izquierda"></button>
-            <button class="btn" data-btn="RIGHT" aria-label="Derecha"></button>
-            <button class="btn" data-btn="DOWN" aria-label="Abajo"></button>
+            <button class="btn" data-btn="UP" aria-label="Up"></button>
+            <button class="btn" data-btn="LEFT" aria-label="Left"></button>
+            <button class="btn" data-btn="RIGHT" aria-label="Right"></button>
+            <button class="btn" data-btn="DOWN" aria-label="Down"></button>
           </div>
           <div class="bezel bottom-bezel">
             <div class="screen bottom" id="screen-bottom"></div>
@@ -116,22 +119,18 @@
       </div>
       <div class="power-hint">
         <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.5v8M7 6.5a7.5 7.5 0 1 0 10 0" /></svg></i>
-        Haz clic o pulsa una tecla para encender
+        Click or press any key to power on 3DS
       </div>
     </main>
 
-    <footer class="legend" id="legend">
-      <span class="resolution-note" id="resolution-note" aria-live="polite"></span>
-      <span><b>Cruceta</b> <kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd></span>
-      <span><b>A</b> <kbd>A</kbd> / <kbd>Enter</kbd></span>
-      <span><b>B</b> <kbd>S</kbd> / <kbd>Esc</kbd></span>
-      <span><b>X</b> <kbd>Z</kbd></span>
-      <span><b>Y</b> <kbd>X</kbd></span>
-      <span><b>L · R</b> <kbd>Q</kbd> <kbd>W</kbd></span>
-      <span><b>START</b> <kbd>M</kbd></span>
-      <span><b>SELECT</b> <kbd>N</kbd></span>
-      <span><b>HOME</b> <kbd>B</kbd></span>
-      <span><b>Lápiz</b> ratón en la pantalla inferior</span>
+    <footer class="legend">
+      <span><kbd>↑↓←→</kbd> D-Pad</span>
+      <span><kbd>Enter</kbd> / <kbd>Z</kbd> <b>A</b></span>
+      <span><kbd>Esc</kbd> / <kbd>X</kbd> <b>B</b></span>
+      <span><kbd>Q</kbd> / <kbd>E</kbd> <b>L / R</b></span>
+      <span><kbd>H</kbd> <b>HOME</b></span>
+      <span>Touchscreen works directly with mouse</span>
+      <span id="resolution-note"></span>
     </footer>
   </body>
 </html>

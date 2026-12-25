@@ -22,10 +22,10 @@
   --shell-ink: rgba(30, 40, 50, 0.45);
 }
 .device[data-shell='forge'] {
-  --shell: #f47c22;
-  --shell-hi: #ffa860;
-  --shell-lo: #c9560f;
-  --shell-ink: rgba(255, 255, 255, 0.7);
+  --shell: #d91c24;
+  --shell-hi: #ff4a50;
+  --shell-lo: #8f0f15;
+  --shell-ink: rgba(255, 255, 255, 0.78);
 }
 .device[data-shell='mint'] {
   --shell: #86c7af;

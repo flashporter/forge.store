@@ -6,8 +6,10 @@ import fr from '../i18n/fr.js';
 import de from '../i18n/de.js';
 import ru from '../i18n/ru.js';
 import ja from '../i18n/ja.js';
+import tr from '../i18n/tr.js';
 
 export const LANGUAGES = [
+  { id: 'tr', name: 'Türkçe', english: 'Turkish' },
   { id: 'en', name: 'English', english: 'English' },
   { id: 'es', name: 'Español', english: 'Spanish' },
   { id: 'pt', name: 'Português', english: 'Portuguese' },
@@ -690,7 +692,7 @@ const STRINGS = {
   },
 };
 
-Object.assign(STRINGS, { pt, it, fr, de, ru, ja });
+Object.assign(STRINGS, { pt, it, fr, de, ru, ja, tr });
 
 let lang = 'es';
 const listeners = new Set();

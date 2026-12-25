@@ -134,7 +134,7 @@ export class NativePreview {
     const on = !!this.app.state.get('nativePreview');
     this.button.setAttribute('aria-pressed', String(on));
     this.app.device.dataset.native = String(on);
-    this.note.textContent = on ? '400 × 240 + 320 × 240 · escala entera · Lupa: píxeles reales' : '';
+    if (this.note) this.note.textContent = on ? '400 × 240 + 320 × 240 · 1:1 3DS scale' : '';
   }
   async inspect() {
     if (this.dialog?.open) return;
@@ -142,7 +142,7 @@ export class NativePreview {
     // inspection can inherit the temporarily disabled input state.
     this.releaseDialog?.();
     if (this.app.device.classList.contains('off')) {
-      this.note.textContent = 'Enciende la consola para inspeccionar sus pantallas.';
+      if (this.note) this.note.textContent = 'Power on the 3DS to inspect its screens.';
       return;
     }
     const previousInput = this.app.input.enabled;

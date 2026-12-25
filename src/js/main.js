@@ -24,6 +24,7 @@ import { SDScene } from './scenes/sdcard.js';
 import { HomeMenuScene } from './scenes/homemenu.js';
 import { GitHubScene } from './scenes/github.js';
 import { NativePreview } from './ui/native-preview.js';
+import { initStorefront } from './storefront.js';
 
 const VIEW_SIZE = {
   console: [520, 650],
@@ -34,8 +35,12 @@ const VIEW_SIZE = {
 async function main() {
   const state = new State();
   const root = document.documentElement;
+  if (!localStorage.getItem('forge-store/v2')) {
+    state.settings.theme = 'dark';
+    state.settings.shell = 'forge';
+  }
   root.dataset.theme = state.get('theme');
-  // First launch: follow the console's language.
+  // First launch: follow the browser language (defaulting to Turkish/English).
   if (!state.get('lang')) state.settings.lang = detectLang();
   setLang(state.get('lang'));
 
@@ -134,8 +139,22 @@ async function main() {
     $('#toggle-guides').setAttribute('aria-pressed', String(state.get('guides')));
     device.classList.toggle('guides', state.get('guides'));
     const on = state.get('music') || state.get('sfx');
-    $('#toggle-sound').textContent = on ? '🔊 Sonido' : '🔇 Silencio';
+    $('#toggle-sound').textContent = on ? '🔊 Sound' : '🔇 Muted';
   }
+  let uiMode = new URLSearchParams(location.search).get('mode') === 'console' ? 'console' : 'store';
+  function setUiMode(next) {
+    uiMode = next === 'console' ? 'console' : 'store';
+    document.body.dataset.mode = uiMode;
+    input.enabled = uiMode === 'console' && powered;
+    if (uiMode === 'console') {
+      requestAnimationFrame(() => {
+        layout();
+        if (!powered) powerOn();
+      });
+    }
+  }
+  const storefront = initStorefront({ data, state, onModeChange: setUiMode });
+  $('#fp-back-store')?.addEventListener('click', () => setUiMode('store'));
   const langSelect = $('#dev-lang');
   langSelect.replaceChildren(...LANGUAGES.map((l) => new Option(l.name, l.id)));
   langSelect.value = state.get('lang');
@@ -172,10 +191,14 @@ async function main() {
   });
 
   state.on('setting', ({ key, value }) => {
-    if (key === 'theme') root.dataset.theme = value;
+    if (key === 'theme') {
+      root.dataset.theme = value;
+      storefront.render();
+    }
     if (key === 'lang') {
       setLang(value);
       app.relabel();
+      storefront.render();
     }
     if (key === 'music') audio.setMusic(value);
     if (key === 'sfx') audio.setSfx(value);
@@ -225,11 +248,12 @@ async function main() {
   }
   $('.stage').addEventListener('pointerdown', powerOn);
   addEventListener('keydown', (e) => {
-    if (!powered && !e.metaKey && !e.ctrlKey) powerOn();
+    if (uiMode === 'console' && !powered && !e.metaKey && !e.ctrlKey) powerOn();
   });
 
   syncToolbar();
   app.nativePreview = new NativePreview(app);
+  setUiMode(uiMode);
   layout();
   requestAnimationFrame(layout);
 }
