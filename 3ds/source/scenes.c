@@ -51,11 +51,11 @@ static u32 C(u32 hex, float a) { return rgb(hex, a); }
 
 void theme_apply(void) {
     if (S.dark) {
-        TH = (Theme){0x1b1c1f, 0xeef1f2, 0xc2ccd1, 0xa1b0b8, 0x26282c, 0x2f3236, 0x3a3d42, 0x26282c,
-                     0xffffff, 0xa3c6b8, 0xf1f2f3, 0x6cc3a5, 0xffa63d, .97f,     .16f,     true};
+        TH = (Theme){0x15161b, 0xf2f3f5, 0xc4c9d1, 0x9aa3af, 0x21232a, 0x2b2e37, 0x363a45, 0x21232a,
+                     0xffffff, 0xd99699, 0xf4f5f7, 0x5cc79f, 0xff5257, .97f,     .16f,     true};
     } else {
-        TH = (Theme){0xf4f7f8, 0x2c3e45, 0x455c66, 0x5d7079, 0xffffff, 0xeef2f4, 0xe3e9ec, 0xffffff,
-                     0x2c3e45, 0x6b8d83, 0x34464d, 0x4f9e86, 0xffa63d, .96f,     .17f,     false};
+        TH = (Theme){0xf6f5f7, 0x232930, 0x49535e, 0x6b7682, 0xffffff, 0xefeff2, 0xe4e5ea, 0xffffff,
+                     0x232930, 0x8c4a4e, 0x232930, 0x3da37d, 0xe62429, .96f,     .17f,     false};
     }
 }
 
@@ -3205,7 +3205,7 @@ static void settings_top(float sa) {
     glass(12, cy, 376, 64, 12, sa);
     coin_draw(&COIN_ABOUT, 40, cy + 32, wobble_pose(NOW, 5.2f), 1, sa);
     float bw = text_ex_w("flashporter.", 15, 750, 1, -.5f);
-    text_ex("flashporter.", 71, cy + 8, 15, 750, 1, -.5f, C(TH.ink, sa), AL_LEFT);
+    text_ex("flashporter.", 71, cy + 8, 15, 750, 1, -.5f, C(FORGE, sa), AL_LEFT);
     text_ex("store", 71 + bw - .5f, cy + 8, 15, 400, 1, -.5f, C(TH.ink, sa), AL_LEFT);
     json_t *store = json_object_get(CATALOG, "store");
     char rev[8], n[8], date[32], about[96];

@@ -14,8 +14,9 @@ source of truth; the overlay holds the data and a script that applies it.
 | `make-art.py` | Draws store emblem, circular portrait, icons (4x nearest for pixel art), edge-to-edge banners, and dual-screen 3DS screenshots. |
 | `apply.py` | Copies the catalog into the tree, applies brand strings/URLs, and cleans stale upstream assets. |
 | `make-native-assets.py` | Rebuilds RomFS icon sheets, banner atlases, and dual-screen screenshot galleries (`gfx/shots/`). |
-| `make-ui-brand.py` | Rebrands the native UI atlas (`ui.ftx`). |
-| `make-brand-coins.py` | Redraws the 6 coin atlases (proper RGBA alpha compositing) and circular `profile.ftx`. |
+| `make-ui-brand.py` | Rebrands the native UI atlas (`ui.ftx`) with aligned supersampled wordmark and crimson halo. |
+| `make-theme-bg.py` | Generates FlashPorter's porcelain/crimson Light and obsidian/crimson Dark dot-grid backgrounds. |
+| `make-brand-coins.py` | Redraws the 6 metallic coin atlases (proper RGBA alpha compositing) and crimson-ringed circular `profile.ftx`. |
 | `make-reader-data.py` | Packs FlashPorter's own public GitHub offline reader data (`FGH2`) and removes upstream `reader-art`. |
 | `check.py` | Validates the catalog, CIA detection, screenshots, assets and applied state. |
 | `store-README.md` | The repository README of the fork. |
@@ -28,6 +29,7 @@ python flashporter/make-catalog.py --refresh  # refresh catalog, CIA IDs and scr
 python flashporter/make-art.py                # draw icons, banners, portrait and split screenshots
 python flashporter/apply.py                   # apply catalog + brand strings to the tree
 python flashporter/make-native-assets.py      # rebuild RomFS icons, banners and shot galleries
+python flashporter/make-theme-bg.py           # regenerate Light and Dark store backgrounds
 python flashporter/make-ui-brand.py           # rebrand the native UI atlas (ui.ftx)
 python flashporter/make-brand-coins.py        # redraw the coin atlases and circular profile portrait
 python flashporter/make-reader-data.py        # pack FlashPorter offline GitHub reader data

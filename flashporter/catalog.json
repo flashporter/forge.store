@@ -138,7 +138,7 @@
         "platform": "Flash",
         "year": 2013
       },
-      "color": "#f47c22",
+      "color": "#d4843a",
       "pixelIcon": true,
       "status": "released",
       "featured": true,
@@ -152,7 +152,7 @@
         "fx": "sparkles",
         "cardIcon": true,
         "gradient": [
-          "#f47c22",
+          "#d4843a",
           "#10131a"
         ]
       },
@@ -376,7 +376,7 @@
         "platform": "Flash",
         "year": 2013
       },
-      "color": "#2c5aa0",
+      "color": "#c97a4b",
       "pixelIcon": true,
       "status": "released",
       "featured": true,
@@ -387,10 +387,10 @@
       "banner": {
         "bg": "assets/flashporter/kingdom/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "embers",
         "cardIcon": true,
         "gradient": [
-          "#2c5aa0",
+          "#c97a4b",
           "#10131a"
         ]
       },
@@ -642,7 +642,7 @@
         "platform": "Flash",
         "year": 2011
       },
-      "color": "#86c7af",
+      "color": "#3d9e4a",
       "pixelIcon": true,
       "status": "released",
       "featured": true,
@@ -653,10 +653,10 @@
       "banner": {
         "bg": "assets/flashporter/snailiad/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "leaves",
         "cardIcon": true,
         "gradient": [
-          "#86c7af",
+          "#3d9e4a",
           "#10131a"
         ]
       },
@@ -908,7 +908,7 @@
         "platform": "Flash",
         "year": 2013
       },
-      "color": "#b03a5b",
+      "color": "#4675d8",
       "pixelIcon": true,
       "status": "released",
       "featured": true,
@@ -919,10 +919,10 @@
       "banner": {
         "bg": "assets/flashporter/nayasquest/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "twilight",
         "cardIcon": true,
         "gradient": [
-          "#b03a5b",
+          "#4675d8",
           "#10131a"
         ]
       },
@@ -1174,7 +1174,7 @@
         "platform": "Flash",
         "year": 2009
       },
-      "color": "#6b4fa0",
+      "color": "#5c6773",
       "pixelIcon": true,
       "status": "released",
       "featured": true,
@@ -1185,10 +1185,10 @@
       "banner": {
         "bg": "assets/flashporter/canabalt/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "speed",
         "cardIcon": true,
         "gradient": [
-          "#6b4fa0",
+          "#5c6773",
           "#10131a"
         ]
       },
@@ -1426,7 +1426,7 @@
         "platform": "Flash",
         "year": 2010
       },
-      "color": "#2f6b3a",
+      "color": "#358f74",
       "pixelIcon": true,
       "status": "released",
       "featured": true,
@@ -1437,10 +1437,10 @@
       "banner": {
         "bg": "assets/flashporter/robotwantskitty/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#2f6b3a",
+          "#358f74",
           "#10131a"
         ]
       },
@@ -1678,7 +1678,7 @@
         "platform": "Flash",
         "year": 2005
       },
-      "color": "#c2903a",
+      "color": "#3ea1d6",
       "pixelIcon": false,
       "status": "released",
       "featured": true,
@@ -1692,7 +1692,7 @@
         "fx": "sparkles",
         "cardIcon": true,
         "gradient": [
-          "#c2903a",
+          "#3ea1d6",
           "#10131a"
         ]
       },
@@ -1930,7 +1930,7 @@
         "platform": "Flash",
         "year": 2009
       },
-      "color": "#3a7ca5",
+      "color": "#c82d6a",
       "pixelIcon": false,
       "status": "released",
       "featured": true,
@@ -1941,10 +1941,10 @@
       "banner": {
         "bg": "assets/flashporter/microputt/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "dust",
         "cardIcon": true,
         "gradient": [
-          "#3a7ca5",
+          "#c82d6a",
           "#10131a"
         ]
       },
@@ -2182,7 +2182,7 @@
         "platform": "Flash",
         "year": 2010
       },
-      "color": "#a04a2c",
+      "color": "#d95b2b",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -2193,10 +2193,10 @@
       "banner": {
         "bg": "assets/flashporter/blockscometh/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "embers",
         "cardIcon": true,
         "gradient": [
-          "#a04a2c",
+          "#d95b2b",
           "#10131a"
         ]
       },
@@ -2434,7 +2434,7 @@
         "platform": "Flash",
         "year": 2011
       },
-      "color": "#4a6b8a",
+      "color": "#78628c",
       "pixelIcon": false,
       "status": "released",
       "featured": false,
@@ -2445,10 +2445,10 @@
       "banner": {
         "bg": "assets/flashporter/fearless/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "petals",
         "cardIcon": true,
         "gradient": [
-          "#4a6b8a",
+          "#78628c",
           "#10131a"
         ]
       },
@@ -2694,7 +2694,7 @@
         "platform": "Flash",
         "year": 2011
       },
-      "color": "#f47c22",
+      "color": "#2e88c4",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -2708,7 +2708,7 @@
         "fx": "sparkles",
         "cardIcon": true,
         "gradient": [
-          "#f47c22",
+          "#2e88c4",
           "#10131a"
         ]
       },
@@ -2960,7 +2960,7 @@
         "platform": "Flash",
         "year": 2009
       },
-      "color": "#2c5aa0",
+      "color": "#3b6e52",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -2971,10 +2971,10 @@
       "banner": {
         "bg": "assets/flashporter/mode/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#2c5aa0",
+          "#3b6e52",
           "#10131a"
         ]
       },
@@ -3197,7 +3197,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#86c7af",
+      "color": "#39b54a",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -3208,10 +3208,10 @@
       "banner": {
         "bg": "assets/flashporter/flxinvaders/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "stars",
         "cardIcon": true,
         "gradient": [
-          "#86c7af",
+          "#39b54a",
           "#10131a"
         ]
       },
@@ -3420,7 +3420,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#b03a5b",
+      "color": "#4c6fa8",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -3431,10 +3431,10 @@
       "banner": {
         "bg": "assets/flashporter/flxteroids/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "stars",
         "cardIcon": true,
         "gradient": [
-          "#b03a5b",
+          "#4c6fa8",
           "#10131a"
         ]
       },
@@ -3643,7 +3643,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#6b4fa0",
+      "color": "#b8443d",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -3654,10 +3654,10 @@
       "banner": {
         "bg": "assets/flashporter/ezplatformer/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#6b4fa0",
+          "#b8443d",
           "#10131a"
         ]
       },
@@ -3866,7 +3866,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#2f6b3a",
+      "color": "#d65a31",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -3880,7 +3880,7 @@
         "fx": "sparkles",
         "cardIcon": true,
         "gradient": [
-          "#2f6b3a",
+          "#d65a31",
           "#10131a"
         ]
       },
@@ -4103,7 +4103,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#c2903a",
+      "color": "#4b7be5",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -4114,10 +4114,10 @@
       "banner": {
         "bg": "assets/flashporter/flxblur/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "twilight",
         "cardIcon": true,
         "gradient": [
-          "#c2903a",
+          "#4b7be5",
           "#10131a"
         ]
       },
@@ -4340,7 +4340,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#3a7ca5",
+      "color": "#6c87a8",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -4351,10 +4351,10 @@
       "banner": {
         "bg": "assets/flashporter/flxcollisions/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#3a7ca5",
+          "#6c87a8",
           "#10131a"
         ]
       },
@@ -4591,7 +4591,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#a04a2c",
+      "color": "#3d7ab5",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -4602,10 +4602,10 @@
       "banner": {
         "bg": "assets/flashporter/collisionsdemo/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#a04a2c",
+          "#3d7ab5",
           "#10131a"
         ]
       },
@@ -4828,7 +4828,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#4a6b8a",
+      "color": "#e07b39",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -4839,10 +4839,10 @@
       "banner": {
         "bg": "assets/flashporter/particlesdemo/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "embers",
         "cardIcon": true,
         "gradient": [
-          "#4a6b8a",
+          "#e07b39",
           "#10131a"
         ]
       },
@@ -5065,7 +5065,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#f47c22",
+      "color": "#4f8f91",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -5076,10 +5076,10 @@
       "banner": {
         "bg": "assets/flashporter/pathfinding/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "hex",
         "cardIcon": true,
         "gradient": [
-          "#f47c22",
+          "#4f8f91",
           "#10131a"
         ]
       },
@@ -5288,7 +5288,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#2c5aa0",
+      "color": "#d1434b",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -5299,10 +5299,10 @@
       "banner": {
         "bg": "assets/flashporter/replaydemo/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "scan",
         "cardIcon": true,
         "gradient": [
-          "#2c5aa0",
+          "#d1434b",
           "#10131a"
         ]
       },
@@ -5511,7 +5511,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#86c7af",
+      "color": "#3b6fc2",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -5522,10 +5522,10 @@
       "banner": {
         "bg": "assets/flashporter/savedemo/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#86c7af",
+          "#3b6fc2",
           "#10131a"
         ]
       },
@@ -5748,7 +5748,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#b03a5b",
+      "color": "#9968a6",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -5759,10 +5759,10 @@
       "banner": {
         "bg": "assets/flashporter/splitscreen/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "pixels",
         "cardIcon": true,
         "gradient": [
-          "#b03a5b",
+          "#9968a6",
           "#10131a"
         ]
       },
@@ -5971,7 +5971,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#6b4fa0",
+      "color": "#6e8f48",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -5982,10 +5982,10 @@
       "banner": {
         "bg": "assets/flashporter/tilemapdemo/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "leaves",
         "cardIcon": true,
         "gradient": [
-          "#6b4fa0",
+          "#6e8f48",
           "#10131a"
         ]
       },
@@ -6208,7 +6208,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#2f6b3a",
+      "color": "#2f6ad9",
       "pixelIcon": true,
       "status": "released",
       "featured": false,
@@ -6222,7 +6222,7 @@
         "fx": "sparkles",
         "cardIcon": true,
         "gradient": [
-          "#2f6b3a",
+          "#2f6ad9",
           "#10131a"
         ]
       },
@@ -6423,7 +6423,7 @@
       "origin": {
         "platform": "Flash"
       },
-      "color": "#c2903a",
+      "color": "#e62429",
       "pixelIcon": false,
       "status": "development",
       "featured": false,
@@ -6434,10 +6434,10 @@
       "banner": {
         "bg": "assets/flashporter/flashporter/background.webp",
         "bgPos": "50% 50%",
-        "fx": "sparkles",
+        "fx": "hex",
         "cardIcon": true,
         "gradient": [
-          "#c2903a",
+          "#e62429",
           "#10131a"
         ]
       },

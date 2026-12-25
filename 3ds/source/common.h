@@ -42,8 +42,8 @@ typedef struct {
     bool dark;
 } Theme;
 extern Theme TH;
-#define FORGE 0xff8a1f
-#define FORGE2 0xff5a2c
+#define FORGE 0xe62429
+#define FORGE2 0xff4d3a
 #define MINT 0x4f9e86
 #define LAV 0x7c6fd6
 #define AMBER 0xe7a008

@@ -201,7 +201,7 @@ static void statusbar_draw(void) {
     rrect(8,y,lw,SB_H,SB_H/2,rgb(TH.glass,0.9f*a));
     draw_img(ui_img("sb-emblem"),13,y+3,1,1,a);
     float ty=cy-line_h(15)/2, base=ty+text_base(15,750,FONT_BRAND);
-    text_style("flashporter.",bx,ty,15,750,FONT_BRAND,ink,AL_LEFT);
+    text_style("flashporter.",bx,ty,15,750,FONT_BRAND,rgb(FORGE,a),AL_LEFT);
     text_style("store",bx+forge_w,ty,15,400,FONT_BRAND,ink,AL_LEFT);
     rect(divx,cy-6,1,12,rgb(TH.ink,.22f*a));
     scissor(TOP_W,sx,y,8+lw-sx-8,SB_H);

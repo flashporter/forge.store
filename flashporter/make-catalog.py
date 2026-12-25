@@ -349,6 +349,8 @@ def main():
     demo_set = set(BRAND['app'].get('demoRepos', []))
     featured_set = set(BRAND['app'].get('featuredRepos', []))
     smooth_icons = set(BRAND['app'].get('smoothIcons', []))
+    app_colors = BRAND['app'].get('appColors', {})
+    app_fx = BRAND['app'].get('appFx', {})
     years = BRAND['app'].get('years', {})
     taglines = BRAND['app'].get('taglines', {})
     apps = []
@@ -374,7 +376,8 @@ def main():
             else BRAND['app']['demoCategory'] if is_demo
             else BRAND['app']['category']
         )
-        color = BRAND['colors'][index % len(BRAND['colors'])]
+        color = app_colors.get(name) or BRAND['colors'][index % len(BRAND['colors'])]
+        fx = app_fx.get(name, 'sparkles')
         origin = {'platform': 'Flash'}
         if name in years:
             origin['year'] = years[name]
@@ -415,7 +418,7 @@ def main():
             'banner': {
                 'bg': f'assets/flashporter/{name}/background.webp',
                 'bgPos': '50% 50%',
-                'fx': 'sparkles',
+                'fx': fx,
                 'cardIcon': True,
                 'gradient': [color, '#10131a'],
             },

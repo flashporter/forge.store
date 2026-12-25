@@ -49,8 +49,8 @@ def main():
             r=math.hypot((x-127.5)/126,(y-63.5)/ry);v=max(0,min(1,(1-r)/.65));l=242 if not (x%7==3 and y%7==3) else 204;px[x,y]=(l,l,l,round(255*v*v*(3-2*v)))
     paper.save(out/'paper.png')
     title=Image.new('RGBA',(512,128));d=ImageDraw.Draw(title)
-    bold=ImageFont.truetype(str(out/'brand.ttf'),56);bold.set_variation_by_axes([800]);regular=ImageFont.truetype(str(out/'brand.ttf'),56);regular.set_variation_by_axes([400]);ui=ImageFont.truetype(str(out/'ui.ttf'),24);ui.set_variation_by_axes([800])
-    d.text((0,66),'flashporter.',font=bold,fill='#dd741b',anchor='ls');d.text((4,119),'Flash games for Nintendo 3DS',font=ui,fill='#465960',anchor='ls');
+    bold=ImageFont.truetype(str(out/'brand.ttf'),46);bold.set_variation_by_axes([800]);regular=ImageFont.truetype(str(out/'brand.ttf'),46);regular.set_variation_by_axes([400]);ui=ImageFont.truetype(str(out/'ui.ttf'),23);ui.set_variation_by_axes([800])
+    d.text((0,66),'flashporter.',font=bold,fill='#e62429',anchor='ls');d.text((round(d.textlength('flashporter.',font=bold)),66),'store',font=regular,fill='#232930',anchor='ls');d.text((4,114),'Flash games for Nintendo 3DS',font=ui,fill='#54616a',anchor='ls');
     if a.minish_turn:
         centered=Image.new('RGBA',title.size)
         for top,bottom in ((0,86),(86,128)):
@@ -59,7 +59,7 @@ def main():
             centered.alpha_composite(ink,((512-ink.width)//2,top))
         title=centered
     title=title.point(lambda n:n//16*17);title.save(out/'title.png')
-    Image.open(ROOT/'assets/brand/forge-icon.png').convert('RGBA').resize((128,128),Image.Resampling.NEAREST).save(out/'face.png')
+    Image.open(ROOT/'assets/brand/forge-icon.png').convert('RGBA').resize((128,128),Image.Resampling.LANCZOS).save(out/'face.png')
     doc=dict(asset={'version':'2.0','generator':'Forge fresh rigid banner'},scene=0,scenes=[{'nodes':[0,1,2]}],nodes=[],meshes=[],materials=[],images=[],textures=[],samplers=[dict(magFilter=9729,minFilter=9729,wrapS=33071,wrapT=33071)],accessors=[],bufferViews=[],buffers=[],animations=[]);buf=bytearray()
     def acc(rows,kind,ctype=5126):
         while len(buf)%4:buf.append(0)

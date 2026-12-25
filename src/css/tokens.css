@@ -17,9 +17,9 @@
   --mint: #4f9e86;
   --mint-ink: #2f7a63;
   --mint-soft: #dcefe7;
-  --forge: #ff8a1f;
-  --forge-2: #ff5a2c;
-  --forge-soft: #fff0e1;
+  --forge: #e62429;
+  --forge-2: #ff4d3a;
+  --forge-soft: #fdeaea;
   --lavender: #7c6fd6;
   --lavender-soft: #ebe8fb;
   --sky: #2f8fe0;
@@ -29,9 +29,9 @@
   --amber-soft: #fff4d6;
 
   /* Light theme (default) */
-  --bg: #f4f7f8;
-  --bg-haze-1: rgba(219, 236, 228, 0.7);
-  --bg-haze-2: rgba(228, 224, 240, 0.55);
+  --bg: #f6f5f7;
+  --bg-haze-1: rgba(230, 36, 41, 0.08);
+  --bg-haze-2: rgba(58, 72, 102, 0.07);
   --dot: rgba(127, 157, 168, 0.22);
   --surface: #ffffff;
   --surface-2: #eef2f4;
@@ -47,13 +47,13 @@
   --shadow-2: 0 2px 4px rgba(40, 60, 70, 0.08), 0 6px 16px rgba(40, 60, 70, 0.1);
   --focus: #2f8fe0;
   --cursor: #ffffff;
-  --cursor-glow: rgba(255, 166, 61, 0.75);
+  --cursor-glow: rgba(230, 36, 41, 0.72);
 }
 
 [data-theme='dark'] {
-  --bg: #1b1c1f;
-  --bg-haze-1: rgba(65, 109, 90, 0.22);
-  --bg-haze-2: rgba(93, 75, 120, 0.16);
+  --bg: #15161b;
+  --bg-haze-1: rgba(230, 36, 41, 0.14);
+  --bg-haze-2: rgba(48, 66, 98, 0.14);
   --dot: rgba(160, 180, 188, 0.12);
   --surface: #26282c;
   --surface-2: #2f3236;
@@ -70,7 +70,7 @@
   --mint: #6cc3a5;
   --mint-ink: #8fdcc0;
   --mint-soft: rgba(108, 195, 165, 0.16);
-  --forge-soft: rgba(255, 138, 31, 0.16);
+  --forge-soft: rgba(230, 36, 41, 0.18);
   --lavender: #9d92f0;
   --lavender-soft: rgba(157, 146, 240, 0.16);
   --danger-soft: rgba(229, 72, 77, 0.18);
