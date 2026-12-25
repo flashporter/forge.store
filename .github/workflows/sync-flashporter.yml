@@ -28,6 +28,7 @@ jobs:
           python flashporter/make-native-assets.py
           python flashporter/make-reader-data.py
           python flashporter/check.py
+          python tools/check-repository.py
       - name: Commit updated catalog and assets
         run: |
           if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
@@ -37,6 +38,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add flashporter/catalog.json catalog/forge-store.json 3ds/romfs/catalog.json \
-                  assets/flashporter assets/reader-data 3ds/romfs/gfx 3ds/romfs/reader-data 3ds/romfs/reader-art
+                  assets/flashporter assets/reader-data 3ds/romfs/gfx 3ds/romfs/reader-data
           git commit -m "Sync FlashPorter catalog, artwork and releases"
           git push
