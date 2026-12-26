@@ -31,13 +31,13 @@ jobs:
           python tools/check-repository.py
       - name: Commit updated catalog and assets
         run: |
-          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- flashporter/catalog.json catalog/forge-store.json 3ds/romfs/catalog.json \
+                  assets/flashporter assets/reader-data 3ds/romfs/gfx 3ds/romfs/reader-data
+          if git diff --cached --quiet; then
             echo "Catalog and assets are already up to date."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add flashporter/catalog.json catalog/forge-store.json 3ds/romfs/catalog.json \
-                  assets/flashporter assets/reader-data 3ds/romfs/gfx 3ds/romfs/reader-data
           git commit -m "Sync FlashPorter catalog, artwork and releases"
           git push
