@@ -425,6 +425,12 @@ def main():
         rels.sort(key=lambda r: r.get('published_at') or '', reverse=True)
         live = next((r for r in rels if release_assets(r)), None)
         assets = release_assets(live) if live else {}
+        download_count = sum(
+            int(a.get('download_count') or 0)
+            for r in rels
+            for a in (r.get('assets') or [])
+            if (a.get('state') or 'uploaded') == 'uploaded'
+        )
         port_json = read_port_json(name, branch=branch, refresh=refresh)
         markdown = local_or_remote_text(name, 'README.md', branch=branch, refresh=refresh)
         title = port_json.get('title') or readme_title(name, markdown)
@@ -494,6 +500,7 @@ def main():
             'verifiedAt': date.today().isoformat(),
         }
         if live:
+            app['downloadCount'] = download_count
             asset_updated = max((a.get('updated_at', '') for a in (live.get('assets') or [])), default='')
             stable = {
                 'tag': live['tag_name'],
@@ -552,7 +559,7 @@ def main():
         'apps': apps,
     }
     out = HERE / 'catalog.json'
-    out.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    out.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'wrote {out.relative_to(ROOT)}: {len(apps)} apps')
 
 

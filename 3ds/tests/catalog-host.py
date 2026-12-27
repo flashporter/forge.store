@@ -41,6 +41,7 @@ typedef struct {C3D_Tex *tex; Tex3DS_SubTexture *subtex;} C2D_Image;
 static inline u32 C2D_Color32(u8 r,u8 g,u8 b,u8 a) {return r | (u32)g<<8 | (u32)b<<16 | (u32)a<<24;}
 ''')
     (work / 'sdmc:/3ds/forge-store').mkdir(parents=True)
+    (work / 'sdmc:/3ds/flashporter').mkdir(parents=True)
     (work / 'romfs:/gfx').mkdir(parents=True)
     for name in ('catalog.json', 'universal.json'):
         shutil.copyfile(root / '3ds/romfs' / name, work / 'romfs:' / name)
@@ -48,6 +49,6 @@ static inline u32 C2D_Color32(u8 r,u8 g,u8 b,u8 a) {return r | (u32)g<<8 | (u32)
     subprocess.run(['clang', '-std=gnu11', '-g', '-O1', '-Wall', '-Wextra', '-Werror',
         '-Wno-unused-parameter', '-Wno-missing-field-initializers',
         '-fsanitize=address,undefined', '-fno-omit-frame-pointer',
-        '-I'+str(inc), '-I'+str(jansson/'include'), '-I'+str(root/'3ds/source'),
-        str(root/'3ds/tests/catalog-host.c'), '-DROM_FIND_HOST_TEST', str(root/'3ds/source/rom_find.c'), '-DASSETS_HOST_TEST', str(root/'3ds/source/assets.c'), '-L'+str(jansson/'lib'), '-ljansson', '-lz', '-lm', '-o', str(exe)], check=True)
+        '-I'+str(inc), '-I'+str(jansson/'include'), '-I/usr/local/include', '-I'+str(root/'3ds/source'),
+        str(root/'3ds/tests/catalog-host.c'), '-DROM_FIND_HOST_TEST', str(root/'3ds/source/rom_find.c'), '-DASSETS_HOST_TEST', str(root/'3ds/source/assets.c'), '-L'+str(jansson/'lib'), '-L/usr/local/lib', '-ljansson', '-lz', '-lm', '-o', str(exe)], check=True)
     subprocess.run([str(exe)], cwd=work, check=True)

@@ -173,10 +173,18 @@ RULES = [
      f'raw.githubusercontent.com/{REPO}/{BRANCH}', True),
     ('3ds/source/catalog_remote.c', r'#define SITE "https://estebanpdn\.github\.io/"',
      f'#define SITE "{SITE}"', True),
+    ('3ds/source/catalog_remote.c',
+     r'    const char \*old = "EstebanPdN/dusklight-3ds", \*current = "EstebanPdN/twilight-princess-3d";\r?\n    return !strcmp\(id,"dusklight"\) &&\r?\n        \(\(!strcasecmp\(repo,old\) && !strcasecmp\(other,current\)\) \|\|\r?\n         \(!strcasecmp\(repo,current\) && !strcasecmp\(other,old\)\)\);',
+     '    (void)id;\n    return false;', True),
     ('3ds/source/github_profile.inc', r'!strcmp\(gh_name,"EstebanPdN"\)', f'!strcmp(gh_name,"{ORG}")', True),
     ('3ds/source/store_update.c', r'repos/EstebanPdN/forge\.store', f'repos/{REPO}', True),
     ('3ds/source/store_update.c', r'github\.com/EstebanPdN/forge\.store', f'github.com/{REPO}', True),
-    ('3ds/source/network.c', r'forge\.store/1\.1 \(Nintendo 3DS\)', 'flashporter.store/1.1 (Nintendo 3DS)', True),
+    ('3ds/source/media.c', r'raw\.githubusercontent\.com/EstebanPdN/forge\.store/',
+     f'raw.githubusercontent.com/{REPO}/', True),
+    ('3ds/source/media.c', r'github\.com/EstebanPdN/forge\.store/raw/',
+     f'github.com/{REPO}/raw/', True),
+    ('3ds/source/network.c', r'forge\.store/" STORE_VERSION " \(Nintendo 3DS\)',
+     'flashporter.store/" STORE_VERSION " (Nintendo 3DS)', True),
     ('3ds/source/install.c', r'forge\.store/1\.0 \(Nintendo 3DS\)', 'flashporter.store/1.0 (Nintendo 3DS)', True),
     ('3ds/source/common.h', r'#define DATA_DIR "sdmc:/3ds/forge-store"', '#define DATA_DIR "sdmc:/3ds/flashporter"', True),
     ('3ds/source/install.c', r'"%TMP%", "/3ds/forge-store/tmp"', '"%TMP%", "/3ds/flashporter/tmp"', True),
@@ -209,6 +217,7 @@ RULES = [
      ".resize((128,128),Image.Resampling.LANCZOS)", True),
     # Keep all FlashPorter banners, screenshots, and reader-data inside the CIA RomFS so
     # everything works instantaneously offline. Only optional Universal-DB banners stay in packs.
+    ('3ds/tools/store_packs.py', r"REPO = 'EstebanPdN/forge\.store'", f"REPO = '{REPO}'", True),
     ('3ds/tools/store_packs.py',
      r"MOVED = \('gfx/universal', 'gfx/shots', 'gfx/install', 'video', 'reader-art', 'reader-data'\)",
      "MOVED = ('gfx/universal', 'gfx/install', 'video', 'reader-art')", True),
@@ -222,6 +231,8 @@ RULES = [
      r"    packs \+= _chunks\('github-pages', sorted\(\(ROMFS / 'reader-data'\)\.iterdir\(\)\)\)\r?\n",
      "", True),
     ('3ds/tools/media-manifest.py', r"REPO = 'EstebanPdN/forge\.store'", f"REPO = '{REPO}'", True),
+    ('tools/package-build.py', r'raw\.githubusercontent\.com/EstebanPdN/forge\.store/',
+     f'raw.githubusercontent.com/{REPO}/', True),
     ('tools/check-repository.py', r"LANGS=\{'es','en','pt','it','fr','de','ru','ja'\}",
      "LANGS={'es','en','pt','it','fr','de','ru','ja','tr'}", True),
     ('tools/check-repository.py', r"'EstebanPdN/forge\.store'", f"'{REPO}'", True),
@@ -252,7 +263,7 @@ def apply_rules(check):
                     continue
                 text = re.sub(find, replace.replace('\\', '\\\\'), text) if is_regex \
                     else text.replace(find, replace)
-                path.write_text(text, encoding='utf-8')
+                path.write_text(text, encoding='utf-8', newline='\n')
                 applied += 1
             elif replace and replace in text:
                 skipped += 1
@@ -289,14 +300,14 @@ def clear_media(check):
             if not check:
                 data['files'] = []
                 data['total_bytes'] = 0
-                report.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
+                report.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8', newline='\n')
     for target in ('assets/store-resources/manifest.json', '3ds/romfs/media.json'):
         path = ROOT / target
         if path.exists() and json.loads(path.read_text(encoding='utf-8')) == {}:
             continue
         changed.append(target)
         if not check:
-            path.write_text('{}\n', encoding='utf-8')
+            path.write_text('{}\n', encoding='utf-8', newline='\n')
     return [f'media manifest not empty: {p}' for p in changed] if check else []
 
 
@@ -353,7 +364,7 @@ def write_turkish_strings(check):
     if check:
         return ['3ds/romfs/strings.json missing or outdated Turkish (tr) locale']
     data['tr'] = tr
-    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     return []
 
 

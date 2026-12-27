@@ -201,14 +201,16 @@ def main():
     else:
         manifest = json.loads((ROOT / '3ds/romfs/media.json').read_text())
         for key, entry in manifest.items():
-            data = (ROOT / 'assets/store-resources' / entry['url'].rsplit('/', 1)[1]).read_bytes()
+            data = (ROOT / 'assets/store-resources' / (key.replace('/', '-') + '.fvid')).read_bytes()
             assert len(data) == entry['bytes'] and hashlib.sha256(data).hexdigest() == entry['sha256'], key
             reports.append(check(data, key))
         output = a.json or ROOT / '3ds/build/gen/media-check.json'
     result = {'files': reports, 'frames': sum(x['frames'] for x in reports), 'bytes': sum(x['bytes'] for x in reports),
               'checked': 'FVD2: header, index, every record, keyframe flags, ADPCM state, full ffmpeg Theora decode. '
                          'FVID: tables, every chunk boundary, first/last and every twentieth JPEG.'}
-    if output: output.write_text(json.dumps(result, indent=2) + '\n')
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(json.dumps(result, indent=2) + '\n')
     formats = sorted({x['format'] for x in reports})
     print('PASS:', len(reports), '/'.join(formats), 'files,', result['frames'], 'frame records,', result['bytes'], 'bytes')
 
