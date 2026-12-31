@@ -17,7 +17,7 @@
       "tr": "Nintendo 3DS Flash oyun mağazası"
     },
     "revision": 2,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "url": "https://raw.githubusercontent.com/flashporter/forge.store/main/catalog/forge-store.json",
     "site": "https://github.com/flashporter",
     "sources": [
@@ -282,20 +282,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:52:17Z",
           "assets": {
             "3dsx": {
               "name": "anodyne.3dsx",
-              "size": 177337340,
+              "size": 177615928,
               "url": "https://github.com/flashporter/anodyne/releases/download/latest/anodyne.3dsx",
-              "sha256": "b77b6bd56b780bd05478760878854f4ce6c85c75063d8acb400b5ca5fa8700f4"
+              "sha256": "83088be5e850a4880d4bf274b75fbd4d1f6a92964af6dda6b597981623c7627c"
             },
             "cia": {
               "name": "anodyne.cia",
-              "size": 175412160,
+              "size": 175629248,
               "url": "https://github.com/flashporter/anodyne/releases/download/latest/anodyne.cia",
-              "sha256": "a7b1643f887688390a68482e5bb5ffdb530bb5d2e2d186cc3e210905ba436492"
+              "sha256": "f31585ce729fa45ec819c71195275cd864bcd67ce3b8f0bef41fef46b941b65f"
             }
           },
           "notes": {
@@ -336,7 +336,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:24Z",
+          "assetUpdated": "2026-12-31T00:43:05Z",
           "ciaTitle": "000400000ff6ec00",
           "ciaVersion": 0
         }
@@ -375,8 +375,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 45,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -565,20 +565,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-11-11T22:58:45Z",
           "assets": {
             "3dsx": {
               "name": "kingdom.3dsx",
-              "size": 45622916,
+              "size": 45870200,
               "url": "https://github.com/flashporter/kingdom/releases/download/latest/kingdom.3dsx",
-              "sha256": "a7b19b616a064039bee79ee7726ff6560b8dd30555eddb9892d741c83bcfb5c0"
+              "sha256": "9af651ccefcf77d301dfb726009ae61e4969a01a5884735d23fe3263f56ac431"
             },
             "cia": {
               "name": "kingdom.cia",
-              "size": 44385216,
+              "size": 44581824,
               "url": "https://github.com/flashporter/kingdom/releases/download/latest/kingdom.cia",
-              "sha256": "8e070571ad23477e56c65e5588ab5e3bfa4eca676076ec180ffd5ac3ca95a211"
+              "sha256": "d248f88453aa4daac5854dff566973e225ed7a690770cf7587334fbbc562cb47"
             }
           },
           "notes": {
@@ -619,7 +619,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:39:19Z",
+          "assetUpdated": "2026-12-31T00:47:07Z",
           "ciaTitle": "000400000f961400",
           "ciaVersion": 0
         }
@@ -658,8 +658,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 29,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -848,20 +848,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T12:00:16Z",
           "assets": {
             "3dsx": {
               "name": "snailiad.3dsx",
-              "size": 41376040,
+              "size": 41744024,
               "url": "https://github.com/flashporter/snailiad/releases/download/latest/snailiad.3dsx",
-              "sha256": "f9cebdec8813df3b08411541053e618e5dc1917d05f8c03ee836b64c5894ebc3"
+              "sha256": "6a6f307a96e5e22333c00c31b8cf3f058faf0468cdfe5a99af0d16df76720f64"
             },
             "cia": {
               "name": "snailiad.cia",
-              "size": 35566528,
+              "size": 35845056,
               "url": "https://github.com/flashporter/snailiad/releases/download/latest/snailiad.cia",
-              "sha256": "b17031d5e22ad01ca939756fc287af83118788f657d5dd6158e089ebce0ac2ba"
+              "sha256": "aeb70cd740d8d7b3431ce6a32738d96246fc23e5e90f385dd1478fe57123b53c"
             }
           },
           "notes": {
@@ -902,7 +902,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:41:22Z",
+          "assetUpdated": "2026-12-31T00:42:30Z",
           "ciaTitle": "000400000ff0d200",
           "ciaVersion": 0
         }
@@ -941,8 +941,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 24,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -1131,20 +1131,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-18T20:23:21Z",
           "assets": {
             "3dsx": {
               "name": "nayasquest.3dsx",
-              "size": 32596412,
+              "size": 32868196,
               "url": "https://github.com/flashporter/nayasquest/releases/download/latest/nayasquest.3dsx",
-              "sha256": "75ab7edca21ec7a25ed5fb042ce2da45086548360c40441ad4a70a3cdad0492e"
+              "sha256": "28e9fd1e58d321df59e78b128f49a99c75ef9e16c1d898f03047364b5881fc4b"
             },
             "cia": {
               "name": "nayasquest.cia",
-              "size": 31196096,
+              "size": 31409088,
               "url": "https://github.com/flashporter/nayasquest/releases/download/latest/nayasquest.cia",
-              "sha256": "c57346b68bd88626eec04da20e656ae0f6cdd925e8db1f27cb0ab607e106125f"
+              "sha256": "91401df873aeff5645207cc48bbfa6f5bf25d93c3b24b55bac114a4c047621f9"
             }
           },
           "notes": {
@@ -1185,7 +1185,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:40:36Z",
+          "assetUpdated": "2026-12-31T00:43:46Z",
           "ciaTitle": "000400000ff4dd00",
           "ciaVersion": 0
         }
@@ -1224,8 +1224,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -1399,20 +1399,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:56:10Z",
           "assets": {
             "3dsx": {
               "name": "canabalt.3dsx",
-              "size": 13278904,
+              "size": 13520088,
               "url": "https://github.com/flashporter/canabalt/releases/download/latest/canabalt.3dsx",
-              "sha256": "8d0ac90abe786db9fda2f879d03c52fe8d66b32f64d560370b7eaaa6b21005fc"
+              "sha256": "2b24c4e780954233a64991f989a0d7f5db37032208aa68be5cea117dbbcc9578"
             },
             "cia": {
               "name": "canabalt.cia",
-              "size": 12035008,
+              "size": 12227520,
               "url": "https://github.com/flashporter/canabalt/releases/download/latest/canabalt.cia",
-              "sha256": "fc7b9c0072045b9aceb36a330f4b30ba955a85c88bff5c10b8d55abe45b36b83"
+              "sha256": "4a6f1ee8fb200a3c58ddcc410a9cc61f35493277811dcd42cda50605e501ba6a"
             }
           },
           "notes": {
@@ -1453,7 +1453,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:42:23Z",
+          "assetUpdated": "2026-12-31T00:44:34Z",
           "ciaTitle": "000400000f80a600",
           "ciaVersion": 0
         }
@@ -1492,8 +1492,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 38,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -1667,20 +1667,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:53:29Z",
           "assets": {
             "3dsx": {
               "name": "robotwantskitty.3dsx",
-              "size": 7224604,
+              "size": 7464352,
               "url": "https://github.com/flashporter/robotwantskitty/releases/download/latest/robotwantskitty.3dsx",
-              "sha256": "ff4a37426bcc0601ca3523fddfe90c7427c2342bb8ee7897815328d3814ebb61"
+              "sha256": "eb51ebedd5506c7aa40b0eaf21609f0afaa95f30f90edeb54afee944053f0b0c"
             },
             "cia": {
               "name": "robotwantskitty.cia",
-              "size": 5989312,
+              "size": 6181824,
               "url": "https://github.com/flashporter/robotwantskitty/releases/download/latest/robotwantskitty.cia",
-              "sha256": "1fe1337cd61ee8d94a733792af1d7c53783eab068c3f1927489965c48e609724"
+              "sha256": "95a8eecdd8cc7203d3618b8f39c48364e04774dff01fdd25520300d85e53c7aa"
             }
           },
           "notes": {
@@ -1721,7 +1721,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:15Z",
+          "assetUpdated": "2026-12-31T00:43:10Z",
           "ciaTitle": "000400000f97f300",
           "ciaVersion": 0
         }
@@ -1760,8 +1760,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 29,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2028,8 +2028,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 52,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 53,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2296,8 +2296,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 15,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 16,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2471,20 +2471,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T12:01:24Z",
           "assets": {
             "3dsx": {
               "name": "blockscometh.3dsx",
-              "size": 18879568,
+              "size": 19120892,
               "url": "https://github.com/flashporter/blockscometh/releases/download/latest/blockscometh.3dsx",
-              "sha256": "36308612db5864153c26ad82c1c16ffc6bcc5b932e8ea3561fb9c45499a6a7b2"
+              "sha256": "d831a4fa6bfe58c2b82699c1dc31e5c61ec994659e7f63eb8911149c258c823b"
             },
             "cia": {
               "name": "blockscometh.cia",
-              "size": 17286080,
+              "size": 17474496,
               "url": "https://github.com/flashporter/blockscometh/releases/download/latest/blockscometh.cia",
-              "sha256": "22c34178bf4b6866a26fdcb9b8d266943a0162a0cbbf4c710ea93df658534177"
+              "sha256": "d18638c804176372273903f341c8a74d67d0034b88fd70abe52bbdb2e495a9d5"
             }
           },
           "notes": {
@@ -2525,7 +2525,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:53Z",
+          "assetUpdated": "2026-12-31T00:45:07Z",
           "ciaTitle": "000400000fca2500",
           "ciaVersion": 0
         }
@@ -2564,8 +2564,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 27,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2739,20 +2739,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T12:05:44Z",
           "assets": {
             "3dsx": {
               "name": "fearless.3dsx",
-              "size": 21879452,
+              "size": 22122148,
               "url": "https://github.com/flashporter/fearless/releases/download/latest/fearless.3dsx",
-              "sha256": "591994c97b7378f3c0231d8b2e11bf5f8945abc4920f7ca7988897c26cd79205"
+              "sha256": "3664456d6c74f9e0fb9950e6443caca1ec261c734429f39c2246e69739919478"
             },
             "cia": {
               "name": "fearless.cia",
-              "size": 19919808,
+              "size": 20112320,
               "url": "https://github.com/flashporter/fearless/releases/download/latest/fearless.cia",
-              "sha256": "ca53bf3e7ef2c78634c75c922a1c816c7681afcc1b49315db0eaaa104ce6e3b9"
+              "sha256": "3cddefacd13408fcaa6eddefb2c42f25f071ca5e45eaa0e86abaa7982c8e5ccf"
             }
           },
           "notes": {
@@ -2793,7 +2793,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:38:32Z",
+          "assetUpdated": "2026-12-31T00:38:26Z",
           "ciaTitle": "000400000fb18400",
           "ciaVersion": 0
         }
@@ -2832,8 +2832,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 21,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3022,20 +3022,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T12:03:41Z",
           "assets": {
             "3dsx": {
               "name": "levelup.3dsx",
-              "size": 30699136,
+              "size": 30940804,
               "url": "https://github.com/flashporter/levelup/releases/download/latest/levelup.3dsx",
-              "sha256": "a1c5302fcff1126ba7b3c06431c71207af018e629cc662b74821f525e46d58f8"
+              "sha256": "6025678bdeb5e97ab01bab9d69c20a3d1a19db7a73c7a985abf789261aa10721"
             },
             "cia": {
               "name": "levelup.cia",
-              "size": 28861376,
+              "size": 29053888,
               "url": "https://github.com/flashporter/levelup/releases/download/latest/levelup.cia",
-              "sha256": "c03c686214943be86e896c3457c76c8fd5c4a34aebb89d09276eb65270024264"
+              "sha256": "1ab81d951241de547bd9644cd9036533f4667da5303b03bc64168953464a4d37"
             }
           },
           "notes": {
@@ -3076,7 +3076,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:43:29Z",
+          "assetUpdated": "2026-12-31T00:38:51Z",
           "ciaTitle": "000400000fbb9300",
           "ciaVersion": 0
         }
@@ -3115,8 +3115,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 24,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3275,20 +3275,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:45:33Z",
           "assets": {
             "3dsx": {
               "name": "mode.3dsx",
-              "size": 4812096,
+              "size": 5054456,
               "url": "https://github.com/flashporter/mode/releases/download/latest/mode.3dsx",
-              "sha256": "88ea0001bf07e420a77b2c21c276b481f7a70dd4e0805de82c6dca9785a1e52c"
+              "sha256": "06fe3e7f2ca99274fca132402d94909ca36b0da341df7046390ad41cd3998002"
             },
             "cia": {
               "name": "mode.cia",
-              "size": 3556288,
+              "size": 3748800,
               "url": "https://github.com/flashporter/mode/releases/download/latest/mode.cia",
-              "sha256": "4e454095fdf453d0d48874ed5df75616ae26b9b40458d38738001adc4eb400f8"
+              "sha256": "177c012bb53218381ab617f62ff79d88410294d26a5b57eb0516121e52c8108c"
             }
           },
           "notes": {
@@ -3329,7 +3329,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:42:59Z",
+          "assetUpdated": "2026-12-31T00:44:52Z",
           "ciaTitle": "000400000fc7ab00",
           "ciaVersion": 0
         }
@@ -3368,8 +3368,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3512,20 +3512,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:22:40Z",
           "assets": {
             "3dsx": {
               "name": "flxinvaders.3dsx",
-              "size": 4198132,
+              "size": 4440532,
               "url": "https://github.com/flashporter/flxinvaders/releases/download/latest/flxinvaders.3dsx",
-              "sha256": "2e30241c166c226355a3e7c0d36ecabcf55d1eff5945bb976628dc79ffa5ab2c"
+              "sha256": "14423158b75225dd0f8faec9b67a5a6131742f4094eb57e44c9e39af0c112ce7"
             },
             "cia": {
               "name": "flxinvaders.cia",
-              "size": 2966464,
+              "size": 3158976,
               "url": "https://github.com/flashporter/flxinvaders/releases/download/latest/flxinvaders.cia",
-              "sha256": "0b537d9e4937a302f114d655a1178dae900e3bc07547ca674f8dd4800cc4e3f4"
+              "sha256": "06355600bcbff80f184bf5a4ae41527ef881b542919bdbaf84e5642e2567d221"
             }
           },
           "notes": {
@@ -3566,7 +3566,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:40:25Z",
+          "assetUpdated": "2026-12-31T00:43:08Z",
           "ciaTitle": "000400000f86c000",
           "ciaVersion": 0
         }
@@ -3605,8 +3605,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3749,20 +3749,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:26:04Z",
           "assets": {
             "3dsx": {
               "name": "flxteroids.3dsx",
-              "size": 4201196,
+              "size": 4443404,
               "url": "https://github.com/flashporter/flxteroids/releases/download/latest/flxteroids.3dsx",
-              "sha256": "c4bec8fa812957f14e2f4ca79a894f990489525fc9d13fcef2016175402c606c"
+              "sha256": "bfb85c3216189c16f19d061f0610191e2ca8d09c908f2ff92809f0fe4640a063"
             },
             "cia": {
               "name": "flxteroids.cia",
-              "size": 2974656,
+              "size": 3163072,
               "url": "https://github.com/flashporter/flxteroids/releases/download/latest/flxteroids.cia",
-              "sha256": "be9f69f2289000fd3bd65deb569e6671d670b3627c3e823b4b124d3bbfcd5932"
+              "sha256": "389b25f0bc6807a8233afff8090190f0eaf8dc4516f4ba489bf78387b77706b7"
             }
           },
           "notes": {
@@ -3803,7 +3803,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:40:23Z",
+          "assetUpdated": "2026-12-31T00:42:38Z",
           "ciaTitle": "000400000fa47500",
           "ciaVersion": 0
         }
@@ -3842,8 +3842,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3986,20 +3986,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:19:16Z",
           "assets": {
             "3dsx": {
               "name": "ezplatformer.3dsx",
-              "size": 4201428,
+              "size": 4443620,
               "url": "https://github.com/flashporter/ezplatformer/releases/download/latest/ezplatformer.3dsx",
-              "sha256": "66b53753314a738760031bba655c5937539dd059a7d5a4131343c1038f22a198"
+              "sha256": "e0d8681a24371936645e6a375e3b9f1377a1d9c60d43cfbe6c627a6daca591b8"
             },
             "cia": {
               "name": "ezplatformer.cia",
-              "size": 2966464,
+              "size": 3154880,
               "url": "https://github.com/flashporter/ezplatformer/releases/download/latest/ezplatformer.cia",
-              "sha256": "476277ad57ee9c29b34be8ec3af492ab7bafb3724ba961a0be9f1fb3d9415b48"
+              "sha256": "0801a6aec3cda7843ebf0ca3c8047282569fb98711c437775d5c2a1bff88db96"
             }
           },
           "notes": {
@@ -4040,7 +4040,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:43Z",
+          "assetUpdated": "2026-12-31T00:40:16Z",
           "ciaTitle": "000400000fc77800",
           "ciaVersion": 0
         }
@@ -4079,8 +4079,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4238,20 +4238,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:17:13Z",
           "assets": {
             "3dsx": {
               "name": "flxbloom.3dsx",
-              "size": 4201448,
+              "size": 4443648,
               "url": "https://github.com/flashporter/flxbloom/releases/download/latest/flxbloom.3dsx",
-              "sha256": "8eb423aa91277ad3266bc2cdb021dcd721ca57a6e3daf70e09df1bc974b62bc5"
+              "sha256": "d66eeb1278dfad1b200e68812f545a917b73152f87ef7a155dbccf485d05a8b2"
             },
             "cia": {
               "name": "flxbloom.cia",
-              "size": 2978752,
+              "size": 3171264,
               "url": "https://github.com/flashporter/flxbloom/releases/download/latest/flxbloom.cia",
-              "sha256": "5b1fe725a687519f28f5d1d1d71411ab02296dc87003999a1b822ac8451d7da2"
+              "sha256": "10c9f21c2a65a7cd65908d794b67b5c0eee671131cc980890a3c54d9a7c6af0c"
             }
           },
           "notes": {
@@ -4292,7 +4292,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:42:17Z",
+          "assetUpdated": "2026-12-31T00:44:07Z",
           "ciaTitle": "000400000fd56e00",
           "ciaVersion": 0
         }
@@ -4331,8 +4331,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4490,20 +4490,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:15:23Z",
           "assets": {
             "3dsx": {
               "name": "flxblur.3dsx",
-              "size": 4199968,
+              "size": 4442176,
               "url": "https://github.com/flashporter/flxblur/releases/download/latest/flxblur.3dsx",
-              "sha256": "464746889b37fb2f61fbc40d4a484e3ba97ab53ab1e63b2919efc5e239e594e0"
+              "sha256": "c1f0aea059020dd75b3ef28f778810645f3c4bd902d87e3a5ae03f91abed4d85"
             },
             "cia": {
               "name": "flxblur.cia",
-              "size": 2970560,
+              "size": 3163072,
               "url": "https://github.com/flashporter/flxblur/releases/download/latest/flxblur.cia",
-              "sha256": "40c19636803fede298f1b712c7717735c6ec19e7e5be8208aa333b4809bd2f87"
+              "sha256": "e77dab4d02c96408c9bd80df67b602ffb010fbef774a92194bf7ef1e5e9e2608"
             }
           },
           "notes": {
@@ -4544,7 +4544,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:19Z",
+          "assetUpdated": "2026-12-31T00:43:55Z",
           "ciaTitle": "000400000fd2e100",
           "ciaVersion": 0
         }
@@ -4583,8 +4583,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4757,20 +4757,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:25:10Z",
           "assets": {
             "3dsx": {
               "name": "flxcollisions.3dsx",
-              "size": 4214368,
+              "size": 4456584,
               "url": "https://github.com/flashporter/flxcollisions/releases/download/latest/flxcollisions.3dsx",
-              "sha256": "e68d1cde9d92ec48dc56dfa2a479ef6908bfc4bb99a033c22e6190c6ec94aeaf"
+              "sha256": "233f46d544eb0f058bbffd2cfa68e6a9a49af5d9aab3d9b7c3b18e147c4f4b55"
             },
             "cia": {
               "name": "flxcollisions.cia",
-              "size": 2978752,
+              "size": 3171264,
               "url": "https://github.com/flashporter/flxcollisions/releases/download/latest/flxcollisions.cia",
-              "sha256": "7b3ec122dd2b850039ba26fbe00f7d5cbcb64e9099742d57facf3cac661f6a6b"
+              "sha256": "1725b0333040dc9c262b9d5ef681493f3dc95104cf158fdb37aced47101b8a8c"
             }
           },
           "notes": {
@@ -4811,7 +4811,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:45:48Z",
+          "assetUpdated": "2026-12-31T00:44:00Z",
           "ciaTitle": "000400000fa5eb00",
           "ciaVersion": 0
         }
@@ -4850,8 +4850,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5009,20 +5009,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:33:58Z",
           "assets": {
             "3dsx": {
               "name": "collisionsdemo.3dsx",
-              "size": 4209528,
+              "size": 4451736,
               "url": "https://github.com/flashporter/collisionsdemo/releases/download/latest/collisionsdemo.3dsx",
-              "sha256": "75ccc6845476c83e2d0a3e2d63ecd68571da0f91b8c9cd78072f6c5ba93896c1"
+              "sha256": "a9797632b67896678f7391ec8b03243d10bf329516a89709f7a4bb112de981e1"
             },
             "cia": {
               "name": "collisionsdemo.cia",
-              "size": 2974656,
+              "size": 3167168,
               "url": "https://github.com/flashporter/collisionsdemo/releases/download/latest/collisionsdemo.cia",
-              "sha256": "7358cf5f7c9f0ecf71e9964c0287380ef60eaf6c08a504f79622b9165b414d1a"
+              "sha256": "bef8b16263b32cac1c9e23983cab0086aa5f6269f2c540042558058f6267a4c8"
             }
           },
           "notes": {
@@ -5063,7 +5063,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:32Z",
+          "assetUpdated": "2026-12-31T00:41:51Z",
           "ciaTitle": "000400000fda9700",
           "ciaVersion": 0
         }
@@ -5102,8 +5102,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5261,20 +5261,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:37:18Z",
           "assets": {
             "3dsx": {
               "name": "particlesdemo.3dsx",
-              "size": 4217100,
+              "size": 4459428,
               "url": "https://github.com/flashporter/particlesdemo/releases/download/latest/particlesdemo.3dsx",
-              "sha256": "90f456b73bcebb7c671d6e7231f10c2be5a683623865f80658a29bf6a47e7641"
+              "sha256": "228d41e99be7f8a2c2ba9b2b62311f3ae4bb94de6af048e42295fabda1986c71"
             },
             "cia": {
               "name": "particlesdemo.cia",
-              "size": 2978752,
+              "size": 3167168,
               "url": "https://github.com/flashporter/particlesdemo/releases/download/latest/particlesdemo.cia",
-              "sha256": "ae886cb85a26417097e4a99009a803c312821ba452f68da0e9d7d9541049d385"
+              "sha256": "ce06e2f9594fa7d5f228322ae323a1068e8b24c8475dff14f32253567b20da64"
             }
           },
           "notes": {
@@ -5315,7 +5315,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:43:29Z",
+          "assetUpdated": "2026-12-31T00:44:11Z",
           "ciaTitle": "000400000fe6cd00",
           "ciaVersion": 0
         }
@@ -5354,8 +5354,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5498,20 +5498,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:28:06Z",
           "assets": {
             "3dsx": {
               "name": "pathfinding.3dsx",
-              "size": 4207552,
+              "size": 4449776,
               "url": "https://github.com/flashporter/pathfinding/releases/download/latest/pathfinding.3dsx",
-              "sha256": "eaac96dc8ca528548b4500bbe6a494159f63830963d642ab9742e6495d499a94"
+              "sha256": "c62b7605b1d21ad3298491915e97a98bdbcae1fabef6014318f748a7146c2b4e"
             },
             "cia": {
               "name": "pathfinding.cia",
-              "size": 2970560,
+              "size": 3163072,
               "url": "https://github.com/flashporter/pathfinding/releases/download/latest/pathfinding.cia",
-              "sha256": "aef5e8c893d2da070d10260dc1b924264fa7545bd32c74b110034364663e8003"
+              "sha256": "49a2ccb061c7cde97f9e08499f50119ddddeb4d093f8bbf646139903499a0252"
             }
           },
           "notes": {
@@ -5552,7 +5552,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:45:23Z",
+          "assetUpdated": "2026-12-31T00:44:02Z",
           "ciaTitle": "000400000fe9ce00",
           "ciaVersion": 0
         }
@@ -5591,8 +5591,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5735,20 +5735,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:20:57Z",
           "assets": {
             "3dsx": {
               "name": "replaydemo.3dsx",
-              "size": 4188980,
+              "size": 4431292,
               "url": "https://github.com/flashporter/replaydemo/releases/download/latest/replaydemo.3dsx",
-              "sha256": "cf04912c5a2e7b0a79d21e759691cc742be7b1df5202bfb3b74310375f9b8e0c"
+              "sha256": "404f549cbe6b7ee4c3061fbee6c2a2c52676edaff5341ef9efe30b87f12544ec"
             },
             "cia": {
               "name": "replaydemo.cia",
-              "size": 2962368,
+              "size": 3150784,
               "url": "https://github.com/flashporter/replaydemo/releases/download/latest/replaydemo.cia",
-              "sha256": "882334a2c5878a2aa8f5477e5b50bb21938f328f7df42e9440b152a1689bb7bd"
+              "sha256": "dfdd599342fafa341055301748558a0f3bb12c71109f44748be6463501fae541"
             }
           },
           "notes": {
@@ -5789,7 +5789,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:43:58Z",
+          "assetUpdated": "2026-12-31T00:44:56Z",
           "ciaTitle": "000400000f90c400",
           "ciaVersion": 0
         }
@@ -5828,8 +5828,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5987,20 +5987,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:40:00Z",
           "assets": {
             "3dsx": {
               "name": "savedemo.3dsx",
-              "size": 4207296,
+              "size": 4449512,
               "url": "https://github.com/flashporter/savedemo/releases/download/latest/savedemo.3dsx",
-              "sha256": "d886851a9af0e958ff0189b682f177cdc74f3d1e9ee651d89844e615b910dc6b"
+              "sha256": "e157ffa8f2686229cc6500669bd804779257c2c4a4804dacbbce66f6cf99c6e1"
             },
             "cia": {
               "name": "savedemo.cia",
-              "size": 2970560,
+              "size": 3163072,
               "url": "https://github.com/flashporter/savedemo/releases/download/latest/savedemo.cia",
-              "sha256": "00ae74682fd2a13f4060c2fb446c0fa8dbc842d6a243abdc72fdd87497c79c04"
+              "sha256": "aa0c86147d909abada88d14358b79766987cd59553de33f318280250039a0965"
             }
           },
           "notes": {
@@ -6041,7 +6041,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:41:42Z",
+          "assetUpdated": "2026-12-31T00:38:06Z",
           "ciaTitle": "000400000f981600",
           "ciaVersion": 0
         }
@@ -6080,8 +6080,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6224,20 +6224,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:31:44Z",
           "assets": {
             "3dsx": {
               "name": "splitscreen.3dsx",
-              "size": 4218168,
+              "size": 4460376,
               "url": "https://github.com/flashporter/splitscreen/releases/download/latest/splitscreen.3dsx",
-              "sha256": "8908a362fc75ee9e0273f9a345c3ae861ca92147a86c4574f74292cd7b4a02e1"
+              "sha256": "8326eca730bbdef65acff918778620a69eae398325804cbb5acdaa28a02fb0f1"
             },
             "cia": {
               "name": "splitscreen.cia",
-              "size": 2974656,
+              "size": 3167168,
               "url": "https://github.com/flashporter/splitscreen/releases/download/latest/splitscreen.cia",
-              "sha256": "bff034c1de355632b80c0964b8ed2fa415010d8d3f00140e2c55d8c7f4fed17b"
+              "sha256": "1b830b04832d1c6b63631e23297cc213f3352598a7981b4fb3495586c4ec3dd5"
             }
           },
           "notes": {
@@ -6278,7 +6278,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:11Z",
+          "assetUpdated": "2026-12-31T00:43:35Z",
           "ciaTitle": "000400000ffd0d00",
           "ciaVersion": 0
         }
@@ -6317,8 +6317,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6476,20 +6476,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:42:02Z",
           "assets": {
             "3dsx": {
               "name": "tilemapdemo.3dsx",
-              "size": 4213608,
+              "size": 4455792,
               "url": "https://github.com/flashporter/tilemapdemo/releases/download/latest/tilemapdemo.3dsx",
-              "sha256": "1ff4c774563320154a6d61c528474fd54081ec0baf581375a56eb677a8a2877b"
+              "sha256": "182fbf42c665978139d1ef23c7285d79cfc9c3f60f1b0a1d9f02099fa3aad353"
             },
             "cia": {
               "name": "tilemapdemo.cia",
-              "size": 2974656,
+              "size": 3167168,
               "url": "https://github.com/flashporter/tilemapdemo/releases/download/latest/tilemapdemo.cia",
-              "sha256": "5cd191cfaf87c4f054a2c86ab816db950a66308a164c9219b42772eef9ceb681"
+              "sha256": "5c4cf788e58f1f10fe669b03210589c0febf3ae20be59c25289c74f053a68565"
             }
           },
           "notes": {
@@ -6530,7 +6530,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:44:59Z",
+          "assetUpdated": "2026-12-31T00:43:18Z",
           "ciaTitle": "000400000ff2e100",
           "ciaVersion": 0
         }
@@ -6569,8 +6569,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6704,20 +6704,20 @@
       "releases": {
         "stable": {
           "tag": "latest",
-          "date": "2026-12-25",
+          "date": "2026-12-31",
           "publishedAt": "2026-12-05T11:13:26Z",
           "assets": {
             "3dsx": {
               "name": "helloworld.3dsx",
-              "size": 4169120,
+              "size": 4411256,
               "url": "https://github.com/flashporter/helloworld/releases/download/latest/helloworld.3dsx",
-              "sha256": "8c9779ffeca663221faf690b6b6959d0f1dffcf53f67dc40c1c340928800c77a"
+              "sha256": "b7d5bece0de54aaa6c291a0f692154bd0484ec482160bc64f22249f5e5a89bd3"
             },
             "cia": {
               "name": "helloworld.cia",
-              "size": 2950080,
+              "size": 3142592,
               "url": "https://github.com/flashporter/helloworld/releases/download/latest/helloworld.cia",
-              "sha256": "1a4cb532101f96403aaf921a502d9f58e326ff38833c849a5e430b5ba461258c"
+              "sha256": "1af9589d9dcbc806d9de40da875dc591927513e6df8c305243d076d10de6c970"
             }
           },
           "notes": {
@@ -6758,7 +6758,7 @@
               "Tüm değişiklik geçmişi için GitHub'a göz at."
             ]
           },
-          "assetUpdated": "2026-12-25T14:43:51Z",
+          "assetUpdated": "2026-12-31T00:44:33Z",
           "ciaTitle": "000400000fa0ad00",
           "ciaVersion": 0
         }
@@ -6797,8 +6797,8 @@
           }
         ]
       },
-      "verifiedAt": "2026-12-30",
-      "downloadCount": 13,
+      "verifiedAt": "2026-12-31",
+      "downloadCount": 0,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6906,7 +6906,7 @@
       "folder": "/3ds/FlashPorter/",
       "releases": {},
       "install": {},
-      "verifiedAt": "2026-12-30"
+      "verifiedAt": "2026-12-31"
     }
   ]
 }
