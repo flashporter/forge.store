@@ -17,7 +17,7 @@
       "tr": "Nintendo 3DS Flash oyun mağazası"
     },
     "revision": 2,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "url": "https://raw.githubusercontent.com/flashporter/forge.store/main/catalog/forge-store.json",
     "site": "https://github.com/flashporter",
     "sources": [
@@ -375,8 +375,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -658,8 +658,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -941,8 +941,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -1224,8 +1224,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -1492,8 +1492,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 2,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -1760,8 +1760,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2028,8 +2028,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2296,8 +2296,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2564,8 +2564,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 2,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -2832,8 +2832,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3115,8 +3115,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3274,7 +3274,7 @@
       "folder": "/3ds/Mode/",
       "releases": {},
       "install": {},
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "id": "flxinvaders",
@@ -3500,8 +3500,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3737,8 +3737,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -3974,8 +3974,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4226,8 +4226,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4478,8 +4478,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4745,8 +4745,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -4997,8 +4997,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5249,8 +5249,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5486,8 +5486,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5723,8 +5723,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -5975,8 +5975,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6212,8 +6212,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6464,8 +6464,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6692,8 +6692,8 @@
           }
         ]
       },
-      "verifiedAt": "2027-01-01",
-      "downloadCount": 0,
+      "verifiedAt": "2027-01-02",
+      "downloadCount": 1,
       "releasePinned": true,
       "detect": {
         "files": [
@@ -6801,7 +6801,7 @@
       "folder": "/3ds/FlashPorter/",
       "releases": {},
       "install": {},
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     }
   ]
 }
